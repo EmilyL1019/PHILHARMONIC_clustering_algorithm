@@ -115,8 +115,7 @@ The statistics include:
 - `species_B_edges`: The total number of interactions in the species B subgraph.
 - `shared_edges`: The number of interactions present in both subgraphs.
 - `edge_preservation`: The ratio of the number of shared edges to the number of edges in species A's subgraph
-- `Precision`: The ratio of the number of shared edges to the number of edges in species B's subgraph
-- `F1 score`: The ratio of the number of correctly preserved edges to the edges contained only one of the species
+- `Precision`: The ratio of the number of shared edges to the number of edges in species B's subgraph `F1 score`: The ratio of the number of correctly preserved edges to the edges contained only one of the species
 - `Jaccard_similarity`: The ratio of the number of shared edges to the number of edges in exactly one of the species
 - `edge_density_A`: Fraction of possible interactions present in species A.
 - `edge_density_B`: Fraction of possible interactions present in species B.
