@@ -1,0 +1,1220 @@
+2026-11-14 17:03:57 [INFO] Loading PPI networks...
+2026-11-14 17:04:04 [INFO] Loading protein sequences...
+2026-11-14 17:04:04 [INFO] Loading clusters...
+2026-11-14 17:04:04 [INFO] Validating Species 1...
+2026-11-14 17:04:04 [INFO] proteins in network but not fasta file: 0
+2026-11-14 17:04:04 [INFO] []
+2026-11-14 17:04:04 [INFO] Network nodes not in clusters: 73
+2026-11-14 17:04:04 [INFO] Cluster nodes not in network: 0
+2026-11-14 17:04:04 [INFO] Invalid FASTA IDs: 0
+2026-11-14 17:04:05 [INFO] Duplicate network edges: 0
+2026-11-14 17:04:05 [INFO] Validating Species 2...
+2026-11-14 17:04:05 [INFO] proteins in network but not fasta file: 0
+2026-11-14 17:04:05 [INFO] []
+2026-11-14 17:04:05 [INFO] Network nodes not in clusters: 53
+2026-11-14 17:04:05 [INFO] Cluster nodes not in network: 0
+2026-11-14 17:04:05 [INFO] Invalid FASTA IDs: 0
+2026-11-14 17:04:05 [INFO] Duplicate network edges: 0
+2026-11-14 17:04:05 [INFO] Data validation complete.
+2026-11-14 17:04:05 [INFO] Building BLAST database for Species B...
+2026-11-14 17:04:05 [INFO] BLAST database created successfully.
+2026-11-14 17:04:05 [INFO] Running BLASTP: Species A against Species B...
+2026-11-14 17:05:07 [INFO] BLASTP completed successfully.
+2026-11-14 17:05:07 [INFO] BLAST results saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/agaricus_bisporus_vs_batrachochytrium_dendrobatidis_JAM81/blast_results.csv
+2026-11-14 17:05:07 [INFO] RBLAST input saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/agaricus_bisporus_vs_batrachochytrium_dendrobatidis_JAM81/rblast.tsv
+2026-11-14 17:05:07 [INFO] Running IsoRank...
+2026-11-14 17:05:49 [INFO] IsoRank completed successfully.
+2026-11-14 17:05:49 [INFO] IsoRank results saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/agaricus_bisporus_vs_batrachochytrium_dendrobatidis_JAM81/isorank_results.tsv
+2026-11-14 17:05:49 [INFO] Mapping clusters between species...
+2026-11-14 17:05:49 [INFO] Cluster mapping results saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/agaricus_bisporus_vs_batrachochytrium_dendrobatidis_JAM81/mapped.csv
+2026-11-14 17:05:49 [INFO] Unmapped proteins saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/agaricus_bisporus_vs_batrachochytrium_dendrobatidis_JAM81/unmapped.csv
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2261090635598896417
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1465424681634166187
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 112229780483978378
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2209554515624436237
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 771972756396556686
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 515174616927392949
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1743451569262179101
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1088274533554818271
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1127240295604161758
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2242896213101935049
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2259983902589026965
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1273531747803492576
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 421559589515618726
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 230440463949563250
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 67528851031547427
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1739463792067496474
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1928747966587006739
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 787719049073524631
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1453308261807175424
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1011719907801606702
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 973081583053026517
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2253118531426694042
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1809037341629467309
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1385476736987179451
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 935009793396842866
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2181968322013832188
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 341583147951195073
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1203577281716802614
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1952622615013903436
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 519416053839168773
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1935674672831332573
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 757855123670246534
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 504386888931516268
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1924973629869713444
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1507747204625052390
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2303665856125367106
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1798086228141437104
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 412473534009851426
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 27200126990645391
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1092056106807437295
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 707597681989118819
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 92798100670133673
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1451536144935802125
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2048860984967972297
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2097944046841899027
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 751532133258094281
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 337569881900751991
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 986817489741793820
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1340925217787915578
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 529892868627932
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 792353286433079542
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 287350822676744508
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1556207350474767578
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2174883292346553315
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2289417274789779612
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 942643401258526496
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1392012242107927564
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 146465691513577582
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1345748961010915371
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 300662620890436413
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 284051152696594114
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1041086834995350719
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1618261045717329765
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1865866658763337295
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 600552102930653007
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1782921823001935030
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 706740760442228793
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 363973871872009369
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2268293375433473632
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2151855339599250304
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2009046098405336261
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2277885698027789136
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 519685292701844535
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 165127009785351949
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 708433578723578263
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1840811693235234746
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1784334028689120609
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 87986074555084962
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1941331076933722886
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1268628184784927875
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1706873487401888778
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 342666709075561757
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1792317527593875643
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 352001416901669376
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 609805156088593578
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1071373434725984186
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2214098110112447474
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1825363758622205548
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1141185914351558304
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 931373881623598524
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1104641819400583034
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1387936910146596384
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2182347012659655783
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1094895589194431730
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 999405280949724330
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1514850889677242729
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1730476014496863780
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 795826086397700568
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1397835812388976104
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1782595382951546888
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 904915069356226568
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1135216187416801396
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 688571477820871714
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1506776911871533619
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1485601737651830849
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 930995258328498858
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 885514987549746479
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1785479444703162282
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 648530784733345056
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 354975168159709182
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2057531480795457612
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1220350843441834341
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 115510885693225669
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 576106778623640892
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 362636318216866305
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1174818255126285417
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1135828027049422537
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2107061558230367453
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1395568426323959798
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 223769826098320096
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 166827253487497180
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1436582479264396631
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1653121042973492701
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 306698438526431981
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1926693961218051347
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1204164132987935989
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1867606717316303696
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 610194753828777697
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2243292667839906952
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2164694137529198814
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 294599538220634336
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1834214046867161658
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1725814254313611129
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 211304682318747504
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2043288478828458973
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 474756378058841196
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 25019074074721457
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1318363297790808111
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 345823711860929025
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 749654176070034730
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1517729777930423707
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1961511151895479103
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 557887776264464731
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 826950945492734546
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1146325847353988945
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 630509749238457553
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1328056051661887172
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 377002345204924673
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 985193782900851415
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 427614629282783959
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2181630425662409716
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 716607848544437279
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 103126934985889985
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 8452934788495180
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2155489451642146439
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1664292411724631724
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 658747512838684538
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 138775414104605093
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1280136297192752001
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 684629208841799621
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 670422795453325550
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 909562144783381061
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 698049111745926408
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1527944314508565044
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1244758485799250638
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1325421377998620926
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1730539655171207156
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2071125778567147204
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1430171888263055777
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1037855089743309241
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 207677930421215068
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2279361464126935915
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1004059106470546642
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 934060944805701274
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1778737158105619984
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2305390181063705227
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1347459160500173133
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1729629190614320812
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1662805642551694894
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 287400440720770462
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 538567483851681106
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1071615806945143159
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 32254148971123681
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 105156425159274201
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 703515141382168318
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 106066805163457073
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 700023695135551226
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 725941366885570499
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1282829464274857844
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1269549735826798237
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 364454766574963774
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 729202174063725292
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1242241364482664404
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1350127336976062309
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1202051080361248561
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 742434013117542910
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1956440771562903486
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 973196489227574742
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 85322742209336133
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1894345921100049801
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1552694704017955671
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 288390906465844931
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1343119076135692976
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 680304968893300324
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 429201801215109547
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2037649576940684684
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1602986808521565992
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2072911914837405383
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 110724888650187719
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1695323166319287913
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1206390930519816403
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1795347324320324872
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1084517711192918488
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1163658600967061231
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1319465409814093646
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1884605056458155770
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 78794838284391900
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 71725430403590684
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 524497160427965261
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1889130605918570681
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2175369951056315272
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 925002572698283020
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 438027230063185776
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1631729974277889077
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 50697169159801350
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 439870906719633043
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 53703988045342581
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1056812531408879769
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1307204032358198490
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1764263946889245245
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2062439683759801179
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1384352156561188830
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2286777242657753478
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1397334842819657572
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 474704603661578255
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 893229453515370027
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 95351105312074350
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 188718507316551607
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 464271012052679225
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1556794704497819327
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1911923687461035048
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 327294476983763075
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 432327260886244099
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1491081607827061178
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1901666413583561107
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1873219413784045084
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1979658148476983325
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1451914847985146279
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2035901064409493760
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2042956121662190291
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1455934651429732691
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2066941137447812130
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 687256692564066301
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1210302709882605161
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1831488918616132364
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1532997033368099527
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1254402554917046703
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1622683995433790565
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 11362620356099415
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 693794584473296578
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1304994907121683783
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 856516180687140076
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 694910626658465337
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1509108407138177702
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2071579972304179660
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1899923234302542320
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1629964782560910921
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 149201942989691191
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 708083511934667339
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 314990741292282194
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1461985581265531840
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2169118614488500670
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1657591422138709924
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1491260549418712251
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1533307114050276045
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 112260368079298775
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1639758318046856625
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1593373627768615085
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1383822846949924035
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 167216763708588689
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1000821957875713575
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 552146762872184763
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 972786849841364208
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 605383222839926957
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 723491247358190833
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1959683935538373121
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1678712336607368776
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 132179964547579174
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 283733281515556565
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1608870502313586131
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1151329685523805998
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1187077149477595870
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 272224401273497747
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 251117092754972811
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 344464750726686019
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 904880745569890360
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 323313304444458088
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1906574533772734781
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2105189860128910951
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1674442036028663725
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1200925499230276142
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1519694885945336694
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 688888904127646701
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 416704944478548780
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 17460515947208408
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1581073513914696162
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1012356026403099164
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1375984973473012129
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2235155555109740849
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1019512890983567471
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 994929604507302326
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1015733550044512723
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1301568072345048798
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 613559040184183799
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1794980989033359496
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 822213441540868958
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 445166910040516846
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 525252226296552943
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 112050305349511658
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2205125824052910536
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1457310175518802029
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1645050827493788072
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 867273820581044818
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1654625056553259177
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1384759074931889348
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1958075010970710548
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 439365175758639793
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 601077467316965000
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 614682510976343867
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1768117292999060224
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2241888391965952365
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2122134333090937261
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1013359536092680039
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2258139946167991090
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2019194054936953692
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1710237054346555651
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1224064552846542689
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1836364456348985253
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1450003313470862644
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1850698574065138452
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2255638120274398746
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1839477380949302493
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1603955557574472989
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 127583214572595489
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2261901840555283963
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 613596732563362069
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1610392087379162535
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 757123341714808262
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1168115902359238142
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 344243001840548448
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1607020868774531895
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1204228357752681501
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2234389221730590288
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 395977578858336930
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1597210041083215047
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 610174285813346301
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2254708517147291580
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 493075554531768757
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 25790963675252490
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 153857924102390888
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 902943407343512727
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1014933003467688205
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1433237061569147532
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 937776641517192751
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 255735548394333985
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1501119663156247797
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2086277700975409277
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2101983308140531949
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 252475420472419825
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 297986663507660526
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1800688550144114521
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1267898743424964825
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 86119426701809453
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2218134425018015274
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1268299266076158156
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1948822286587933787
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1895365054880623012
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1368749656688721964
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1804920404504012275
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 471335140741791778
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1095613484058911687
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1027658641172675321
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2050101670840475301
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2162567400962457261
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 934921973992592550
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1019307280515210537
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1702506469004649371
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1396657874172383741
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 176709933379622013
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2059890864269185867
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1306559505006819329
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1736869842278348420
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 40709142427951000
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1045109111588185269
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1591254525178934785
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1674201616107796153
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1770745338748280639
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 43186254213638718
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1325956322747163174
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1329393704222756355
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1024028469198083168
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1271686511178710656
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1473071340960472555
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 918920836188287142
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1279322794296067035
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1264498337363732091
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1335923748282972717
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 402787074413518538
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 52189317566092656
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 524547431575980556
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1495665136210569239
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1233888579777482015
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1169790224956456698
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1897074914906253426
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 341850637051340191
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1275007735937149369
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1774976254504406057
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 659435022903233768
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1825258296771557090
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2188307170383468008
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 414563637768049583
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2210818348646492753
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 652837026941810766
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1288547697919902874
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1574774830258192134
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 305900683709033240
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1351430937201794255
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 471105883877077724
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1947200343239995202
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2260247645946914207
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 914435607629429258
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1022290210874473121
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 338541907748034915
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1359232868078512890
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 734255353560664740
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 977221364895176101
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 291399432043158792
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1522401342983710902
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1996920611824871172
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 533777686981871234
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1954753190987566262
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1780976619159510166
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 861667356889829296
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2186606562390598047
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1332871639722748027
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 268344838495820026
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 689228689199460281
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2089581049981506286
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1328958414457066055
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 455836590672028400
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2101329232364209241
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 447411892996919908
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 975074922509187998
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 957075322669693852
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 149387361398555195
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1225720357906025700
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2022247609775280461
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1280361342075626279
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1465996957878894157
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1024755949321902740
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1719939606850129567
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 512539377628023022
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2243824733820656208
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1684882628253702944
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 252947340543789323
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1900240501779555085
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 339520102853930627
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1298456603199652093
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 863534112750044823
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 507937305264941884
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1575313030827916862
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2046827174693685290
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1957749714026174588
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 489283852999677865
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 985868274963329021
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1753302605318288595
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1327471837367567396
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 877627784571980836
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 79502516082332499
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1376114014192861871
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1114742858929962764
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1022198039204294557
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 551384090390243519
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1581833025812193886
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 549334960303570696
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 405235976880648236
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 87118071654536497
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2286482466099168047
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1701625731670529956
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1419616919718205880
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1742888083975354316
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2043099456935452014
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1443316028071973452
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1457614614334179055
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1464643029979226542
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 505847817336809192
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 110503065159747269
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 320691350457445757
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1752077224623587322
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2098752743430660675
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1770325620789714273
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 70581843399876959
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1480877371775216450
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 32114928076928066
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1509257008942179801
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1364933024327320251
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 505862145138989957
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1786208457933012456
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2265688264757277336
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 904928533873038899
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1727965593777725666
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 2095349973546824838
+2026-11-14 17:05:50 [INFO] Extracting subgraphs for cluster 1314732390551420244
+2026-11-14 17:05:50 [INFO] Subgraph summary saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/agaricus_bisporus_vs_batrachochytrium_dendrobatidis_JAM81/subgraph_summary.csv
+2026-11-14 17:05:50 [INFO] Subgraph extraction completed.
+2026-11-14 17:05:50 [INFO] Calculating connectivity metrics...
+2026-11-14 17:05:50 [INFO] Loaded 4 protein correspondences
+2026-11-14 17:05:50 [INFO] Loaded 4 protein correspondences
+2026-11-14 17:05:50 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:50 [WARNING] No mapped proteins found for cluster 1702506469004649371. Skipping.
+2026-11-14 17:05:50 [INFO] Loaded 5 protein correspondences
+2026-11-14 17:05:50 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:50 [WARNING] No mapped proteins found for cluster 78794838284391900. Skipping.
+2026-11-14 17:05:50 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:50 [WARNING] No mapped proteins found for cluster 1725814254313611129. Skipping.
+2026-11-14 17:05:50 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:50 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:50 [WARNING] No mapped proteins found for cluster 658747512838684538. Skipping.
+2026-11-14 17:05:50 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:50 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:50 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:50 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:50 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:50 [WARNING] No mapped proteins found for cluster 344243001840548448. Skipping.
+2026-11-14 17:05:50 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:50 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:50 [WARNING] No mapped proteins found for cluster 1225720357906025700. Skipping.
+2026-11-14 17:05:50 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:50 [WARNING] No mapped proteins found for cluster 255735548394333985. Skipping.
+2026-11-14 17:05:50 [INFO] Loaded 6 protein correspondences
+2026-11-14 17:05:50 [INFO] Loaded 6 protein correspondences
+2026-11-14 17:05:50 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:50 [INFO] Loaded 6 protein correspondences
+2026-11-14 17:05:50 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:50 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:50 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:50 [WARNING] No mapped proteins found for cluster 751532133258094281. Skipping.
+2026-11-14 17:05:50 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:50 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:50 [WARNING] No mapped proteins found for cluster 2122134333090937261. Skipping.
+2026-11-14 17:05:50 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:50 [WARNING] No mapped proteins found for cluster 708433578723578263. Skipping.
+2026-11-14 17:05:50 [INFO] Loaded 7 protein correspondences
+2026-11-14 17:05:50 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:50 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:50 [WARNING] No mapped proteins found for cluster 1924973629869713444. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1701625731670529956. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 2169118614488500670. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 4 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 2260247645946914207. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1786208457933012456. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1114742858929962764. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 5 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 7 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 6 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 7 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 902943407343512727. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 9 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1024755949321902740. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1244758485799250638. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 2162567400962457261. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 7 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 85322742209336133. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 405235976880648236. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 515174616927392949. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1948822286587933787. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 17 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1764263946889245245. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 7 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 438027230063185776. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 464271012052679225. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1457614614334179055. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 693794584473296578. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 4 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 6 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 12 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1784334028689120609. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 40709142427951000. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 2186606562390598047. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1288547697919902874. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1894345921100049801. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 8 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 86119426701809453. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 6 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 11 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 2050101670840475301. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 402787074413518538. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1013359536092680039. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1840811693235234746. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 9 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 87118071654536497. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 5 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1022198039204294557. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 11 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 2057531480795457612. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1527944314508565044. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 445166910040516846. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1280361342075626279. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 861667356889829296. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1795347324320324872. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1275007735937149369. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 5 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1027658641172675321. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 934921973992592550. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 4 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1443316028071973452. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 8 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 17460515947208408. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 344464750726686019. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1593373627768615085. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1465996957878894157. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 32114928076928066. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1653121042973492701. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 364454766574963774. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1889130605918570681. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1332871639722748027. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1455934651429732691. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 5 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 2043288478828458973. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 972786849841364208. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 694910626658465337. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 9 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 610174285813346301. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 524547431575980556. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1959683935538373121. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 132179964547579174. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1581833025812193886. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 16 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 5 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 2241888391965952365. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 5 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 5 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 5 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1267898743424964825. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 5 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 2095349973546824838. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1457310175518802029. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 4 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 551384090390243519. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1509108407138177702. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 5 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 4 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1674442036028663725. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 6 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 533777686981871234. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1884605056458155770. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 6 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 341850637051340191. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 5 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 11 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1491081607827061178. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 268344838495820026. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 2243292667839906952. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 5 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 10 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 4 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1301568072345048798. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 5 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1850698574065138452. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1727965593777725666. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 8 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 8 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 5 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1200925499230276142. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 230440463949563250. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1430171888263055777. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 4 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 471105883877077724. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 659435022903233768. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 8 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1328056051661887172. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1509257008942179801. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 5 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 6 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 4 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 5 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 2089581049981506286. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1706873487401888778. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1314732390551420244. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 7 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 2155489451642146439. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 2105189860128910951. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1591254525178934785. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 7 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1645050827493788072. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 10 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 2107061558230367453. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 2037649576940684684. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 652837026941810766. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1220350843441834341. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 507937305264941884. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 2048860984967972297. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 930995258328498858. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 5 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 2234389221730590288. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 5 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 52189317566092656. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 4 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 2279361464126935915. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1364933024327320251. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 5 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1273531747803492576. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 4 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 7 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1014933003467688205. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1603955557574472989. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 742434013117542910. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1770745338748280639. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1387936910146596384. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1800688550144114521. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1464643029979226542. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1608870502313586131. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 8 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1340925217787915578. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 7 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 288390906465844931. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 822213441540868958. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 914435607629429258. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 4 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 2042956121662190291. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 67528851031547427. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 11 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 5 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 455836590672028400. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1954753190987566262. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1825258296771557090. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 2098752743430660675. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 146465691513577582. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 272224401273497747. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 8 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 4 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 4 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 610194753828777697. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 5 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1146325847353988945. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1519694885945336694. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 153857924102390888. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 4 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 251117092754972811. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 9 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 904915069356226568. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 2205125824052910536. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1736869842278348420. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1873219413784045084. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1376114014192861871. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 2218134425018015274. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1532997033368099527. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 339520102853930627. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 489283852999677865. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 757855123670246534. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 5 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 688888904127646701. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1836364456348985253. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 4 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 5 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 297986663507660526. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 2286482466099168047. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 4 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 4 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 2265688264757277336. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 416704944478548780. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 10 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 4 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 2019194054936953692. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 9 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1045109111588185269. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 723491247358190833. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 3 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 112050305349511658. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 2 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1328958414457066055. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 1678712336607368776. Skipping.
+2026-11-14 17:05:51 [INFO] Loaded 1 protein correspondences
+2026-11-14 17:05:51 [INFO] Loaded 0 protein correspondences
+2026-11-14 17:05:51 [WARNING] No mapped proteins found for cluster 2254708517147291580. Skipping.
+2026-11-14 17:05:51 [INFO] Connectivity metrics saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/agaricus_bisporus_vs_batrachochytrium_dendrobatidis_JAM81/connectivity_metrics.csv
+2026-11-14 17:05:51 [INFO] Connectivity metrics calculation complete.
