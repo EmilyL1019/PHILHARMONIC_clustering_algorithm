@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="OZJ03413.1" />
+    <node id="OZJ04301.1" />
+    <node id="OZJ04590.1" />
+    <node id="OZJ06541.1" />
+    <node id="OZJ06994.1" />
+    <node id="OZJ05301.1" />
+    <node id="OZJ02358.1" />
+    <node id="OZJ04982.1" />
+    <edge source="OZJ03413.1" target="OZJ02358.1" />
+    <edge source="OZJ03413.1" target="OZJ06541.1" />
+    <edge source="OZJ03413.1" target="OZJ06994.1" />
+    <edge source="OZJ03413.1" target="OZJ04982.1" />
+    <edge source="OZJ03413.1" target="OZJ05301.1" />
+    <edge source="OZJ03413.1" target="OZJ04301.1" />
+    <edge source="OZJ03413.1" target="OZJ04590.1" />
+    <edge source="OZJ04301.1" target="OZJ02358.1" />
+    <edge source="OZJ04301.1" target="OZJ06541.1" />
+    <edge source="OZJ04301.1" target="OZJ06994.1" />
+    <edge source="OZJ04301.1" target="OZJ04590.1" />
+    <edge source="OZJ04301.1" target="OZJ04982.1" />
+    <edge source="OZJ04301.1" target="OZJ05301.1" />
+    <edge source="OZJ04590.1" target="OZJ02358.1" />
+    <edge source="OZJ04590.1" target="OZJ06541.1" />
+    <edge source="OZJ04590.1" target="OZJ06994.1" />
+    <edge source="OZJ04590.1" target="OZJ04982.1" />
+    <edge source="OZJ04590.1" target="OZJ05301.1" />
+    <edge source="OZJ06541.1" target="OZJ02358.1" />
+    <edge source="OZJ06541.1" target="OZJ04982.1" />
+    <edge source="OZJ06541.1" target="OZJ05301.1" />
+    <edge source="OZJ06541.1" target="OZJ06994.1" />
+    <edge source="OZJ06994.1" target="OZJ02358.1" />
+    <edge source="OZJ06994.1" target="OZJ04982.1" />
+    <edge source="OZJ06994.1" target="OZJ05301.1" />
+    <edge source="OZJ05301.1" target="OZJ02358.1" />
+    <edge source="OZJ05301.1" target="OZJ04982.1" />
+    <edge source="OZJ02358.1" target="OZJ04982.1" />
+  </graph>
+</graphml>

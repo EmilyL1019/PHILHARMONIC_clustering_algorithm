@@ -1,31 +1,31 @@
 <?xml version='1.0' encoding='utf-8'?>
 <graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
   <graph edgedefault="undirected">
-    <node id="KAF7760769.1" />
     <node id="KAF7784255.1" />
-    <node id="KAF7770765.1" />
-    <node id="KAF7761914.1" />
     <node id="KAF7761340.1" />
     <node id="KAF7784418.1" />
-    <node id="KAF7784601.1" />
-    <node id="KAF7782460.1" />
+    <node id="KAF7770765.1" />
     <node id="KAF7777454.1" />
-    <node id="KAF7776270.1" />
-    <node id="KAF7782985.1" />
-    <node id="KAF7782947.1" />
-    <node id="KAF7782227.1" />
-    <node id="KAF7777831.1" />
-    <node id="KAF7761167.1" />
-    <node id="KAF7768635.1" />
     <node id="KAF7776828.1" />
+    <node id="KAF7782460.1" />
+    <node id="KAF7777831.1" />
+    <node id="KAF7784601.1" />
+    <node id="KAF7768635.1" />
+    <node id="KAF7782985.1" />
+    <node id="KAF7761914.1" />
+    <node id="KAF7761167.1" />
+    <node id="KAF7782227.1" />
+    <node id="KAF7760769.1" />
     <node id="KAF7775692.1" />
-    <edge source="KAF7760769.1" target="KAF7777831.1" />
+    <node id="KAF7782947.1" />
+    <node id="KAF7776270.1" />
+    <edge source="KAF7784418.1" target="KAF7761914.1" />
     <edge source="KAF7770765.1" target="KAF7761914.1" />
-    <edge source="KAF7761914.1" target="KAF7784418.1" />
-    <edge source="KAF7761914.1" target="KAF7784601.1" />
-    <edge source="KAF7761914.1" target="KAF7782227.1" />
-    <edge source="KAF7761914.1" target="KAF7777454.1" />
-    <edge source="KAF7761914.1" target="KAF7777831.1" />
+    <edge source="KAF7777454.1" target="KAF7761914.1" />
     <edge source="KAF7782460.1" target="KAF7777831.1" />
+    <edge source="KAF7777831.1" target="KAF7761914.1" />
+    <edge source="KAF7777831.1" target="KAF7760769.1" />
+    <edge source="KAF7784601.1" target="KAF7761914.1" />
+    <edge source="KAF7761914.1" target="KAF7782227.1" />
   </graph>
 </graphml>

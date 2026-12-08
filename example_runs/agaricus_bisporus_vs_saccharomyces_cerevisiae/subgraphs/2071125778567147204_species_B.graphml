@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="NP_010253.2" />
+    <node id="NP_010704.1" />
+    <node id="NP_013378.1" />
+    <node id="NP_010929.3" />
+    <node id="NP_013617.1" />
+    <node id="NP_014408.1" />
+    <node id="NP_009700.1" />
+    <node id="NP_014017.1" />
+    <edge source="NP_010253.2" target="NP_009700.1" />
+    <edge source="NP_010253.2" target="NP_014017.1" />
+    <edge source="NP_010253.2" target="NP_014408.1" />
+    <edge source="NP_010253.2" target="NP_013378.1" />
+    <edge source="NP_010253.2" target="NP_010704.1" />
+    <edge source="NP_010253.2" target="NP_010929.3" />
+    <edge source="NP_010704.1" target="NP_009700.1" />
+    <edge source="NP_010704.1" target="NP_010929.3" />
+    <edge source="NP_010704.1" target="NP_013378.1" />
+    <edge source="NP_010704.1" target="NP_013617.1" />
+    <edge source="NP_010704.1" target="NP_014017.1" />
+    <edge source="NP_010704.1" target="NP_014408.1" />
+    <edge source="NP_013378.1" target="NP_009700.1" />
+    <edge source="NP_013378.1" target="NP_010929.3" />
+    <edge source="NP_013378.1" target="NP_013617.1" />
+    <edge source="NP_013378.1" target="NP_014017.1" />
+    <edge source="NP_013378.1" target="NP_014408.1" />
+    <edge source="NP_010929.3" target="NP_009700.1" />
+    <edge source="NP_010929.3" target="NP_013617.1" />
+    <edge source="NP_010929.3" target="NP_014017.1" />
+    <edge source="NP_010929.3" target="NP_014408.1" />
+    <edge source="NP_013617.1" target="NP_009700.1" />
+    <edge source="NP_013617.1" target="NP_014017.1" />
+    <edge source="NP_013617.1" target="NP_014408.1" />
+    <edge source="NP_014408.1" target="NP_009700.1" />
+    <edge source="NP_014408.1" target="NP_014017.1" />
+    <edge source="NP_009700.1" target="NP_014017.1" />
+  </graph>
+</graphml>

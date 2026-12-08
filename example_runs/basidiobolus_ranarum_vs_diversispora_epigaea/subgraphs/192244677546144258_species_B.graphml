@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="RHZ89697.1" />
+    <node id="RHZ45732.1" />
+    <node id="RHZ71191.1" />
+    <node id="RHZ70620.1" />
+    <node id="RHZ85590.1" />
+    <node id="RHZ54929.1" />
+    <node id="RHZ69760.1" />
+    <node id="RHZ78750.1" />
+    <edge source="RHZ89697.1" target="RHZ85590.1" />
+    <edge source="RHZ89697.1" target="RHZ69760.1" />
+    <edge source="RHZ89697.1" target="RHZ70620.1" />
+    <edge source="RHZ89697.1" target="RHZ71191.1" />
+    <edge source="RHZ89697.1" target="RHZ78750.1" />
+    <edge source="RHZ89697.1" target="RHZ45732.1" />
+    <edge source="RHZ89697.1" target="RHZ54929.1" />
+    <edge source="RHZ45732.1" target="RHZ85590.1" />
+    <edge source="RHZ45732.1" target="RHZ69760.1" />
+    <edge source="RHZ45732.1" target="RHZ70620.1" />
+    <edge source="RHZ45732.1" target="RHZ71191.1" />
+    <edge source="RHZ45732.1" target="RHZ78750.1" />
+    <edge source="RHZ45732.1" target="RHZ54929.1" />
+    <edge source="RHZ71191.1" target="RHZ85590.1" />
+    <edge source="RHZ71191.1" target="RHZ69760.1" />
+    <edge source="RHZ71191.1" target="RHZ70620.1" />
+    <edge source="RHZ71191.1" target="RHZ78750.1" />
+    <edge source="RHZ71191.1" target="RHZ54929.1" />
+    <edge source="RHZ70620.1" target="RHZ85590.1" />
+    <edge source="RHZ70620.1" target="RHZ69760.1" />
+    <edge source="RHZ70620.1" target="RHZ78750.1" />
+    <edge source="RHZ70620.1" target="RHZ54929.1" />
+    <edge source="RHZ85590.1" target="RHZ69760.1" />
+    <edge source="RHZ85590.1" target="RHZ78750.1" />
+    <edge source="RHZ85590.1" target="RHZ54929.1" />
+    <edge source="RHZ54929.1" target="RHZ69760.1" />
+    <edge source="RHZ54929.1" target="RHZ78750.1" />
+    <edge source="RHZ69760.1" target="RHZ78750.1" />
+  </graph>
+</graphml>

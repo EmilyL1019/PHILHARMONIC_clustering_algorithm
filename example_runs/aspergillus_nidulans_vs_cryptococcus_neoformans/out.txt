@@ -1,0 +1,104 @@
+2026-12-08 09:22:35 [INFO] Loading PPI networks...
+2026-12-08 09:22:57 [INFO] Loading protein sequences...
+2026-12-08 09:22:57 [INFO] Loading clusters...
+2026-12-08 09:22:57 [INFO] /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/Fungi/aspergillus_nidulans/GCA_000011425_clusters.json /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/Fungi/cryptococcus_neoformans/GCF_000149245.1_clusters.json
+2026-12-08 09:22:57 [INFO] Cluster A: 0
+2026-12-08 09:22:57 [INFO] Validating Species 1...
+2026-12-08 09:22:57 [INFO] proteins in network but not fasta file: 0
+2026-12-08 09:22:57 [INFO] []
+2026-12-08 09:22:57 [INFO] Network nodes not in clusters: 255
+2026-12-08 09:22:57 [INFO] Cluster nodes not in network: 0
+2026-12-08 09:22:57 [INFO] Invalid FASTA IDs: 0
+2026-12-08 09:22:57 [INFO] Duplicate network edges: 0
+2026-12-08 09:22:57 [INFO] Validating Species 2...
+2026-12-08 09:22:57 [INFO] proteins in network but not fasta file: 0
+2026-12-08 09:22:57 [INFO] []
+2026-12-08 09:22:57 [INFO] Network nodes not in clusters: 1634
+2026-12-08 09:22:57 [INFO] Cluster nodes not in network: 1
+2026-12-08 09:22:57 [INFO] Invalid FASTA IDs: 0
+2026-12-08 09:22:58 [INFO] Duplicate network edges: 0
+2026-12-08 09:22:58 [INFO] Data validation complete.
+2026-12-08 09:22:58 [INFO] Building BLAST database for Species B...
+2026-12-08 09:22:58 [INFO] BLAST database created successfully.
+2026-12-08 09:22:58 [INFO] Running BLASTP: Species A against Species B...
+/Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/align_network.py:84: FutureWarning: ChainedAssignmentError: behaviour will change in pandas 3.0!
+You are setting values through chained assignment. Currently this works in certain cases, but when using Copy-on-Write (which will become the default behaviour in pandas 3.0) this will never work to update the original DataFrame or Series, because the intermediate object on which we are setting values will behave as a copy.
+A typical example is when you are setting values in a column of a DataFrame, like:
+
+df["col"][row_indexer] = value
+
+Use `df.loc[row_indexer, "col"] = values` instead, to perform the assignment in a single step and ensure this keeps updating the original `df`.
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+
+  blast_data["matching_score"] = blast_data["bit_score"]
+2026-12-08 09:24:16 [INFO] BLASTP completed successfully.
+2026-12-08 09:24:16 [INFO] BLAST results saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/example_runs/aspergillus_nidulans_vs_cryptococcus_neoformans/blast_results.csv
+2026-12-08 09:24:16 [INFO] RBLAST input saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/example_runs/aspergillus_nidulans_vs_cryptococcus_neoformans/rblast.tsv
+2026-12-08 09:24:17 [INFO] Running IsoRank...
+/Users/emilylight/miniforge3/envs/netalign/lib/python3.14/site-packages/netalign/approx_isorank/io_utils.py:21: FutureWarning: ChainedAssignmentError: behaviour will change in pandas 3.0!
+You are setting values through chained assignment. Currently this works in certain cases, but when using Copy-on-Write (which will become the default behaviour in pandas 3.0) this will never work to update the original DataFrame or Series, because the intermediate object on which we are setting values will behave as a copy.
+A typical example is when you are setting values in a column of a DataFrame, like:
+
+df["col"][row_indexer] = value
+
+Use `df.loc[row_indexer, "col"] = values` instead, to perform the assignment in a single step and ensure this keeps updating the original `df`.
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+
+  df[orgA] = df[orgA].apply(lambda x: nmapA[x])
+/Users/emilylight/miniforge3/envs/netalign/lib/python3.14/site-packages/netalign/approx_isorank/io_utils.py:22: FutureWarning: ChainedAssignmentError: behaviour will change in pandas 3.0!
+You are setting values through chained assignment. Currently this works in certain cases, but when using Copy-on-Write (which will become the default behaviour in pandas 3.0) this will never work to update the original DataFrame or Series, because the intermediate object on which we are setting values will behave as a copy.
+A typical example is when you are setting values in a column of a DataFrame, like:
+
+df["col"][row_indexer] = value
+
+Use `df.loc[row_indexer, "col"] = values` instead, to perform the assignment in a single step and ensure this keeps updating the original `df`.
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+
+  df[orgB] = df[orgB].apply(lambda x: nmapB[x])
+2026-12-08 09:24:19 [INFO] IsoRank completed successfully.
+2026-12-08 09:24:19 [INFO] IsoRank results saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/example_runs/aspergillus_nidulans_vs_cryptococcus_neoformans/isorank_results.tsv
+2026-12-08 09:24:19 [INFO] Mapping clusters between species...
+2026-12-08 09:24:19 [INFO] Number of cluster results: 0
+2026-12-08 09:24:19 [INFO] Cluster mapping results saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/example_runs/aspergillus_nidulans_vs_cryptococcus_neoformans/mapped.csv
+2026-12-08 09:24:19 [INFO] Unmapped proteins saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/example_runs/aspergillus_nidulans_vs_cryptococcus_neoformans/unmapped.csv
+       GCA_000011425  GCF_000149245  score
+15                53           4764   63.9
+16                53            800   62.8
+17                53           5270   61.2
+18                53           4860   52.0
+197              136           1631  306.0
+...              ...            ...    ...
+40297              5           2479   49.7
+40454            113           2524  165.0
+40455            113            367   55.1
+40456            113           1598   51.2
+40484            237           1226  439.0
+
+[2117 rows x 3 columns]
+Traceback (most recent call last):
+  File "/Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/main.py", line 158, in <module>
+    main()
+    ~~~~^^
+  File "/Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/main.py", line 115, in main
+    subgraph_extraction.create_subgraph(species_A_graph,species_B_graph, mapped_output_file, output_dir)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/subgraph_extraction.py", line 91, in create_subgraph
+    cluster_mapping = pd.read_csv(cluster_mapping_file, sep=",")
+  File "/Users/emilylight/miniforge3/envs/netalign/lib/python3.14/site-packages/pandas/io/parsers/readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "/Users/emilylight/miniforge3/envs/netalign/lib/python3.14/site-packages/pandas/io/parsers/readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "/Users/emilylight/miniforge3/envs/netalign/lib/python3.14/site-packages/pandas/io/parsers/readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/emilylight/miniforge3/envs/netalign/lib/python3.14/site-packages/pandas/io/parsers/readers.py", line 1898, in _make_engine
+    return mapping[engine](f, **self.options)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/emilylight/miniforge3/envs/netalign/lib/python3.14/site-packages/pandas/io/parsers/c_parser_wrapper.py", line 93, in __init__
+    self._reader = parsers.TextReader(src, **kwds)
+                   ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "parsers.pyx", line 581, in pandas._libs.parsers.TextReader.__cinit__
+pandas.errors.EmptyDataError: No columns to parse from file

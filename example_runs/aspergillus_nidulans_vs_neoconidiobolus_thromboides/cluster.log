@@ -1,0 +1,33 @@
+2026-12-08 09:38:43 [INFO] Loading PPI networks...
+2026-12-08 09:38:47 [INFO] Loading protein sequences...
+2026-12-08 09:38:47 [INFO] Loading clusters...
+2026-12-08 09:38:47 [INFO] /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/Fungi/aspergillus_nidulans/GCA_000011425_clusters.json /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/Fungi/neoconidiobolus_thromboides/GCA_025603075.1_clusters.json
+2026-12-08 09:38:47 [INFO] Cluster A: 0
+2026-12-08 09:38:47 [INFO] Validating Species 1...
+2026-12-08 09:38:47 [INFO] proteins in network but not fasta file: 0
+2026-12-08 09:38:47 [INFO] []
+2026-12-08 09:38:47 [INFO] Network nodes not in clusters: 255
+2026-12-08 09:38:47 [INFO] Cluster nodes not in network: 0
+2026-12-08 09:38:47 [INFO] Invalid FASTA IDs: 0
+2026-12-08 09:38:47 [INFO] Duplicate network edges: 0
+2026-12-08 09:38:47 [INFO] Validating Species 2...
+2026-12-08 09:38:47 [INFO] proteins in network but not fasta file: 0
+2026-12-08 09:38:47 [INFO] []
+2026-12-08 09:38:47 [INFO] Network nodes not in clusters: 49
+2026-12-08 09:38:47 [INFO] Cluster nodes not in network: 0
+2026-12-08 09:38:47 [INFO] Invalid FASTA IDs: 0
+2026-12-08 09:38:47 [INFO] Duplicate network edges: 0
+2026-12-08 09:38:47 [INFO] Data validation complete.
+2026-12-08 09:38:47 [INFO] Building BLAST database for Species B...
+2026-12-08 09:38:48 [INFO] BLAST database created successfully.
+2026-12-08 09:38:48 [INFO] Running BLASTP: Species A against Species B...
+2026-12-08 09:39:44 [INFO] BLASTP completed successfully.
+2026-12-08 09:39:44 [INFO] BLAST results saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/example_runs/aspergillus_nidulans_vs_neoconidiobolus_thromboides/blast_results.csv
+2026-12-08 09:39:44 [INFO] RBLAST input saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/example_runs/aspergillus_nidulans_vs_neoconidiobolus_thromboides/rblast.tsv
+2026-12-08 09:39:44 [INFO] Running IsoRank...
+2026-12-08 09:39:45 [INFO] IsoRank completed successfully.
+2026-12-08 09:39:45 [INFO] IsoRank results saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/example_runs/aspergillus_nidulans_vs_neoconidiobolus_thromboides/isorank_results.tsv
+2026-12-08 09:39:45 [INFO] Mapping clusters between species...
+2026-12-08 09:39:45 [INFO] Number of cluster results: 0
+2026-12-08 09:39:45 [INFO] Cluster mapping results saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/example_runs/aspergillus_nidulans_vs_neoconidiobolus_thromboides/mapped.csv
+2026-12-08 09:39:45 [INFO] Unmapped proteins saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/example_runs/aspergillus_nidulans_vs_neoconidiobolus_thromboides/unmapped.csv

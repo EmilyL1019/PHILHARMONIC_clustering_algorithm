@@ -1,0 +1,95 @@
+2026-12-08 07:38:13 [INFO] Loading PPI networks...
+2026-12-08 07:38:20 [INFO] Loading protein sequences...
+2026-12-08 07:38:20 [INFO] Loading clusters...
+2026-12-08 07:38:20 [INFO] /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/Fungi/anaeromyces_robustus/GCA_023515745_clusters.json /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/Fungi/coprinopsis_cinerea/GCF_000182895.1_clusters.json
+2026-12-08 07:38:20 [INFO] Cluster A: 0
+2026-12-08 07:38:20 [INFO] Validating Species 1...
+2026-12-08 07:38:20 [INFO] proteins in network but not fasta file: 232
+2026-12-08 07:38:20 [INFO] ['KAI3641978.1', 'KAI3642062.1', 'KAI3642137.1', 'KAI3642197.1', 'KAI3642234.1', 'KAI3642323.1', 'KAI3642388.1', 'KAI3642448.1', 'KAI3642456.1', 'KAI3642500.1', 'KAI3642531.1', 'KAI3642583.1', 'KAI3642597.1', 'KAI3642682.1', 'KAI3642734.1', 'KAI3642754.1', 'KAI3642862.1', 'KAI3642914.1', 'KAI3643109.1', 'KAI3643141.1', 'KAI3643220.1', 'KAI3643224.1', 'KAI3643233.1', 'KAI3643253.1', 'KAI3643444.1', 'KAI3643485.1', 'KAI3643529.1', 'KAI3643759.1', 'KAI3643811.1', 'KAI3643863.1', 'KAI3643913.1', 'KAI3643930.1', 'KAI3643934.1', 'KAI3643935.1', 'KAI3644016.1', 'KAI3644036.1', 'KAI3644064.1', 'KAI3644112.1', 'KAI3644160.1', 'KAI3644213.1', 'KAI3644340.1', 'KAI3644385.1', 'KAI3644408.1', 'KAI3644422.1', 'KAI3644458.1', 'KAI3644507.1', 'KAI3644559.1', 'KAI3644565.1', 'KAI3644643.1', 'KAI3644768.1', 'KAI3644790.1', 'KAI3644798.1', 'KAI3644804.1', 'KAI3644841.1', 'KAI3644842.1', 'KAI3645022.1', 'KAI3645055.1', 'KAI3645063.1', 'KAI3645175.1', 'KAI3645321.1', 'KAI3645356.1', 'KAI3645374.1', 'KAI3645378.1', 'KAI3645576.1', 'KAI3645591.1', 'KAI3645607.1', 'KAI3645608.1', 'KAI3645629.1', 'KAI3645741.1', 'KAI3645827.1', 'KAI3645855.1', 'KAI3645909.1', 'KAI3645976.1', 'KAI3645979.1', 'KAI3645988.1', 'KAI3646040.1', 'KAI3646081.1', 'KAI3646096.1', 'KAI3646100.1', 'KAI3646111.1', 'KAI3646160.1', 'KAI3646232.1', 'KAI3646267.1', 'KAI3646331.1', 'KAI3646337.1', 'KAI3646360.1', 'KAI3646405.1', 'KAI3646446.1', 'KAI3646541.1', 'KAI3646552.1', 'KAI3646598.1', 'KAI3646629.1', 'KAI3646723.1', 'KAI3646849.1', 'KAI3646856.1', 'KAI3646907.1', 'KAI3646961.1', 'KAI3646991.1', 'KAI3647210.1', 'KAI3647454.1', 'KAI3647485.1', 'KAI3647687.1', 'KAI3647709.1', 'KAI3647720.1', 'KAI3647773.1', 'KAI3647779.1', 'KAI3647813.1', 'KAI3647844.1', 'KAI3647846.1', 'KAI3647887.1', 'KAI3647918.1', 'KAI3647986.1', 'KAI3648009.1', 'KAI3648051.1', 'KAI3648180.1', 'KAI3648191.1', 'KAI3648193.1', 'KAI3648243.1', 'KAI3648268.1', 'KAI3648382.1', 'KAI3648398.1', 'KAI3648533.1', 'KAI3648538.1', 'KAI3648596.1', 'KAI3648611.1', 'KAI3648742.1', 'KAI3648903.1', 'KAI3648922.1', 'KAI3648971.1', 'KAI3649052.1', 'KAI3649124.1', 'KAI3649158.1', 'KAI3649281.1', 'KAI3649307.1', 'KAI3649392.1', 'KAI3649396.1', 'KAI3649475.1', 'KAI3649503.1', 'KAI3649522.1', 'KAI3649542.1', 'KAI3649661.1', 'KAI3649668.1', 'KAI3649684.1', 'KAI3649754.1', 'KAI3649965.1', 'KAI3650120.1', 'KAI3650164.1', 'KAI3650166.1', 'KAI3650233.1', 'KAI3650368.1', 'KAI3650384.1', 'KAI3650388.1', 'KAI3650419.1', 'KAI3650468.1', 'KAI3650495.1', 'KAI3650500.1', 'KAI3650534.1', 'KAI3650556.1', 'KAI3650627.1', 'KAI3650673.1', 'KAI3650739.1', 'KAI3650803.1', 'KAI3651049.1', 'KAI3651104.1', 'KAI3651211.1', 'KAI3651243.1', 'KAI3651276.1', 'KAI3651337.1', 'KAI3651338.1', 'KAI3651346.1', 'KAI3651367.1', 'KAI3651619.1', 'KAI3651641.1', 'KAI3651841.1', 'KAI3651981.1', 'KAI3652020.1', 'KAI3652149.1', 'KAI3652173.1', 'KAI3652400.1', 'KAI3652624.1', 'KAI3652632.1', 'KAI3652673.1', 'KAI3652674.1', 'KAI3652729.1', 'KAI3652821.1', 'KAI3652825.1', 'KAI3652885.1', 'KAI3653020.1', 'KAI3653022.1', 'KAI3653034.1', 'KAI3653130.1', 'KAI3653276.1', 'KAI3653328.1', 'KAI3653336.1', 'KAI3653352.1', 'KAI3653400.1', 'KAI3653471.1', 'KAI3653515.1', 'KAI3653725.1', 'KAI3653771.1', 'KAI3653788.1', 'KAI3653929.1', 'KAI3654052.1', 'KAI3654066.1', 'KAI3654109.1', 'KAI3654132.1', 'KAI3654138.1', 'KAI3654140.1', 'KAI3654166.1', 'KAI3654214.1', 'KAI3654312.1', 'KAI3654430.1', 'KAI3654527.1', 'KAI3654533.1', 'KAI3654557.1', 'KAI3654597.1', 'KAI3654601.1', 'KAI3654602.1', 'KAI3654615.1', 'KAI3654642.1', 'KAI3654700.1', 'KAI3654746.1', 'KAI3654749.1', 'KAI3654796.1', 'KAI3654851.1', 'KAI3654854.1', 'KAI3654918.1', 'KAI3655018.1', 'KAI3655053.1', 'KAI3655102.1', 'KAI3655109.1', 'KAI3655140.1']
+2026-12-08 07:38:20 [INFO] Network nodes not in clusters: 232
+2026-12-08 07:38:20 [INFO] Cluster nodes not in network: 0
+2026-12-08 07:38:20 [INFO] Invalid FASTA IDs: 0
+2026-12-08 07:38:20 [INFO] Duplicate network edges: 0
+2026-12-08 07:38:20 [INFO] Validating Species 2...
+2026-12-08 07:38:20 [INFO] proteins in network but not fasta file: 0
+2026-12-08 07:38:20 [INFO] []
+2026-12-08 07:38:20 [INFO] Network nodes not in clusters: 79
+2026-12-08 07:38:20 [INFO] Cluster nodes not in network: 0
+2026-12-08 07:38:20 [INFO] Invalid FASTA IDs: 0
+2026-12-08 07:38:20 [INFO] Duplicate network edges: 0
+2026-12-08 07:38:20 [INFO] Data validation complete.
+2026-12-08 07:38:20 [INFO] Building BLAST database for Species B...
+2026-12-08 07:38:21 [INFO] BLAST database created successfully.
+2026-12-08 07:38:21 [INFO] Running BLASTP: Species A against Species B...
+/Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/align_network.py:84: FutureWarning: ChainedAssignmentError: behaviour will change in pandas 3.0!
+You are setting values through chained assignment. Currently this works in certain cases, but when using Copy-on-Write (which will become the default behaviour in pandas 3.0) this will never work to update the original DataFrame or Series, because the intermediate object on which we are setting values will behave as a copy.
+A typical example is when you are setting values in a column of a DataFrame, like:
+
+df["col"][row_indexer] = value
+
+Use `df.loc[row_indexer, "col"] = values` instead, to perform the assignment in a single step and ensure this keeps updating the original `df`.
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+
+  blast_data["matching_score"] = blast_data["bit_score"]
+2026-12-08 07:40:45 [INFO] BLASTP completed successfully.
+2026-12-08 07:40:45 [INFO] BLAST results saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/example_runs/anaeromyces_robustus_vs_coprinopsis_cinerea/blast_results.csv
+2026-12-08 07:40:45 [INFO] RBLAST input saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/example_runs/anaeromyces_robustus_vs_coprinopsis_cinerea/rblast.tsv
+2026-12-08 07:40:45 [INFO] Running IsoRank...
+/Users/emilylight/miniforge3/envs/netalign/lib/python3.14/site-packages/netalign/approx_isorank/io_utils.py:21: FutureWarning: ChainedAssignmentError: behaviour will change in pandas 3.0!
+You are setting values through chained assignment. Currently this works in certain cases, but when using Copy-on-Write (which will become the default behaviour in pandas 3.0) this will never work to update the original DataFrame or Series, because the intermediate object on which we are setting values will behave as a copy.
+A typical example is when you are setting values in a column of a DataFrame, like:
+
+df["col"][row_indexer] = value
+
+Use `df.loc[row_indexer, "col"] = values` instead, to perform the assignment in a single step and ensure this keeps updating the original `df`.
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+
+  df[orgA] = df[orgA].apply(lambda x: nmapA[x])
+/Users/emilylight/miniforge3/envs/netalign/lib/python3.14/site-packages/netalign/approx_isorank/io_utils.py:22: FutureWarning: ChainedAssignmentError: behaviour will change in pandas 3.0!
+You are setting values through chained assignment. Currently this works in certain cases, but when using Copy-on-Write (which will become the default behaviour in pandas 3.0) this will never work to update the original DataFrame or Series, because the intermediate object on which we are setting values will behave as a copy.
+A typical example is when you are setting values in a column of a DataFrame, like:
+
+df["col"][row_indexer] = value
+
+Use `df.loc[row_indexer, "col"] = values` instead, to perform the assignment in a single step and ensure this keeps updating the original `df`.
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+
+  df[orgB] = df[orgB].apply(lambda x: nmapB[x])
+/Users/emilylight/miniforge3/envs/netalign/lib/python3.14/site-packages/netalign/approx_isorank/isorank_compute.py:51: RuntimeWarning: invalid value encountered in divide
+  E = E / np.sum(E)
+2026-12-08 07:40:47 [INFO] IsoRank completed successfully.
+2026-12-08 07:40:47 [INFO] IsoRank results saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/example_runs/anaeromyces_robustus_vs_coprinopsis_cinerea/isorank_results.tsv
+2026-12-08 07:40:47 [INFO] Mapping clusters between species...
+2026-12-08 07:40:47 [INFO] Number of cluster results: 0
+2026-12-08 07:40:47 [INFO] Cluster mapping results saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/example_runs/anaeromyces_robustus_vs_coprinopsis_cinerea/mapped.csv
+2026-12-08 07:40:47 [INFO] Unmapped proteins saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/example_runs/anaeromyces_robustus_vs_coprinopsis_cinerea/unmapped.csv
+Empty DataFrame
+Columns: [GCA_002104895, GCF_000182895, score]
+Index: []
+Traceback (most recent call last):
+  File "/Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/main.py", line 158, in <module>
+    main()
+    ~~~~^^
+  File "/Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/main.py", line 115, in main
+    subgraph_extraction.create_subgraph(species_A_graph,species_B_graph, mapped_output_file, output_dir)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/subgraph_extraction.py", line 91, in create_subgraph
+    cluster_mapping = pd.read_csv(cluster_mapping_file, sep=",")
+  File "/Users/emilylight/miniforge3/envs/netalign/lib/python3.14/site-packages/pandas/io/parsers/readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "/Users/emilylight/miniforge3/envs/netalign/lib/python3.14/site-packages/pandas/io/parsers/readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "/Users/emilylight/miniforge3/envs/netalign/lib/python3.14/site-packages/pandas/io/parsers/readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/emilylight/miniforge3/envs/netalign/lib/python3.14/site-packages/pandas/io/parsers/readers.py", line 1898, in _make_engine
+    return mapping[engine](f, **self.options)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/emilylight/miniforge3/envs/netalign/lib/python3.14/site-packages/pandas/io/parsers/c_parser_wrapper.py", line 93, in __init__
+    self._reader = parsers.TextReader(src, **kwds)
+                   ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "parsers.pyx", line 581, in pandas._libs.parsers.TextReader.__cinit__
+pandas.errors.EmptyDataError: No columns to parse from file

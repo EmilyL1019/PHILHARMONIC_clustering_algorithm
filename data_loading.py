@@ -80,6 +80,7 @@ def load_clusters_helper(cluster_file):
 
 # Load the clusters for both species
 def load_clusters(cluster_files):
+    logger.info("%s %s", cluster_files[0], cluster_files[1])
     clusters1 = load_clusters_helper(cluster_files[0])
     clusters2 = load_clusters_helper(cluster_files[1])
     return (clusters1, clusters2)

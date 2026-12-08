@@ -65,7 +65,7 @@ def load_node_mapping(mapping_file, cluster_proteins):
             cluster_mapping["species_B_id"]
         )
     )
-    logger.info("Loaded %d protein correspondences", len(protein_mapping))
+    logger.info("Loaded %d protein correspondences for %s", len(protein_mapping), mapping_file)
     return protein_mapping
 
 

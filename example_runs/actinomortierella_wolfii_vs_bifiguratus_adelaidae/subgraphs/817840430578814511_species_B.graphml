@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="OZJ06300.1" />
+    <node id="OZJ03334.1" />
+    <node id="OZJ04851.1" />
+    <node id="OZJ03736.1" />
+    <node id="OZJ01611.1" />
+    <edge source="OZJ06300.1" target="OZJ01611.1" />
+    <edge source="OZJ06300.1" target="OZJ04851.1" />
+    <edge source="OZJ04851.1" target="OZJ01611.1" />
+  </graph>
+</graphml>

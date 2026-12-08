@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="KAK9721799.1" />
+    <node id="KAK9744660.1" />
+    <node id="KAK9680720.1" />
+    <node id="KAK9707994.1" />
+    <node id="KAK9764443.1" />
+    <node id="KAK9723267.1" />
+    <node id="KAK9703434.1" />
+    <node id="KAK9766044.1" />
+    <node id="KAK9674652.1" />
+    <edge source="KAK9721799.1" target="KAK9674652.1" />
+    <edge source="KAK9721799.1" target="KAK9680720.1" />
+    <edge source="KAK9721799.1" target="KAK9703434.1" />
+    <edge source="KAK9721799.1" target="KAK9707994.1" />
+    <edge source="KAK9721799.1" target="KAK9744660.1" />
+    <edge source="KAK9721799.1" target="KAK9764443.1" />
+    <edge source="KAK9721799.1" target="KAK9766044.1" />
+    <edge source="KAK9744660.1" target="KAK9674652.1" />
+    <edge source="KAK9744660.1" target="KAK9680720.1" />
+    <edge source="KAK9744660.1" target="KAK9703434.1" />
+    <edge source="KAK9744660.1" target="KAK9707994.1" />
+    <edge source="KAK9744660.1" target="KAK9723267.1" />
+    <edge source="KAK9744660.1" target="KAK9764443.1" />
+    <edge source="KAK9744660.1" target="KAK9766044.1" />
+    <edge source="KAK9680720.1" target="KAK9703434.1" />
+    <edge source="KAK9680720.1" target="KAK9766044.1" />
+    <edge source="KAK9680720.1" target="KAK9764443.1" />
+    <edge source="KAK9707994.1" target="KAK9703434.1" />
+    <edge source="KAK9707994.1" target="KAK9766044.1" />
+    <edge source="KAK9764443.1" target="KAK9674652.1" />
+    <edge source="KAK9764443.1" target="KAK9703434.1" />
+    <edge source="KAK9764443.1" target="KAK9766044.1" />
+    <edge source="KAK9723267.1" target="KAK9674652.1" />
+    <edge source="KAK9723267.1" target="KAK9703434.1" />
+    <edge source="KAK9703434.1" target="KAK9674652.1" />
+    <edge source="KAK9766044.1" target="KAK9674652.1" />
+  </graph>
+</graphml>

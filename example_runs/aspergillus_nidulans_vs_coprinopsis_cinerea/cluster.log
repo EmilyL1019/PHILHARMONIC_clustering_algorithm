@@ -1,0 +1,33 @@
+2026-12-08 09:20:08 [INFO] Loading PPI networks...
+2026-12-08 09:20:15 [INFO] Loading protein sequences...
+2026-12-08 09:20:15 [INFO] Loading clusters...
+2026-12-08 09:20:15 [INFO] /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/Fungi/aspergillus_nidulans/GCA_000011425_clusters.json /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/Fungi/coprinopsis_cinerea/GCF_000182895.1_clusters.json
+2026-12-08 09:20:15 [INFO] Cluster A: 0
+2026-12-08 09:20:15 [INFO] Validating Species 1...
+2026-12-08 09:20:15 [INFO] proteins in network but not fasta file: 0
+2026-12-08 09:20:15 [INFO] []
+2026-12-08 09:20:15 [INFO] Network nodes not in clusters: 255
+2026-12-08 09:20:15 [INFO] Cluster nodes not in network: 0
+2026-12-08 09:20:15 [INFO] Invalid FASTA IDs: 0
+2026-12-08 09:20:15 [INFO] Duplicate network edges: 0
+2026-12-08 09:20:15 [INFO] Validating Species 2...
+2026-12-08 09:20:15 [INFO] proteins in network but not fasta file: 0
+2026-12-08 09:20:15 [INFO] []
+2026-12-08 09:20:15 [INFO] Network nodes not in clusters: 79
+2026-12-08 09:20:15 [INFO] Cluster nodes not in network: 0
+2026-12-08 09:20:15 [INFO] Invalid FASTA IDs: 0
+2026-12-08 09:20:15 [INFO] Duplicate network edges: 0
+2026-12-08 09:20:15 [INFO] Data validation complete.
+2026-12-08 09:20:15 [INFO] Building BLAST database for Species B...
+2026-12-08 09:20:16 [INFO] BLAST database created successfully.
+2026-12-08 09:20:16 [INFO] Running BLASTP: Species A against Species B...
+2026-12-08 09:22:32 [INFO] BLASTP completed successfully.
+2026-12-08 09:22:32 [INFO] BLAST results saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/example_runs/aspergillus_nidulans_vs_coprinopsis_cinerea/blast_results.csv
+2026-12-08 09:22:32 [INFO] RBLAST input saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/example_runs/aspergillus_nidulans_vs_coprinopsis_cinerea/rblast.tsv
+2026-12-08 09:22:32 [INFO] Running IsoRank...
+2026-12-08 09:22:34 [INFO] IsoRank completed successfully.
+2026-12-08 09:22:34 [INFO] IsoRank results saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/example_runs/aspergillus_nidulans_vs_coprinopsis_cinerea/isorank_results.tsv
+2026-12-08 09:22:34 [INFO] Mapping clusters between species...
+2026-12-08 09:22:34 [INFO] Number of cluster results: 0
+2026-12-08 09:22:34 [INFO] Cluster mapping results saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/example_runs/aspergillus_nidulans_vs_coprinopsis_cinerea/mapped.csv
+2026-12-08 09:22:34 [INFO] Unmapped proteins saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/example_runs/aspergillus_nidulans_vs_coprinopsis_cinerea/unmapped.csv

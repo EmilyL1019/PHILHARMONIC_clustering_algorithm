@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="KAF7760389.1" />
+    <node id="KAF7760334.1" />
+    <node id="KAF7771008.1" />
+    <node id="KAF7776245.1" />
+    <node id="KAF7775689.1" />
+    <node id="KAF7773370.1" />
+    <node id="KAF7763966.1" />
+    <node id="KAF7771857.1" />
+    <node id="KAF7778802.1" />
+    <node id="KAF7775756.1" />
+    <node id="KAF7760080.1" />
+    <node id="KAF7778755.1" />
+    <node id="KAF7773422.1" />
+    <edge source="KAF7760389.1" target="KAF7760080.1" />
+    <edge source="KAF7760389.1" target="KAF7778802.1" />
+    <edge source="KAF7760389.1" target="KAF7773422.1" />
+    <edge source="KAF7760334.1" target="KAF7771008.1" />
+    <edge source="KAF7760334.1" target="KAF7778755.1" />
+    <edge source="KAF7760334.1" target="KAF7778802.1" />
+    <edge source="KAF7760334.1" target="KAF7773422.1" />
+    <edge source="KAF7771008.1" target="KAF7773370.1" />
+    <edge source="KAF7771008.1" target="KAF7775756.1" />
+    <edge source="KAF7771008.1" target="KAF7778802.1" />
+    <edge source="KAF7776245.1" target="KAF7773370.1" />
+    <edge source="KAF7776245.1" target="KAF7778755.1" />
+    <edge source="KAF7775689.1" target="KAF7760080.1" />
+    <edge source="KAF7775689.1" target="KAF7775756.1" />
+    <edge source="KAF7773370.1" target="KAF7763966.1" />
+    <edge source="KAF7773370.1" target="KAF7778755.1" />
+    <edge source="KAF7773370.1" target="KAF7778802.1" />
+    <edge source="KAF7763966.1" target="KAF7778755.1" />
+    <edge source="KAF7763966.1" target="KAF7778802.1" />
+    <edge source="KAF7771857.1" target="KAF7760080.1" />
+    <edge source="KAF7771857.1" target="KAF7773422.1" />
+    <edge source="KAF7771857.1" target="KAF7775756.1" />
+    <edge source="KAF7771857.1" target="KAF7778802.1" />
+    <edge source="KAF7778802.1" target="KAF7773422.1" />
+    <edge source="KAF7778802.1" target="KAF7775756.1" />
+    <edge source="KAF7778802.1" target="KAF7778755.1" />
+    <edge source="KAF7775756.1" target="KAF7773422.1" />
+    <edge source="KAF7775756.1" target="KAF7778755.1" />
+    <edge source="KAF7778755.1" target="KAF7773422.1" />
+  </graph>
+</graphml>

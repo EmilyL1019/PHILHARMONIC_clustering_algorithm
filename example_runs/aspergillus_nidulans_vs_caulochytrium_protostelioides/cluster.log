@@ -1,0 +1,33 @@
+2026-12-08 09:18:49 [INFO] Loading PPI networks...
+2026-12-08 09:18:52 [INFO] Loading protein sequences...
+2026-12-08 09:18:52 [INFO] Loading clusters...
+2026-12-08 09:18:52 [INFO] /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/Fungi/aspergillus_nidulans/GCA_000011425_clusters.json /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/Fungi/caulochytrium_protostelioides/GCA_003615045.1_clusters.json
+2026-12-08 09:18:52 [INFO] Cluster A: 0
+2026-12-08 09:18:52 [INFO] Validating Species 1...
+2026-12-08 09:18:52 [INFO] proteins in network but not fasta file: 0
+2026-12-08 09:18:52 [INFO] []
+2026-12-08 09:18:52 [INFO] Network nodes not in clusters: 255
+2026-12-08 09:18:52 [INFO] Cluster nodes not in network: 0
+2026-12-08 09:18:52 [INFO] Invalid FASTA IDs: 0
+2026-12-08 09:18:52 [INFO] Duplicate network edges: 0
+2026-12-08 09:18:52 [INFO] Validating Species 2...
+2026-12-08 09:18:52 [INFO] proteins in network but not fasta file: 0
+2026-12-08 09:18:52 [INFO] []
+2026-12-08 09:18:52 [INFO] Network nodes not in clusters: 19
+2026-12-08 09:18:52 [INFO] Cluster nodes not in network: 0
+2026-12-08 09:18:52 [INFO] Invalid FASTA IDs: 0
+2026-12-08 09:18:52 [INFO] Duplicate network edges: 0
+2026-12-08 09:18:52 [INFO] Data validation complete.
+2026-12-08 09:18:52 [INFO] Building BLAST database for Species B...
+2026-12-08 09:18:52 [INFO] BLAST database created successfully.
+2026-12-08 09:18:52 [INFO] Running BLASTP: Species A against Species B...
+2026-12-08 09:20:06 [INFO] BLASTP completed successfully.
+2026-12-08 09:20:06 [INFO] BLAST results saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/example_runs/aspergillus_nidulans_vs_caulochytrium_protostelioides/blast_results.csv
+2026-12-08 09:20:06 [INFO] RBLAST input saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/example_runs/aspergillus_nidulans_vs_caulochytrium_protostelioides/rblast.tsv
+2026-12-08 09:20:06 [INFO] Running IsoRank...
+2026-12-08 09:20:07 [INFO] IsoRank completed successfully.
+2026-12-08 09:20:07 [INFO] IsoRank results saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/example_runs/aspergillus_nidulans_vs_caulochytrium_protostelioides/isorank_results.tsv
+2026-12-08 09:20:07 [INFO] Mapping clusters between species...
+2026-12-08 09:20:07 [INFO] Number of cluster results: 0
+2026-12-08 09:20:07 [INFO] Cluster mapping results saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/example_runs/aspergillus_nidulans_vs_caulochytrium_protostelioides/mapped.csv
+2026-12-08 09:20:07 [INFO] Unmapped proteins saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/example_runs/aspergillus_nidulans_vs_caulochytrium_protostelioides/unmapped.csv

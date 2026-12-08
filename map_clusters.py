@@ -28,6 +28,7 @@ def mapping(clusters, isorank_data):
     protein_mapping = build_protein_mapping(isorank_data)
     cluster_results = {}
     for cluster_id, cluster_data in clusters.items():
+        logger.info("Cluster_id: %s", cluster_id)
         members = cluster_data["members"]
         mapped_proteins = []
         unmapped_proteins = []
@@ -41,6 +42,10 @@ def mapping(clusters, isorank_data):
             "species_B_proteins": mapped_proteins,
             "unmapped_species_A": unmapped_proteins
         }
+        if len(cluster_results) == 1:
+            logger.info("First cluster result: %s", cluster_results[cluster_id])
+    logger.info("Number of cluster results: %d", len(cluster_results))
+
     return cluster_results
 
 
@@ -117,7 +122,7 @@ def map_species_B_nodes(species_B_graph, protein_mapping):
 
 
 # Load protein correspondences for a specific cluster.
-def load_node_mapping(mapping_file, cluster_proteins):
+def load_node_mapping(mapping_file, cluster_proteins, cluster_id):
     mapping_data = pd.read_csv(mapping_file, sep="\t")
 
     # Keep only Species A proteins belonging to this cluster
@@ -128,5 +133,37 @@ def load_node_mapping(mapping_file, cluster_proteins):
     # Create Species A -> Species B dictionary
     protein_mapping = dict(zip(cluster_mapping["species_A_id"], cluster_mapping["species_B_id"]))
 
-    logger.info("Loaded %d protein correspondences", len(protein_mapping))
+    logger.info(f"Loaded %d protein correspondences for cluster %s", len(protein_mapping), cluster_id)
     return protein_mapping
+
+
+def find_species_B_cluster(species_A_cluster_id, species_A_clusters, species_B_clusters, isorank_data):
+    # Get proteins belonging to the Species A cluster
+    species_A_proteins = set(species_A_clusters[species_A_cluster_id])
+
+    # Get IsoRank mappings for proteins in this Species A cluster
+    cluster_mappings = isorank_data[isorank_data["species_A_id"].isin(species_A_proteins) ]
+
+    mapped_species_B = set(cluster_mappings["species_B_id"])
+
+    if not mapped_species_B:
+        return None, 0
+
+    # Find the Species B cluster with the greatest overlap
+    cluster_overlaps: dict[str, int] = {}
+
+    for species_B_cluster_id, proteins in species_B_clusters.items():
+        overlap = len(mapped_species_B & set(proteins))
+        cluster_overlaps[str(species_B_cluster_id)] = overlap
+
+    if not cluster_overlaps:
+        return None, 0
+
+    best_species_B_cluster = max(
+        cluster_overlaps,
+        key=lambda cluster_id: cluster_overlaps[cluster_id]
+    )
+
+    best_overlap = cluster_overlaps[best_species_B_cluster]
+
+    return best_species_B_cluster, best_overlap

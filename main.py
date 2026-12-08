@@ -70,6 +70,7 @@ def main():
 
     logger.info("Loading clusters...")
     species_A_clusters, species_B_clusters = data_loading.load_clusters([species_A_clusters, species_B_clusters])
+    logger.info("Cluster A: %d", len(species_A_clusters))
 
     # Validate all data
     logger.info("Validating Species 1...")
@@ -119,27 +120,39 @@ def main():
 
     for species_A_file in subgraphs_dir.glob("*_species_A.graphml"):
         # Calculate metrics
-        cluster_id = species_A_file.stem.replace("_species_A", "")
-        species_B_file = (subgraphs_dir / f"{cluster_id}_species_B.graphml")
+        species_A_cluster_id = species_A_file.stem.replace("_species_A", "")
+        species_B_file = (subgraphs_dir / f"{species_A_cluster_id}_species_B.graphml")
+
 
         # Load subgraphs
         species_A_subgraph = subgraph_extraction.load_graph(species_A_file)
         species_B_subgraph = subgraph_extraction.load_graph(species_B_file)
         if species_A_subgraph is None or species_B_graph is None:
-            logger.warning("Could not load subgraphs for cluster %s.", cluster_id)
+            logger.warning("Could not load subgraphs for cluster %s.", species_A_cluster_id)
             continue
 
         # Load protein correspondences for this cluster
-        protein_mapping = map_clusters.load_node_mapping(isorank_output, list(species_A_subgraph.nodes))
+        protein_mapping = map_clusters.load_node_mapping(isorank_output, list(species_A_subgraph.nodes()), species_A_cluster_id)
+
+        # Map Species B nodes to Species A IDs
+        mapped_species_B = map_clusters.map_species_B_nodes(species_B_subgraph, protein_mapping)
+
+        # Identify corresponding Species B cluster
+        species_B_cluster_id, cluster_overlap = map_clusters.find_species_B_cluster(species_A_cluster_id, species_A_clusters, species_B_clusters, isorank_data)
+        logger.info("Species A cluster %s maps to Species B cluster %s (%s proteins)", species_A_cluster_id, species_B_cluster_id, cluster_overlap)
 
         # Collect metrics on clusters
-        metrics = connectivity_metrics.extract_connectivity_results(species_A_file, species_A_subgraph, species_B_subgraph, protein_mapping)
+        print(f"Species A subgraph type: {type(species_A_subgraph)}")
+        metrics = connectivity_metrics.calculate_connectivity_metrics(species_A_accession, species_A_cluster_id, species_A_fasta, species_A_subgraph, species_B_accession, species_B_fasta, species_B_subgraph, mapped_species_B, output_dir)
         if metrics:
             connectivity_results.append(metrics)
 
     # Save connectivy results
     connectivity_metrics.write_connectivity_metrics(connectivity_results, output_dir / "connectivity_metrics.csv")
     logger.info("Connectivity metrics calculation complete.")
+
+    connectivity_metrics.summarize_connectivity_metrics(connectivity_results, output_dir / "summary")
+    logger.info("Connectivity metrics summary complete.")
 
 if __name__ == "__main__":
     main()

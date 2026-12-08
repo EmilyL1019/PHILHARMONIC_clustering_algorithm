@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="XP_021875669.1" />
+    <node id="XP_021880520.1" />
+    <node id="XP_021879675.1" />
+    <node id="XP_021875919.1" />
+    <node id="XP_021880514.1" />
+    <node id="XP_021883263.1" />
+    <node id="XP_021876644.1" />
+    <node id="XP_021881555.1" />
+    <node id="XP_021886102.1" />
+    <edge source="XP_021875669.1" target="XP_021880514.1" />
+    <edge source="XP_021875669.1" target="XP_021880520.1" />
+    <edge source="XP_021875669.1" target="XP_021876644.1" />
+    <edge source="XP_021875669.1" target="XP_021886102.1" />
+    <edge source="XP_021875669.1" target="XP_021881555.1" />
+    <edge source="XP_021880520.1" target="XP_021875919.1" />
+    <edge source="XP_021880520.1" target="XP_021876644.1" />
+    <edge source="XP_021880520.1" target="XP_021880514.1" />
+    <edge source="XP_021880520.1" target="XP_021881555.1" />
+    <edge source="XP_021880520.1" target="XP_021883263.1" />
+    <edge source="XP_021880520.1" target="XP_021886102.1" />
+    <edge source="XP_021879675.1" target="XP_021875919.1" />
+    <edge source="XP_021879675.1" target="XP_021880514.1" />
+    <edge source="XP_021879675.1" target="XP_021886102.1" />
+    <edge source="XP_021875919.1" target="XP_021880514.1" />
+    <edge source="XP_021875919.1" target="XP_021886102.1" />
+    <edge source="XP_021880514.1" target="XP_021876644.1" />
+    <edge source="XP_021880514.1" target="XP_021881555.1" />
+    <edge source="XP_021880514.1" target="XP_021886102.1" />
+    <edge source="XP_021883263.1" target="XP_021886102.1" />
+    <edge source="XP_021876644.1" target="XP_021881555.1" />
+    <edge source="XP_021876644.1" target="XP_021886102.1" />
+    <edge source="XP_021881555.1" target="XP_021886102.1" />
+  </graph>
+</graphml>

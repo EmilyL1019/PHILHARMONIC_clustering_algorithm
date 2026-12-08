@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="XP_960926.3" />
+    <node id="XP_958415.1" />
+    <node id="XP_011395300.1" />
+    <node id="XP_962960.3" />
+    <node id="XP_964519.3" />
+    <node id="XP_001728079.1" />
+    <edge source="XP_960926.3" target="XP_001728079.1" />
+    <edge source="XP_960926.3" target="XP_958415.1" />
+    <edge source="XP_960926.3" target="XP_962960.3" />
+    <edge source="XP_960926.3" target="XP_964519.3" />
+    <edge source="XP_958415.1" target="XP_001728079.1" />
+    <edge source="XP_958415.1" target="XP_011395300.1" />
+    <edge source="XP_958415.1" target="XP_964519.3" />
+    <edge source="XP_958415.1" target="XP_962960.3" />
+    <edge source="XP_011395300.1" target="XP_001728079.1" />
+    <edge source="XP_962960.3" target="XP_001728079.1" />
+    <edge source="XP_964519.3" target="XP_001728079.1" />
+  </graph>
+</graphml>

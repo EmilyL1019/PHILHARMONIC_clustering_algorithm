@@ -120,5 +120,6 @@ The statistics include:
 - `edge_density_A`: Fraction of possible interactions present in species A.
 - `edge_density_B`: Fraction of possible interactions present in species B.
 - `mapping_coverage`: Percentage of original species A cluster proteins successfully mapped to species B.
+- `MASH_distance`: Estimate genetic distances between whole genomes using the MinHash dimensionality-reduction technique.
 
 **Output:** `connectivity_metrics.csv`

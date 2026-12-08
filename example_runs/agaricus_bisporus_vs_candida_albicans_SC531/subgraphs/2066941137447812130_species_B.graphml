@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="XP_721692.1" />
+    <node id="XP_711983.1" />
+    <node id="XP_717098.1" />
+    <node id="XP_719823.2" />
+    <node id="XP_712333.2" />
+    <node id="XP_711351.1" />
+    <node id="XP_718181.1" />
+    <node id="XP_717912.1" />
+    <edge source="XP_721692.1" target="XP_711351.1" />
+    <edge source="XP_721692.1" target="XP_711983.1" />
+    <edge source="XP_721692.1" target="XP_712333.2" />
+    <edge source="XP_721692.1" target="XP_717098.1" />
+    <edge source="XP_721692.1" target="XP_718181.1" />
+    <edge source="XP_721692.1" target="XP_717912.1" />
+    <edge source="XP_721692.1" target="XP_719823.2" />
+    <edge source="XP_711983.1" target="XP_711351.1" />
+    <edge source="XP_711983.1" target="XP_712333.2" />
+    <edge source="XP_711983.1" target="XP_717098.1" />
+    <edge source="XP_711983.1" target="XP_717912.1" />
+    <edge source="XP_711983.1" target="XP_718181.1" />
+    <edge source="XP_711983.1" target="XP_719823.2" />
+    <edge source="XP_717098.1" target="XP_711351.1" />
+    <edge source="XP_717098.1" target="XP_712333.2" />
+    <edge source="XP_717098.1" target="XP_719823.2" />
+    <edge source="XP_717098.1" target="XP_717912.1" />
+    <edge source="XP_717098.1" target="XP_718181.1" />
+    <edge source="XP_719823.2" target="XP_711351.1" />
+    <edge source="XP_719823.2" target="XP_712333.2" />
+    <edge source="XP_719823.2" target="XP_718181.1" />
+    <edge source="XP_719823.2" target="XP_717912.1" />
+    <edge source="XP_712333.2" target="XP_717912.1" />
+    <edge source="XP_712333.2" target="XP_718181.1" />
+    <edge source="XP_711351.1" target="XP_717912.1" />
+    <edge source="XP_711351.1" target="XP_718181.1" />
+    <edge source="XP_718181.1" target="XP_717912.1" />
+  </graph>
+</graphml>
