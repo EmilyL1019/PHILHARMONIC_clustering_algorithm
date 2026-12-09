@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
 <graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
   <graph edgedefault="undirected">
-    <node id="OMH78964.1" />
-    <node id="OMH83480.1" />
     <node id="OMH81833.1" />
-    <edge source="OMH83480.1" target="OMH81833.1" />
+    <node id="OMH83480.1" />
+    <node id="OMH78964.1" />
+    <edge source="OMH81833.1" target="OMH83480.1" />
   </graph>
 </graphml>

@@ -2,11 +2,11 @@
 <graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
   <graph edgedefault="undirected">
     <node id="OMH86105.1" />
-    <node id="OMH79733.1" />
     <node id="OMH81627.1" />
+    <node id="OMH81706.1" />
     <node id="OMH82496.1" />
     <node id="OMH85250.1" />
-    <node id="OMH81706.1" />
-    <edge source="OMH82496.1" target="OMH81706.1" />
+    <node id="OMH79733.1" />
+    <edge source="OMH81706.1" target="OMH82496.1" />
   </graph>
 </graphml>
