@@ -9,12 +9,13 @@ from netalign.approx_isorank.aisorank import (
     compute_isorank,
     compute_pairs,
 )
+from threadpoolctl import threadpool_limits
 
 logger = logging.getLogger(__name__)
 
 # Run BLASTP to identify sequence similarities between two species
 # Species A is the query; Species B is the BLAST protein database
-def run_blastp(species_A_fasta, species_A_accession, species_B_fasta, species_B_accession, output_dir):
+def run_blastp(species_A_fasta, species_A_accession, species_B_fasta, species_B_accession, output_dir, cores=1):
     species_A_fasta = Path(species_A_fasta)
     species_B_fasta = Path(species_B_fasta)
     output_dir = Path(output_dir)
@@ -54,7 +55,7 @@ def run_blastp(species_A_fasta, species_A_accession, species_B_fasta, species_B_
             "-outfmt",
             "6 qseqid sseqid pident length qlen slen evalue bitscore",
             "-evalue", "1e-5",
-            "-num_threads", "8"
+            "-num_threads", str(cores)
         ],
         check=True,
         capture_output=True,
@@ -121,9 +122,7 @@ def convert_to_rblast(blast_csv, species_A_accession, species_B_accession, rblas
 
 
 # Run isorank on the two sequences
-def run_isorank(species_A_network, species_B_network, rblast_file, output_file):
-
-
+def run_isorank(species_A_network, species_B_network, rblast_file, output_file, cores=1):
     # Load networks and RBLAST results
     net_A = pd.read_csv(species_A_network, sep="\t", header=None)
     net_B = pd.read_csv(species_B_network, sep="\t", header=None)

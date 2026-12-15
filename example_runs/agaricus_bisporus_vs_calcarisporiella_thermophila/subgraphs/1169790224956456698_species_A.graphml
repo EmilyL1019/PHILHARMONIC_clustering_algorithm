@@ -4,13 +4,13 @@
     <node id="KAF7759786.1" />
     <node id="KAF7761730.1" />
     <node id="KAF7762331.1" />
+    <node id="KAF7770493.1" />
     <node id="KAF7761961.1" />
     <node id="KAF7767924.1" />
-    <node id="KAF7770493.1" />
     <edge source="KAF7759786.1" target="KAF7770493.1" />
     <edge source="KAF7761730.1" target="KAF7770493.1" />
     <edge source="KAF7762331.1" target="KAF7770493.1" />
-    <edge source="KAF7761961.1" target="KAF7770493.1" />
-    <edge source="KAF7767924.1" target="KAF7770493.1" />
+    <edge source="KAF7770493.1" target="KAF7761961.1" />
+    <edge source="KAF7770493.1" target="KAF7767924.1" />
   </graph>
 </graphml>

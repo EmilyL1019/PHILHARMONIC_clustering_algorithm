@@ -3,8 +3,8 @@
   <graph edgedefault="undirected">
     <node id="XP_003072591.1" />
     <node id="XP_003072639.1" />
-    <node id="XP_003073747.1" />
     <node id="XP_003072627.1" />
-    <edge source="XP_003073747.1" target="XP_003072627.1" />
+    <node id="XP_003073747.1" />
+    <edge source="XP_003072627.1" target="XP_003073747.1" />
   </graph>
 </graphml>

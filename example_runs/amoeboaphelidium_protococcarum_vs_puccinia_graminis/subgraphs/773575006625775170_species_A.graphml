@@ -4,12 +4,12 @@
     <node id="KAI3654340.1" />
     <node id="KAI3649247.1" />
     <node id="KAI3651076.1" />
-    <node id="KAI3646239.1" />
-    <node id="KAI3653078.1" />
-    <node id="KAI3654834.1" />
-    <node id="KAI3642767.1" />
     <node id="KAI3652626.1" />
     <node id="KAI3652403.1" />
+    <node id="KAI3653078.1" />
+    <node id="KAI3646239.1" />
+    <node id="KAI3654834.1" />
+    <node id="KAI3642767.1" />
     <edge source="KAI3654340.1" target="KAI3646239.1" />
     <edge source="KAI3654340.1" target="KAI3649247.1" />
     <edge source="KAI3654340.1" target="KAI3651076.1" />
@@ -23,8 +23,8 @@
     <edge source="KAI3651076.1" target="KAI3646239.1" />
     <edge source="KAI3651076.1" target="KAI3654834.1" />
     <edge source="KAI3651076.1" target="KAI3652626.1" />
-    <edge source="KAI3646239.1" target="KAI3652403.1" />
-    <edge source="KAI3653078.1" target="KAI3652626.1" />
+    <edge source="KAI3652626.1" target="KAI3653078.1" />
+    <edge source="KAI3652403.1" target="KAI3646239.1" />
     <edge source="KAI3653078.1" target="KAI3654834.1" />
   </graph>
 </graphml>

@@ -24,6 +24,12 @@ def arg_parser():
         help="Path to the log file",
         default=None
     )
+    parser.add_argument(
+        "--cores",
+        type=int,
+        default=1,
+        help="Number of CPU cores to use (default: 1)"
+    )
 
     return parser.parse_args()
 
@@ -52,6 +58,11 @@ def main():
 
     configure_logging(args.log_file)
     logger = logging.getLogger(__name__)
+
+    if args.cores < 1:
+        raise ValueError("Number of cores must be at least 1")
+
+    cores = args.cores
 
     species_A_dir = args.species_A_dir
     species_B_dir = args.species_B_dir
@@ -82,7 +93,7 @@ def main():
 
     # Complete network Alignment
     # Run BLASTP
-    blast_results = align_network.run_blastp(species_A_fasta, species_A_accession, species_B_fasta,  species_B_accession, output_dir)
+    blast_results = align_network.run_blastp(species_A_fasta, species_A_accession, species_B_fasta, species_B_accession, output_dir, cores)
 
     # Convert BLAST results to RBLAST format
     rblast_file = output_dir / "rblast.tsv"
@@ -96,7 +107,7 @@ def main():
     # Run IsoRank
     logger.info("Running IsoRank...")
     isorank_output = output_dir / "isorank_results.tsv"
-    align_network.run_isorank(species_A_net, species_B_net, rblast_file, isorank_output)
+    align_network.run_isorank(species_A_net, species_B_net, rblast_file, isorank_output, cores)
 
     # Delete the unnecessary files from the output directory
     for file in output_dir.glob("*_db.*"):
@@ -143,7 +154,9 @@ def main():
 
         # Collect metrics on clusters
         print(f"Species A subgraph type: {type(species_A_subgraph)}")
-        metrics = connectivity_metrics.calculate_connectivity_metrics(species_A_accession, species_A_cluster_id, species_A_fasta, species_A_subgraph, species_B_accession, species_B_fasta, species_B_subgraph, mapped_species_B, output_dir)
+        species_A_sequences = connectivity_metrics.load_sequences(species_A_fasta)
+        species_B_sequences = connectivity_metrics.load_sequences(species_B_fasta)
+        metrics = connectivity_metrics.calculate_connectivity_metrics(species_A_accession, species_A_cluster_id, species_A_sequences, species_A_subgraph, species_B_accession, species_B_sequences, species_B_subgraph, mapped_species_B, output_dir)
         if metrics:
             connectivity_results.append(metrics)
 

@@ -3,10 +3,10 @@
   <graph edgedefault="undirected">
     <node id="XP_003329821.2" />
     <node id="XP_003329195.1" />
-    <node id="XP_003333072.2" />
-    <node id="XP_003333059.1" />
     <node id="XP_003336847.2" />
+    <node id="XP_003333072.2" />
     <node id="XP_003327064.1" />
+    <node id="XP_003333059.1" />
     <edge source="XP_003329821.2" target="XP_003327064.1" />
     <edge source="XP_003329821.2" target="XP_003329195.1" />
     <edge source="XP_003329821.2" target="XP_003333059.1" />
@@ -15,11 +15,11 @@
     <edge source="XP_003329195.1" target="XP_003327064.1" />
     <edge source="XP_003329195.1" target="XP_003333072.2" />
     <edge source="XP_003329195.1" target="XP_003336847.2" />
+    <edge source="XP_003336847.2" target="XP_003327064.1" />
+    <edge source="XP_003336847.2" target="XP_003333059.1" />
+    <edge source="XP_003336847.2" target="XP_003333072.2" />
     <edge source="XP_003333072.2" target="XP_003327064.1" />
     <edge source="XP_003333072.2" target="XP_003333059.1" />
-    <edge source="XP_003333072.2" target="XP_003336847.2" />
-    <edge source="XP_003333059.1" target="XP_003327064.1" />
-    <edge source="XP_003333059.1" target="XP_003336847.2" />
-    <edge source="XP_003336847.2" target="XP_003327064.1" />
+    <edge source="XP_003327064.1" target="XP_003333059.1" />
   </graph>
 </graphml>

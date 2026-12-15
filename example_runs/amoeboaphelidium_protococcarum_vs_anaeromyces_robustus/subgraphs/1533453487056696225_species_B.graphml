@@ -1,8 +1,19 @@
 <?xml version='1.0' encoding='utf-8'?>
 <graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
   <graph edgedefault="undirected">
-    <node id="KAI3644458.1" />
-    <node id="KAI3643935.1" />
-    <node id="KAI3650673.1" />
+    <node id="ORX83334.1" />
+    <node id="ORX83810.1" />
+    <node id="ORX84226.1" />
+    <node id="ORX77030.1" />
+    <node id="ORX75720.1" />
+    <node id="ORX77596.1" />
+    <node id="ORX71688.1" />
+    <node id="ORX84596.1" />
+    <node id="ORX86363.1" />
+    <node id="ORX87666.1" />
+    <edge source="ORX83334.1" target="ORX77596.1" />
+    <edge source="ORX83334.1" target="ORX87666.1" />
+    <edge source="ORX83810.1" target="ORX75720.1" />
+    <edge source="ORX77596.1" target="ORX87666.1" />
   </graph>
 </graphml>

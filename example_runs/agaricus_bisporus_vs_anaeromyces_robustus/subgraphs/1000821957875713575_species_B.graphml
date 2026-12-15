@@ -1,4 +1,60 @@
 <?xml version='1.0' encoding='utf-8'?>
 <graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
-  <graph edgedefault="undirected" />
+  <graph edgedefault="undirected">
+    <node id="ORX82253.1" />
+    <node id="ORX76517.1" />
+    <node id="ORX64728.1" />
+    <node id="ORX83477.1" />
+    <node id="ORX86054.1" />
+    <node id="ORX84392.1" />
+    <node id="ORX83814.1" />
+    <node id="ORX78599.1" />
+    <node id="ORX72579.1" />
+    <node id="ORX77121.1" />
+    <edge source="ORX82253.1" target="ORX64728.1" />
+    <edge source="ORX82253.1" target="ORX72579.1" />
+    <edge source="ORX82253.1" target="ORX76517.1" />
+    <edge source="ORX82253.1" target="ORX77121.1" />
+    <edge source="ORX82253.1" target="ORX78599.1" />
+    <edge source="ORX82253.1" target="ORX83477.1" />
+    <edge source="ORX82253.1" target="ORX83814.1" />
+    <edge source="ORX82253.1" target="ORX84392.1" />
+    <edge source="ORX82253.1" target="ORX86054.1" />
+    <edge source="ORX76517.1" target="ORX64728.1" />
+    <edge source="ORX76517.1" target="ORX72579.1" />
+    <edge source="ORX76517.1" target="ORX78599.1" />
+    <edge source="ORX76517.1" target="ORX77121.1" />
+    <edge source="ORX76517.1" target="ORX83477.1" />
+    <edge source="ORX76517.1" target="ORX83814.1" />
+    <edge source="ORX76517.1" target="ORX84392.1" />
+    <edge source="ORX76517.1" target="ORX86054.1" />
+    <edge source="ORX64728.1" target="ORX78599.1" />
+    <edge source="ORX64728.1" target="ORX77121.1" />
+    <edge source="ORX64728.1" target="ORX72579.1" />
+    <edge source="ORX64728.1" target="ORX86054.1" />
+    <edge source="ORX64728.1" target="ORX84392.1" />
+    <edge source="ORX64728.1" target="ORX83814.1" />
+    <edge source="ORX64728.1" target="ORX83477.1" />
+    <edge source="ORX83477.1" target="ORX72579.1" />
+    <edge source="ORX83477.1" target="ORX77121.1" />
+    <edge source="ORX83477.1" target="ORX78599.1" />
+    <edge source="ORX83477.1" target="ORX86054.1" />
+    <edge source="ORX83477.1" target="ORX84392.1" />
+    <edge source="ORX83477.1" target="ORX83814.1" />
+    <edge source="ORX86054.1" target="ORX72579.1" />
+    <edge source="ORX86054.1" target="ORX77121.1" />
+    <edge source="ORX86054.1" target="ORX78599.1" />
+    <edge source="ORX86054.1" target="ORX83814.1" />
+    <edge source="ORX86054.1" target="ORX84392.1" />
+    <edge source="ORX84392.1" target="ORX72579.1" />
+    <edge source="ORX84392.1" target="ORX77121.1" />
+    <edge source="ORX84392.1" target="ORX78599.1" />
+    <edge source="ORX84392.1" target="ORX83814.1" />
+    <edge source="ORX83814.1" target="ORX72579.1" />
+    <edge source="ORX83814.1" target="ORX77121.1" />
+    <edge source="ORX83814.1" target="ORX78599.1" />
+    <edge source="ORX78599.1" target="ORX72579.1" />
+    <edge source="ORX78599.1" target="ORX77121.1" />
+    <edge source="ORX72579.1" target="ORX77121.1" />
+  </graph>
 </graphml>

@@ -3,12 +3,12 @@
   <graph edgedefault="undirected">
     <node id="KAI3644768.1" />
     <node id="KAI3645687.1" />
-    <node id="KAI3644941.1" />
     <node id="KAI3642197.1" />
+    <node id="KAI3644941.1" />
     <edge source="KAI3644768.1" target="KAI3644941.1" />
     <edge source="KAI3644768.1" target="KAI3645687.1" />
     <edge source="KAI3645687.1" target="KAI3642197.1" />
     <edge source="KAI3645687.1" target="KAI3644941.1" />
-    <edge source="KAI3644941.1" target="KAI3642197.1" />
+    <edge source="KAI3642197.1" target="KAI3644941.1" />
   </graph>
 </graphml>

@@ -3,17 +3,17 @@
   <graph edgedefault="undirected">
     <node id="NP_595369.1" />
     <node id="NP_595155.1" />
-    <node id="NP_595406.1" />
     <node id="NP_595810.1" />
     <node id="NP_596060.1" />
+    <node id="NP_595406.1" />
     <edge source="NP_595369.1" target="NP_595155.1" />
     <edge source="NP_595369.1" target="NP_595810.1" />
     <edge source="NP_595369.1" target="NP_596060.1" />
     <edge source="NP_595155.1" target="NP_595406.1" />
     <edge source="NP_595155.1" target="NP_595810.1" />
     <edge source="NP_595155.1" target="NP_596060.1" />
-    <edge source="NP_595406.1" target="NP_595810.1" />
-    <edge source="NP_595406.1" target="NP_596060.1" />
+    <edge source="NP_595810.1" target="NP_595406.1" />
     <edge source="NP_595810.1" target="NP_596060.1" />
+    <edge source="NP_596060.1" target="NP_595406.1" />
   </graph>
 </graphml>

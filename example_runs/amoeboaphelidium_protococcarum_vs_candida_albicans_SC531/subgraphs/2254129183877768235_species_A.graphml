@@ -4,10 +4,10 @@
     <node id="KAI3649133.1" />
     <node id="KAI3653412.1" />
     <node id="KAI3643165.1" />
-    <node id="KAI3652889.1" />
     <node id="KAI3643321.1" />
     <node id="KAI3645658.1" />
+    <node id="KAI3652889.1" />
     <edge source="KAI3649133.1" target="KAI3652889.1" />
-    <edge source="KAI3652889.1" target="KAI3643321.1" />
+    <edge source="KAI3643321.1" target="KAI3652889.1" />
   </graph>
 </graphml>

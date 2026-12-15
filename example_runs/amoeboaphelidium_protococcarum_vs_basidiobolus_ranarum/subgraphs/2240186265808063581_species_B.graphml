@@ -3,13 +3,13 @@
   <graph edgedefault="undirected">
     <node id="KAK9766098.1" />
     <node id="KAK9720718.1" />
-    <node id="KAK9768801.1" />
     <node id="KAK9717040.1" />
+    <node id="KAK9768801.1" />
     <edge source="KAK9766098.1" target="KAK9717040.1" />
     <edge source="KAK9766098.1" target="KAK9720718.1" />
     <edge source="KAK9766098.1" target="KAK9768801.1" />
     <edge source="KAK9720718.1" target="KAK9717040.1" />
     <edge source="KAK9720718.1" target="KAK9768801.1" />
-    <edge source="KAK9768801.1" target="KAK9717040.1" />
+    <edge source="KAK9717040.1" target="KAK9768801.1" />
   </graph>
 </graphml>

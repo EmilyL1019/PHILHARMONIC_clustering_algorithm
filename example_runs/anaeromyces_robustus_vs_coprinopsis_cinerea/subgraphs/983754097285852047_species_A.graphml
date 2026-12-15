@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="ORX76831.1" />
+    <node id="ORX87001.1" />
+    <node id="ORX84488.1" />
+    <node id="ORX82728.1" />
+    <node id="ORX85546.1" />
+    <node id="ORX87154.1" />
+    <node id="ORX85915.1" />
+    <node id="ORX66388.1" />
+    <edge source="ORX76831.1" target="ORX66388.1" />
+    <edge source="ORX76831.1" target="ORX82728.1" />
+    <edge source="ORX76831.1" target="ORX84488.1" />
+    <edge source="ORX76831.1" target="ORX85546.1" />
+    <edge source="ORX76831.1" target="ORX85915.1" />
+    <edge source="ORX76831.1" target="ORX87001.1" />
+    <edge source="ORX76831.1" target="ORX87154.1" />
+    <edge source="ORX87001.1" target="ORX66388.1" />
+    <edge source="ORX87001.1" target="ORX82728.1" />
+    <edge source="ORX87001.1" target="ORX84488.1" />
+    <edge source="ORX87001.1" target="ORX85915.1" />
+    <edge source="ORX87001.1" target="ORX85546.1" />
+    <edge source="ORX87001.1" target="ORX87154.1" />
+    <edge source="ORX84488.1" target="ORX66388.1" />
+    <edge source="ORX84488.1" target="ORX82728.1" />
+    <edge source="ORX84488.1" target="ORX87154.1" />
+    <edge source="ORX84488.1" target="ORX85546.1" />
+    <edge source="ORX84488.1" target="ORX85915.1" />
+    <edge source="ORX82728.1" target="ORX66388.1" />
+    <edge source="ORX82728.1" target="ORX87154.1" />
+    <edge source="ORX82728.1" target="ORX85546.1" />
+    <edge source="ORX82728.1" target="ORX85915.1" />
+    <edge source="ORX85546.1" target="ORX66388.1" />
+    <edge source="ORX85546.1" target="ORX85915.1" />
+    <edge source="ORX85546.1" target="ORX87154.1" />
+    <edge source="ORX87154.1" target="ORX66388.1" />
+    <edge source="ORX87154.1" target="ORX85915.1" />
+    <edge source="ORX85915.1" target="ORX66388.1" />
+  </graph>
+</graphml>

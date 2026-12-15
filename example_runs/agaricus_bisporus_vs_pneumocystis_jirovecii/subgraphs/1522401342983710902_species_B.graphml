@@ -3,9 +3,9 @@
   <graph edgedefault="undirected">
     <node id="XP_018230203.1" />
     <node id="XP_018227907.1" />
-    <node id="XP_018228502.1" />
-    <node id="XP_018228293.1" />
     <node id="XP_018230062.1" />
+    <node id="XP_018228293.1" />
+    <node id="XP_018228502.1" />
     <edge source="XP_018230203.1" target="XP_018227907.1" />
     <edge source="XP_018230203.1" target="XP_018228293.1" />
     <edge source="XP_018230203.1" target="XP_018228502.1" />
@@ -13,8 +13,8 @@
     <edge source="XP_018227907.1" target="XP_018228293.1" />
     <edge source="XP_018227907.1" target="XP_018228502.1" />
     <edge source="XP_018227907.1" target="XP_018230062.1" />
-    <edge source="XP_018228502.1" target="XP_018228293.1" />
-    <edge source="XP_018228502.1" target="XP_018230062.1" />
-    <edge source="XP_018228293.1" target="XP_018230062.1" />
+    <edge source="XP_018230062.1" target="XP_018228293.1" />
+    <edge source="XP_018230062.1" target="XP_018228502.1" />
+    <edge source="XP_018228293.1" target="XP_018228502.1" />
   </graph>
 </graphml>

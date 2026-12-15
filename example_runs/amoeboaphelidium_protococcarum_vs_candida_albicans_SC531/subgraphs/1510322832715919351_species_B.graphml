@@ -3,15 +3,15 @@
   <graph edgedefault="undirected">
     <node id="XP_712728.2" />
     <node id="XP_712503.1" />
+    <node id="XP_019330905.1" />
     <node id="XP_723146.1" />
     <node id="XP_019330867.1" />
-    <node id="XP_019330905.1" />
     <node id="XP_712803.1" />
     <edge source="XP_712503.1" target="XP_019330867.1" />
     <edge source="XP_712503.1" target="XP_019330905.1" />
     <edge source="XP_712503.1" target="XP_712803.1" />
-    <edge source="XP_019330867.1" target="XP_019330905.1" />
-    <edge source="XP_019330867.1" target="XP_712803.1" />
+    <edge source="XP_019330905.1" target="XP_019330867.1" />
     <edge source="XP_019330905.1" target="XP_712803.1" />
+    <edge source="XP_019330867.1" target="XP_712803.1" />
   </graph>
 </graphml>

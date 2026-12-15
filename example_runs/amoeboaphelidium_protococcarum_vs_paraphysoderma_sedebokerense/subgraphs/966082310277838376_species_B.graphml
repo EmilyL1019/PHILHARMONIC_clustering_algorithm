@@ -3,10 +3,10 @@
   <graph edgedefault="undirected">
     <node id="KAI9143031.1" />
     <node id="KAI9145821.1" />
-    <node id="KAI9137724.1" />
     <node id="KAI9139631.1" />
     <node id="KAI9141219.1" />
     <node id="KAI9137927.1" />
+    <node id="KAI9137724.1" />
     <edge source="KAI9143031.1" target="KAI9137927.1" />
     <edge source="KAI9143031.1" target="KAI9137724.1" />
     <edge source="KAI9143031.1" target="KAI9139631.1" />
@@ -16,11 +16,11 @@
     <edge source="KAI9145821.1" target="KAI9137724.1" />
     <edge source="KAI9145821.1" target="KAI9139631.1" />
     <edge source="KAI9145821.1" target="KAI9141219.1" />
-    <edge source="KAI9137724.1" target="KAI9137927.1" />
-    <edge source="KAI9137724.1" target="KAI9141219.1" />
-    <edge source="KAI9137724.1" target="KAI9139631.1" />
     <edge source="KAI9139631.1" target="KAI9137927.1" />
+    <edge source="KAI9139631.1" target="KAI9137724.1" />
     <edge source="KAI9139631.1" target="KAI9141219.1" />
     <edge source="KAI9141219.1" target="KAI9137927.1" />
+    <edge source="KAI9141219.1" target="KAI9137724.1" />
+    <edge source="KAI9137927.1" target="KAI9137724.1" />
   </graph>
 </graphml>

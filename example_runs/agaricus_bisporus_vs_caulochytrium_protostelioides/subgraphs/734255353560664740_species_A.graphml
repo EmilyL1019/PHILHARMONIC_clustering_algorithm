@@ -3,8 +3,8 @@
   <graph edgedefault="undirected">
     <node id="KAF7761352.1" />
     <node id="KAF7778798.1" />
-    <node id="KAF7784910.1" />
     <node id="KAF7782170.1" />
+    <node id="KAF7784910.1" />
     <node id="KAF7782606.1" />
     <edge source="KAF7761352.1" target="KAF7778798.1" />
     <edge source="KAF7761352.1" target="KAF7782170.1" />
@@ -13,8 +13,8 @@
     <edge source="KAF7778798.1" target="KAF7782170.1" />
     <edge source="KAF7778798.1" target="KAF7782606.1" />
     <edge source="KAF7778798.1" target="KAF7784910.1" />
-    <edge source="KAF7784910.1" target="KAF7782170.1" />
-    <edge source="KAF7784910.1" target="KAF7782606.1" />
+    <edge source="KAF7782170.1" target="KAF7784910.1" />
     <edge source="KAF7782170.1" target="KAF7782606.1" />
+    <edge source="KAF7784910.1" target="KAF7782606.1" />
   </graph>
 </graphml>

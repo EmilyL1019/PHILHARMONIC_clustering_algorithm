@@ -4,8 +4,8 @@
     <node id="XP_006960354.1" />
     <node id="XP_006958829.1" />
     <node id="XP_006960564.1" />
-    <node id="XP_006960570.1" />
     <node id="XP_006955772.1" />
+    <node id="XP_006960570.1" />
     <edge source="XP_006960354.1" target="XP_006955772.1" />
     <edge source="XP_006960354.1" target="XP_006958829.1" />
     <edge source="XP_006960354.1" target="XP_006960564.1" />
@@ -15,6 +15,6 @@
     <edge source="XP_006958829.1" target="XP_006960570.1" />
     <edge source="XP_006960564.1" target="XP_006955772.1" />
     <edge source="XP_006960564.1" target="XP_006960570.1" />
-    <edge source="XP_006960570.1" target="XP_006955772.1" />
+    <edge source="XP_006955772.1" target="XP_006960570.1" />
   </graph>
 </graphml>

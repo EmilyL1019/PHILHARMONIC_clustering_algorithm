@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="KAI9596027.1" />
+    <node id="KAI9597432.1" />
+    <node id="KAI9594811.1" />
+    <node id="KAI9596732.1" />
+    <node id="KAI9594291.1" />
+    <node id="KAI9594669.1" />
+    <node id="KAI9591842.1" />
+    <node id="KAI9595745.1" />
+    <node id="KAI9590853.1" />
+    <edge source="KAI9596027.1" target="KAI9590853.1" />
+    <edge source="KAI9596027.1" target="KAI9594291.1" />
+    <edge source="KAI9596027.1" target="KAI9596732.1" />
+    <edge source="KAI9596027.1" target="KAI9595745.1" />
+    <edge source="KAI9594811.1" target="KAI9596732.1" />
+    <edge source="KAI9596732.1" target="KAI9590853.1" />
+    <edge source="KAI9596732.1" target="KAI9594291.1" />
+    <edge source="KAI9596732.1" target="KAI9595745.1" />
+    <edge source="KAI9594291.1" target="KAI9590853.1" />
+    <edge source="KAI9594291.1" target="KAI9595745.1" />
+  </graph>
+</graphml>
