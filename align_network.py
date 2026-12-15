@@ -15,7 +15,7 @@ logger = logging.getLogger(__name__)
 
 # Run BLASTP to identify sequence similarities between two species
 # Species A is the query; Species B is the BLAST protein database
-def run_blastp(species_A_fasta, species_A_accession, species_B_fasta, species_B_accession, output_dir, cores=1):
+def run_blastp(species_A_fasta, species_A_accession, species_B_fasta, species_B_accession, output_dir, blast_dir, cores=1):
     species_A_fasta = Path(species_A_fasta)
     species_B_fasta = Path(species_B_fasta)
     output_dir = Path(output_dir)
@@ -23,25 +23,27 @@ def run_blastp(species_A_fasta, species_A_accession, species_B_fasta, species_B_
     output_dir.mkdir(parents=True, exist_ok=True)
 
     # Output paths
-    database_path = output_dir / f"{species_B_accession}_db"
+    database_path = blast_dir / f"{species_B_accession}_db"
     blast_results = output_dir / "blast_results.csv"
 
     # Build BLAST protein database using species B
-    logger.info("Building BLAST database for Species B...")
+    if not Path(f"{database_path}.pin").exists():
+        logger.info("Building BLAST database for Species B...")
+        subprocess.run(
+            [
+                "makeblastdb",
+                "-in", str(species_B_fasta),
+                "-dbtype", "prot",
+                "-out", str(database_path)
+            ],
+            check=True,
+            capture_output=True,
+            text=True
+        )
 
-    subprocess.run(
-        [
-            "makeblastdb",
-            "-in", str(species_B_fasta),
-            "-dbtype", "prot",
-            "-out", str(database_path)
-        ],
-        check=True,
-        capture_output=True,
-        text=True
-    )
-
-    logger.info("BLAST database created successfully.")
+        logger.info("BLAST database created successfully.")
+    else:
+        logger.info("BLAST Database for Species B was found...")
 
     # Run BLASTP using species A as the query
     logger.info("Running BLASTP: Species A against Species B...")

@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="OZJ01978.1" />
+    <node id="OZJ01342.1" />
+    <node id="OZJ04268.1" />
+    <node id="OZJ01552.1" />
+    <node id="OZJ02992.1" />
+    <node id="OZJ02006.1" />
+    <node id="OZJ02579.1" />
+    <node id="OZJ03421.1" />
+    <node id="OZJ02986.1" />
+    <node id="OZJ06005.1" />
+    <edge source="OZJ01978.1" target="OZJ01342.1" />
+    <edge source="OZJ01978.1" target="OZJ06005.1" />
+    <edge source="OZJ01978.1" target="OZJ02986.1" />
+    <edge source="OZJ01342.1" target="OZJ01552.1" />
+    <edge source="OZJ01342.1" target="OZJ02992.1" />
+    <edge source="OZJ01342.1" target="OZJ06005.1" />
+    <edge source="OZJ04268.1" target="OZJ02579.1" />
+    <edge source="OZJ04268.1" target="OZJ03421.1" />
+    <edge source="OZJ01552.1" target="OZJ02986.1" />
+    <edge source="OZJ01552.1" target="OZJ02992.1" />
+    <edge source="OZJ02992.1" target="OZJ02986.1" />
+    <edge source="OZJ02992.1" target="OZJ06005.1" />
+    <edge source="OZJ02006.1" target="OZJ02986.1" />
+    <edge source="OZJ02006.1" target="OZJ02579.1" />
+    <edge source="OZJ02006.1" target="OZJ03421.1" />
+    <edge source="OZJ02986.1" target="OZJ06005.1" />
+  </graph>
+</graphml>

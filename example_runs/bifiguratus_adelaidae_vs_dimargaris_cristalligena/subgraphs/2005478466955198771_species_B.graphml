@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="KAJ1972835.1" />
+    <node id="KAJ1985497.1" />
+    <node id="KAJ1988966.1" />
+    <node id="KAJ1972857.1" />
+    <node id="KAJ1986445.1" />
+    <node id="KAJ1986547.1" />
+    <node id="KAJ1985444.1" />
+    <node id="KAJ1987952.1" />
+    <node id="KAJ1983905.1" />
+    <node id="KAJ1979104.1" />
+    <edge source="KAJ1972835.1" target="KAJ1979104.1" />
+    <edge source="KAJ1972835.1" target="KAJ1983905.1" />
+    <edge source="KAJ1972835.1" target="KAJ1985444.1" />
+    <edge source="KAJ1972835.1" target="KAJ1985497.1" />
+    <edge source="KAJ1972835.1" target="KAJ1986445.1" />
+    <edge source="KAJ1985497.1" target="KAJ1972857.1" />
+    <edge source="KAJ1985497.1" target="KAJ1979104.1" />
+    <edge source="KAJ1985497.1" target="KAJ1983905.1" />
+    <edge source="KAJ1985497.1" target="KAJ1985444.1" />
+    <edge source="KAJ1985497.1" target="KAJ1986445.1" />
+    <edge source="KAJ1985497.1" target="KAJ1988966.1" />
+    <edge source="KAJ1988966.1" target="KAJ1972857.1" />
+    <edge source="KAJ1988966.1" target="KAJ1979104.1" />
+    <edge source="KAJ1988966.1" target="KAJ1983905.1" />
+    <edge source="KAJ1988966.1" target="KAJ1985444.1" />
+    <edge source="KAJ1988966.1" target="KAJ1986445.1" />
+    <edge source="KAJ1972857.1" target="KAJ1983905.1" />
+    <edge source="KAJ1986445.1" target="KAJ1983905.1" />
+    <edge source="KAJ1986445.1" target="KAJ1985444.1" />
+    <edge source="KAJ1985444.1" target="KAJ1983905.1" />
+    <edge source="KAJ1983905.1" target="KAJ1979104.1" />
+  </graph>
+</graphml>

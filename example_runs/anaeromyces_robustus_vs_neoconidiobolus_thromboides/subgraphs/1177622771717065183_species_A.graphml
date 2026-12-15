@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="ORX76347.1" />
+    <node id="ORX65141.1" />
+    <node id="ORX79671.1" />
+    <node id="ORX85836.1" />
+    <node id="ORX75219.1" />
+    <node id="ORX78585.1" />
+    <node id="ORX77551.1" />
+    <node id="ORX65992.1" />
+    <node id="ORX81757.1" />
+    <edge source="ORX76347.1" target="ORX65992.1" />
+    <edge source="ORX76347.1" target="ORX65141.1" />
+    <edge source="ORX76347.1" target="ORX78585.1" />
+    <edge source="ORX76347.1" target="ORX81757.1" />
+    <edge source="ORX76347.1" target="ORX85836.1" />
+    <edge source="ORX65141.1" target="ORX65992.1" />
+    <edge source="ORX65141.1" target="ORX78585.1" />
+    <edge source="ORX65141.1" target="ORX79671.1" />
+    <edge source="ORX79671.1" target="ORX65992.1" />
+    <edge source="ORX79671.1" target="ORX78585.1" />
+    <edge source="ORX79671.1" target="ORX81757.1" />
+    <edge source="ORX79671.1" target="ORX85836.1" />
+    <edge source="ORX85836.1" target="ORX65992.1" />
+    <edge source="ORX85836.1" target="ORX78585.1" />
+    <edge source="ORX85836.1" target="ORX81757.1" />
+    <edge source="ORX78585.1" target="ORX65992.1" />
+    <edge source="ORX78585.1" target="ORX77551.1" />
+    <edge source="ORX78585.1" target="ORX81757.1" />
+    <edge source="ORX77551.1" target="ORX81757.1" />
+    <edge source="ORX65992.1" target="ORX81757.1" />
+  </graph>
+</graphml>

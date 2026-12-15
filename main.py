@@ -19,16 +19,17 @@ def arg_parser():
     parser.add_argument("species_A_dir", help="Species A input directory")
     parser.add_argument("species_B_dir", help="Species B input directory")
     parser.add_argument("output_dir", help="Output directory")
-    parser.add_argument(
-        "--log-file",
-        help="Path to the log file",
-        default=None
-    )
+    parser.add_argument("blast_dir", help="BLAST database directory")
     parser.add_argument(
         "--cores",
         type=int,
         default=1,
         help="Number of CPU cores to use (default: 1)"
+    )
+    parser.add_argument(
+        "--log-file",
+        help="Path to the log file",
+        default=None
     )
 
     return parser.parse_args()
@@ -36,8 +37,8 @@ def arg_parser():
 
 def configure_logging(log_file=None):
     handlers: list[logging.Handler] = [
-            logging.StreamHandler()
-        ]
+        logging.StreamHandler()
+    ]
 
     if log_file:
         log_path = Path(log_file)
@@ -67,6 +68,7 @@ def main():
     species_A_dir = args.species_A_dir
     species_B_dir = args.species_B_dir
     output_dir = Path(args.output_dir)
+    blast_dir = Path(args.blast_dir)
 
     (species_A_accession, species_B_accession, species_A_fasta, species_B_fasta, species_A_ppi, species_B_ppi, species_A_clusters, species_B_clusters) = data_loading.get_filenames(species_A_dir, species_B_dir)
 
@@ -93,7 +95,7 @@ def main():
 
     # Complete network Alignment
     # Run BLASTP
-    blast_results = align_network.run_blastp(species_A_fasta, species_A_accession, species_B_fasta, species_B_accession, output_dir, cores)
+    blast_results = align_network.run_blastp(species_A_fasta, species_A_accession, species_B_fasta, species_B_accession, output_dir, blast_dir, cores)
 
     # Convert BLAST results to RBLAST format
     rblast_file = output_dir / "rblast.tsv"
@@ -108,10 +110,6 @@ def main():
     logger.info("Running IsoRank...")
     isorank_output = output_dir / "isorank_results.tsv"
     align_network.run_isorank(species_A_net, species_B_net, rblast_file, isorank_output, cores)
-
-    # Delete the unnecessary files from the output directory
-    for file in output_dir.glob("*_db.*"):
-        file.unlink()
 
     # Colloct the data from running IsoRank
     isorank_data = data_loading.load_isorank_results(isorank_output)

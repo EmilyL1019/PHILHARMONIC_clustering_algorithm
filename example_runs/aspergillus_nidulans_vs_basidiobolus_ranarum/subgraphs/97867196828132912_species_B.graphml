@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="KAK9762649.1" />
+    <node id="KAK9763465.1" />
+    <node id="KAK9767961.1" />
+    <node id="KAK9762586.1" />
+    <node id="KAK9763857.1" />
+    <node id="KAK9759886.1" />
+    <node id="KAK9687983.1" />
+    <edge source="KAK9762649.1" target="KAK9759886.1" />
+    <edge source="KAK9762649.1" target="KAK9762586.1" />
+    <edge source="KAK9762649.1" target="KAK9763465.1" />
+    <edge source="KAK9762649.1" target="KAK9767961.1" />
+    <edge source="KAK9763465.1" target="KAK9687983.1" />
+    <edge source="KAK9763465.1" target="KAK9759886.1" />
+    <edge source="KAK9763465.1" target="KAK9762586.1" />
+    <edge source="KAK9763465.1" target="KAK9767961.1" />
+    <edge source="KAK9767961.1" target="KAK9687983.1" />
+    <edge source="KAK9767961.1" target="KAK9759886.1" />
+    <edge source="KAK9762586.1" target="KAK9687983.1" />
+    <edge source="KAK9762586.1" target="KAK9759886.1" />
+  </graph>
+</graphml>

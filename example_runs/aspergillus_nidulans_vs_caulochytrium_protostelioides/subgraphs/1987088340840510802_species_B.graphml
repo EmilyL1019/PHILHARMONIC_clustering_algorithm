@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="RKP01835.1" />
+    <node id="RKP04015.1" />
+    <node id="RKP02576.1" />
+    <node id="RKP04060.1" />
+    <node id="RKP01422.1" />
+    <node id="RKP01150.1" />
+    <node id="RKP03067.1" />
+    <node id="RKP01179.1" />
+    <node id="RKP04149.1" />
+    <node id="RKP04016.1" />
+    <node id="RKO99975.1" />
+    <edge source="RKP02576.1" target="RKO99975.1" />
+    <edge source="RKP02576.1" target="RKP01422.1" />
+    <edge source="RKP02576.1" target="RKP04149.1" />
+    <edge source="RKP04060.1" target="RKO99975.1" />
+    <edge source="RKP04060.1" target="RKP01150.1" />
+    <edge source="RKP04060.1" target="RKP01179.1" />
+    <edge source="RKP04060.1" target="RKP01422.1" />
+    <edge source="RKP04060.1" target="RKP03067.1" />
+    <edge source="RKP04060.1" target="RKP04149.1" />
+    <edge source="RKP04060.1" target="RKP04016.1" />
+    <edge source="RKP01422.1" target="RKP04016.1" />
+    <edge source="RKP01422.1" target="RKP04149.1" />
+    <edge source="RKP01150.1" target="RKO99975.1" />
+    <edge source="RKP01150.1" target="RKP01179.1" />
+    <edge source="RKP01150.1" target="RKP04016.1" />
+    <edge source="RKP01150.1" target="RKP04149.1" />
+    <edge source="RKP03067.1" target="RKP04016.1" />
+    <edge source="RKP03067.1" target="RKP04149.1" />
+    <edge source="RKP01179.1" target="RKP04016.1" />
+    <edge source="RKP01179.1" target="RKP04149.1" />
+    <edge source="RKP04149.1" target="RKO99975.1" />
+    <edge source="RKP04149.1" target="RKP04016.1" />
+    <edge source="RKP04016.1" target="RKO99975.1" />
+  </graph>
+</graphml>

@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="OZJ02075.1" />
+    <node id="OZJ04700.1" />
+    <node id="OZJ06092.1" />
+    <node id="OZJ01793.1" />
+    <node id="OZJ02060.1" />
+    <node id="OZJ05451.1" />
+    <node id="OZJ04901.1" />
+    <node id="OZJ02763.1" />
+    <node id="OZJ06150.1" />
+    <node id="OZJ05384.1" />
+    <node id="OZJ02484.1" />
+    <node id="OZJ03731.1" />
+    <node id="OZJ01729.1" />
+    <node id="OZJ06059.1" />
+    <node id="OZJ05470.1" />
+    <node id="OZJ02694.1" />
+    <node id="OZJ06893.1" />
+    <node id="OZJ06883.1" />
+    <node id="OZJ04857.1" />
+    <edge source="OZJ04700.1" target="OZJ04857.1" />
+    <edge source="OZJ06092.1" target="OZJ02763.1" />
+    <edge source="OZJ06092.1" target="OZJ06150.1" />
+    <edge source="OZJ02060.1" target="OZJ06883.1" />
+    <edge source="OZJ02060.1" target="OZJ06893.1" />
+    <edge source="OZJ02060.1" target="OZJ06150.1" />
+    <edge source="OZJ02060.1" target="OZJ05451.1" />
+    <edge source="OZJ02060.1" target="OZJ02484.1" />
+    <edge source="OZJ02060.1" target="OZJ02763.1" />
+    <edge source="OZJ05451.1" target="OZJ05384.1" />
+    <edge source="OZJ04901.1" target="OZJ02763.1" />
+    <edge source="OZJ04901.1" target="OZJ04857.1" />
+    <edge source="OZJ02763.1" target="OZJ05384.1" />
+    <edge source="OZJ06150.1" target="OZJ05384.1" />
+    <edge source="OZJ05384.1" target="OZJ02484.1" />
+    <edge source="OZJ05384.1" target="OZJ02694.1" />
+    <edge source="OZJ05384.1" target="OZJ03731.1" />
+    <edge source="OZJ05384.1" target="OZJ04857.1" />
+    <edge source="OZJ05384.1" target="OZJ06883.1" />
+    <edge source="OZJ05384.1" target="OZJ06893.1" />
+    <edge source="OZJ02484.1" target="OZJ04857.1" />
+    <edge source="OZJ02484.1" target="OZJ06059.1" />
+  </graph>
+</graphml>

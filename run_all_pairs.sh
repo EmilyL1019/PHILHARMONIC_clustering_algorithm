@@ -4,6 +4,7 @@ BASE_DIR="/Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff"
 FUNGI_DIR="$BASE_DIR/Fungi"
 SCRIPT_DIR="$BASE_DIR/PHILHARMONIC_clustering_algorithm"
 RESULTS_DIR="$SCRIPT_DIR/example_runs"
+BLAST_DIR="$SCRIPT_DIR/BLAST_dbs"
 
 # Number of cores per comparison (default: 1)
 CORES=${1:-1}
@@ -56,6 +57,7 @@ for ((i=0; i<total; i++)); do
             "$species_A" \
             "$species_B" \
             "$output_dir" \
+            "$BLAST_DIR" \
             --cores "$CORES" \
             --log-file "$log_file" \
             > "$output_dir/out.txt" 2>&1

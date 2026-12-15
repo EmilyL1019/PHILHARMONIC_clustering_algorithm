@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="ORX75157.1" />
+    <node id="ORX75433.1" />
+    <node id="ORX82585.1" />
+    <node id="ORX84805.1" />
+    <node id="ORX81691.1" />
+    <node id="ORX83524.1" />
+    <node id="ORX77670.1" />
+    <node id="ORX65214.1" />
+    <node id="ORX85597.1" />
+    <edge source="ORX82585.1" target="ORX83524.1" />
+    <edge source="ORX82585.1" target="ORX85597.1" />
+    <edge source="ORX84805.1" target="ORX83524.1" />
+    <edge source="ORX84805.1" target="ORX85597.1" />
+    <edge source="ORX81691.1" target="ORX77670.1" />
+    <edge source="ORX81691.1" target="ORX85597.1" />
+    <edge source="ORX81691.1" target="ORX83524.1" />
+    <edge source="ORX83524.1" target="ORX77670.1" />
+    <edge source="ORX83524.1" target="ORX85597.1" />
+    <edge source="ORX77670.1" target="ORX85597.1" />
+  </graph>
+</graphml>
