@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="EOB15340.1" />
+    <node id="EOB13584.1" />
+    <node id="EOB11732.1" />
+    <node id="EOB11402.1" />
+    <node id="EOB12160.1" />
+    <node id="EOB13835.1" />
+    <node id="EOB15060.1" />
+    <edge source="EOB15340.1" target="EOB13584.1" />
+    <edge source="EOB15340.1" target="EOB13835.1" />
+    <edge source="EOB15340.1" target="EOB15060.1" />
+    <edge source="EOB13835.1" target="EOB15060.1" />
+  </graph>
+</graphml>

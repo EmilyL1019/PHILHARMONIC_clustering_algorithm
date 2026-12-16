@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="RKP02896.1" />
+    <node id="RKP01779.1" />
+    <node id="RKP03954.1" />
+    <node id="RKP02249.1" />
+    <node id="RKO99654.1" />
+    <node id="RKP02666.1" />
+    <node id="RKP00951.1" />
+    <node id="RKO99485.1" />
+    <node id="RKP03570.1" />
+    <node id="RKO99557.1" />
+    <node id="RKO99491.1" />
+    <node id="RKP02222.1" />
+    <node id="RKO98848.1" />
+    <node id="RKP02782.1" />
+    <node id="RKP03300.1" />
+    <node id="RKP04342.1" />
+    <node id="RKP04012.1" />
+    <edge source="RKP02896.1" target="RKP03300.1" />
+    <edge source="RKP01779.1" target="RKO99557.1" />
+    <edge source="RKP03954.1" target="RKP03300.1" />
+    <edge source="RKP02249.1" target="RKP03300.1" />
+    <edge source="RKO99654.1" target="RKO99557.1" />
+    <edge source="RKO99654.1" target="RKP03300.1" />
+    <edge source="RKP02666.1" target="RKO99491.1" />
+    <edge source="RKP02666.1" target="RKO99557.1" />
+    <edge source="RKP02666.1" target="RKP03300.1" />
+    <edge source="RKP00951.1" target="RKO99557.1" />
+    <edge source="RKO99485.1" target="RKO99557.1" />
+    <edge source="RKO99485.1" target="RKP03300.1" />
+    <edge source="RKP03570.1" target="RKO99557.1" />
+    <edge source="RKP03570.1" target="RKP03300.1" />
+    <edge source="RKO99557.1" target="RKO98848.1" />
+    <edge source="RKO99557.1" target="RKO99491.1" />
+    <edge source="RKO99557.1" target="RKP02222.1" />
+    <edge source="RKO99557.1" target="RKP02782.1" />
+    <edge source="RKO99557.1" target="RKP04342.1" />
+    <edge source="RKO99491.1" target="RKP03300.1" />
+    <edge source="RKO99491.1" target="RKP04342.1" />
+    <edge source="RKO98848.1" target="RKP03300.1" />
+    <edge source="RKP03300.1" target="RKP04342.1" />
+  </graph>
+</graphml>

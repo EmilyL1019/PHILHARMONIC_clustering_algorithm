@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="XP_011392586.1" />
+    <node id="XP_011386916.1" />
+    <node id="XP_011390666.1" />
+    <node id="XP_011391445.1" />
+    <node id="XP_011391245.1" />
+    <node id="XP_011386210.1" />
+    <node id="XP_011389033.1" />
+    <node id="XP_011388378.1" />
+    <node id="XP_011392220.1" />
+    <node id="XP_011390326.1" />
+    <node id="XP_011391923.1" />
+    <node id="XP_011389909.1" />
+    <edge source="XP_011392586.1" target="XP_011386916.1" />
+    <edge source="XP_011392586.1" target="XP_011390666.1" />
+    <edge source="XP_011392586.1" target="XP_011391923.1" />
+    <edge source="XP_011392586.1" target="XP_011391445.1" />
+    <edge source="XP_011392586.1" target="XP_011392220.1" />
+    <edge source="XP_011386916.1" target="XP_011390666.1" />
+    <edge source="XP_011390666.1" target="XP_011391445.1" />
+    <edge source="XP_011390666.1" target="XP_011391923.1" />
+    <edge source="XP_011390666.1" target="XP_011392220.1" />
+    <edge source="XP_011391445.1" target="XP_011386210.1" />
+    <edge source="XP_011391445.1" target="XP_011389909.1" />
+    <edge source="XP_011391445.1" target="XP_011391245.1" />
+    <edge source="XP_011391445.1" target="XP_011391923.1" />
+    <edge source="XP_011391445.1" target="XP_011392220.1" />
+    <edge source="XP_011391245.1" target="XP_011392220.1" />
+    <edge source="XP_011391245.1" target="XP_011391923.1" />
+    <edge source="XP_011386210.1" target="XP_011391923.1" />
+    <edge source="XP_011386210.1" target="XP_011392220.1" />
+    <edge source="XP_011388378.1" target="XP_011392220.1" />
+    <edge source="XP_011388378.1" target="XP_011391923.1" />
+    <edge source="XP_011392220.1" target="XP_011391923.1" />
+  </graph>
+</graphml>

@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="XP_051461114.1" />
+    <node id="XP_051463647.1" />
+    <node id="XP_051458916.1" />
+    <node id="XP_051462827.1" />
+    <node id="XP_051457319.1" />
+    <node id="XP_051458273.1" />
+    <node id="XP_051463613.1" />
+    <node id="XP_051457410.1" />
+    <edge source="XP_051461114.1" target="XP_051457319.1" />
+    <edge source="XP_051461114.1" target="XP_051458273.1" />
+    <edge source="XP_051461114.1" target="XP_051458916.1" />
+    <edge source="XP_051461114.1" target="XP_051462827.1" />
+    <edge source="XP_051461114.1" target="XP_051463613.1" />
+    <edge source="XP_051461114.1" target="XP_051463647.1" />
+    <edge source="XP_051463647.1" target="XP_051457410.1" />
+    <edge source="XP_051463647.1" target="XP_051457319.1" />
+    <edge source="XP_051463647.1" target="XP_051458273.1" />
+    <edge source="XP_051463647.1" target="XP_051458916.1" />
+    <edge source="XP_051463647.1" target="XP_051462827.1" />
+    <edge source="XP_051463647.1" target="XP_051463613.1" />
+    <edge source="XP_051458916.1" target="XP_051457319.1" />
+    <edge source="XP_051458916.1" target="XP_051463613.1" />
+    <edge source="XP_051458916.1" target="XP_051462827.1" />
+    <edge source="XP_051462827.1" target="XP_051457410.1" />
+    <edge source="XP_051462827.1" target="XP_051457319.1" />
+    <edge source="XP_051462827.1" target="XP_051458273.1" />
+    <edge source="XP_051462827.1" target="XP_051463613.1" />
+    <edge source="XP_051457319.1" target="XP_051457410.1" />
+    <edge source="XP_051457319.1" target="XP_051458273.1" />
+    <edge source="XP_051457319.1" target="XP_051463613.1" />
+    <edge source="XP_051458273.1" target="XP_051457410.1" />
+    <edge source="XP_051463613.1" target="XP_051457410.1" />
+  </graph>
+</graphml>

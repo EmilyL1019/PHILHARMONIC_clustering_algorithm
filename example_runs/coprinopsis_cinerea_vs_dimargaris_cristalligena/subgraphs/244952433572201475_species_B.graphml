@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="KAJ1988406.1" />
+    <node id="KAJ1980179.1" />
+    <node id="KAJ1985497.1" />
+    <node id="KAJ1993906.1" />
+    <node id="KAJ1980361.1" />
+    <node id="KAJ1972857.1" />
+    <edge source="KAJ1980179.1" target="KAJ1985497.1" />
+    <edge source="KAJ1985497.1" target="KAJ1972857.1" />
+    <edge source="KAJ1985497.1" target="KAJ1993906.1" />
+    <edge source="KAJ1993906.1" target="KAJ1980361.1" />
+  </graph>
+</graphml>

@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="RKP02373.1" />
+    <node id="RKP01841.1" />
+    <node id="RKO99525.1" />
+    <node id="RKP01034.1" />
+    <node id="RKP00016.1" />
+    <node id="RKP02600.1" />
+    <node id="RKP02926.1" />
+    <node id="RKP03156.1" />
+    <node id="RKP02210.1" />
+    <node id="RKP01944.1" />
+    <node id="RKO98995.1" />
+    <node id="RKO98219.1" />
+    <node id="RKP00653.1" />
+    <node id="RKO99695.1" />
+    <node id="RKP03446.1" />
+    <node id="RKP01158.1" />
+    <node id="RKP03822.1" />
+    <edge source="RKO99525.1" target="RKP02210.1" />
+    <edge source="RKP00016.1" target="RKP01944.1" />
+    <edge source="RKP03156.1" target="RKP02210.1" />
+    <edge source="RKP02210.1" target="RKP03446.1" />
+    <edge source="RKP01944.1" target="RKO99695.1" />
+    <edge source="RKP01944.1" target="RKO98219.1" />
+  </graph>
+</graphml>

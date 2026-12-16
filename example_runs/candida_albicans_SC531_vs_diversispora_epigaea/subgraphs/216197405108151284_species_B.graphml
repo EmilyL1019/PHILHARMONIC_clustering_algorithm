@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="RHZ82700.1" />
+    <node id="RHZ54756.1" />
+    <node id="RHZ86568.1" />
+    <node id="RHZ68929.1" />
+    <node id="RHZ78974.1" />
+    <edge source="RHZ82700.1" target="RHZ54756.1" />
+    <edge source="RHZ54756.1" target="RHZ86568.1" />
+    <edge source="RHZ54756.1" target="RHZ68929.1" />
+    <edge source="RHZ54756.1" target="RHZ78974.1" />
+    <edge source="RHZ86568.1" target="RHZ78974.1" />
+  </graph>
+</graphml>

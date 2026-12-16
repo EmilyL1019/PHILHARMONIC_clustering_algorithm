@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="NP_013309.1" />
+    <node id="NP_014855.3" />
+    <node id="NP_010015.3" />
+    <node id="NP_009960.2" />
+    <node id="NP_015214.1" />
+    <node id="NP_015121.1" />
+    <node id="NP_116616.1" />
+    <edge source="NP_013309.1" target="NP_010015.3" />
+    <edge source="NP_013309.1" target="NP_014855.3" />
+    <edge source="NP_013309.1" target="NP_116616.1" />
+    <edge source="NP_014855.3" target="NP_015214.1" />
+  </graph>
+</graphml>

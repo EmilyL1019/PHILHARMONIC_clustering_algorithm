@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="KAI9031308.1" />
+    <node id="KAI9003450.1" />
+    <node id="KAI9010608.1" />
+    <node id="KAI9032311.1" />
+    <node id="KAI9002085.1" />
+    <node id="KAI9020358.1" />
+    <node id="KAI9033069.1" />
+    <node id="KAI9013679.1" />
+    <node id="KAI9008656.1" />
+    <node id="KAI9022039.1" />
+    <node id="KAI9026101.1" />
+    <node id="KAI9006987.1" />
+    <node id="KAI9032019.1" />
+    <node id="KAI9015394.1" />
+    <node id="KAI9008660.1" />
+    <edge source="KAI9031308.1" target="KAI9026101.1" />
+    <edge source="KAI9003450.1" target="KAI9002085.1" />
+    <edge source="KAI9003450.1" target="KAI9013679.1" />
+    <edge source="KAI9003450.1" target="KAI9015394.1" />
+    <edge source="KAI9003450.1" target="KAI9032311.1" />
+    <edge source="KAI9003450.1" target="KAI9033069.1" />
+    <edge source="KAI9010608.1" target="KAI9020358.1" />
+    <edge source="KAI9010608.1" target="KAI9022039.1" />
+    <edge source="KAI9010608.1" target="KAI9033069.1" />
+    <edge source="KAI9032311.1" target="KAI9013679.1" />
+    <edge source="KAI9032311.1" target="KAI9022039.1" />
+    <edge source="KAI9002085.1" target="KAI9020358.1" />
+    <edge source="KAI9002085.1" target="KAI9022039.1" />
+    <edge source="KAI9002085.1" target="KAI9033069.1" />
+    <edge source="KAI9020358.1" target="KAI9015394.1" />
+    <edge source="KAI9020358.1" target="KAI9033069.1" />
+    <edge source="KAI9033069.1" target="KAI9015394.1" />
+    <edge source="KAI9033069.1" target="KAI9032019.1" />
+    <edge source="KAI9013679.1" target="KAI9022039.1" />
+    <edge source="KAI9022039.1" target="KAI9015394.1" />
+    <edge source="KAI9022039.1" target="KAI9032019.1" />
+    <edge source="KAI9006987.1" target="KAI9008660.1" />
+    <edge source="KAI9006987.1" target="KAI9032019.1" />
+    <edge source="KAI9032019.1" target="KAI9015394.1" />
+  </graph>
+</graphml>

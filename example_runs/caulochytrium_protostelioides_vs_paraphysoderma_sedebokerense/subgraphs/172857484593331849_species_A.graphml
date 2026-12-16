@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="RKP01964.1" />
+    <node id="RKP03601.1" />
+    <node id="RKP01334.1" />
+    <node id="RKP04055.1" />
+    <node id="RKP02630.1" />
+    <node id="RKP00021.1" />
+    <node id="RKP04126.1" />
+    <node id="RKP00012.1" />
+    <node id="RKO98966.1" />
+    <node id="RKP01659.1" />
+    <node id="RKO98403.1" />
+    <node id="RKO99725.1" />
+    <node id="RKP01735.1" />
+    <node id="RKO99407.1" />
+    <node id="RKP01911.1" />
+    <node id="RKP00607.1" />
+    <node id="RKP03114.1" />
+    <node id="RKO99240.1" />
+    <node id="RKP02538.1" />
+    <node id="RKP02326.1" />
+    <node id="RKO98806.1" />
+    <node id="RKO99317.1" />
+    <node id="RKO99338.1" />
+    <edge source="RKP03601.1" target="RKP03114.1" />
+    <edge source="RKP01334.1" target="RKO99407.1" />
+    <edge source="RKP04055.1" target="RKO99407.1" />
+    <edge source="RKP04055.1" target="RKP03114.1" />
+    <edge source="RKP04126.1" target="RKO99407.1" />
+    <edge source="RKP04126.1" target="RKP03114.1" />
+    <edge source="RKP00012.1" target="RKO99407.1" />
+    <edge source="RKO98966.1" target="RKO99407.1" />
+    <edge source="RKO98403.1" target="RKO99407.1" />
+    <edge source="RKO99407.1" target="RKP02538.1" />
+    <edge source="RKO99407.1" target="RKP03114.1" />
+    <edge source="RKO99407.1" target="RKP00607.1" />
+    <edge source="RKO99407.1" target="RKO99240.1" />
+    <edge source="RKO99407.1" target="RKO99317.1" />
+    <edge source="RKO99407.1" target="RKO99338.1" />
+    <edge source="RKP01911.1" target="RKP03114.1" />
+    <edge source="RKP00607.1" target="RKP03114.1" />
+    <edge source="RKP03114.1" target="RKO99317.1" />
+    <edge source="RKP03114.1" target="RKP02538.1" />
+  </graph>
+</graphml>

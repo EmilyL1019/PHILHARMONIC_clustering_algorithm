@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="RKP03297.1" />
+    <node id="RKP02262.1" />
+    <node id="RKP01284.1" />
+    <node id="RKO99387.1" />
+    <node id="RKP04163.1" />
+    <node id="RKO99768.1" />
+    <node id="RKP03905.1" />
+    <node id="RKO99341.1" />
+    <node id="RKP00121.1" />
+    <node id="RKP00289.1" />
+    <node id="RKO98391.1" />
+    <node id="RKO99178.1" />
+    <edge source="RKP03297.1" target="RKO98391.1" />
+    <edge source="RKP03297.1" target="RKO99341.1" />
+    <edge source="RKP03297.1" target="RKO99178.1" />
+    <edge source="RKP03297.1" target="RKO99387.1" />
+    <edge source="RKP03297.1" target="RKO99768.1" />
+    <edge source="RKP03297.1" target="RKP00121.1" />
+    <edge source="RKP03297.1" target="RKP00289.1" />
+    <edge source="RKP03297.1" target="RKP01284.1" />
+    <edge source="RKP03297.1" target="RKP02262.1" />
+    <edge source="RKP03297.1" target="RKP03905.1" />
+    <edge source="RKP03297.1" target="RKP04163.1" />
+    <edge source="RKP02262.1" target="RKO98391.1" />
+    <edge source="RKP02262.1" target="RKO99178.1" />
+    <edge source="RKP02262.1" target="RKP00289.1" />
+    <edge source="RKP02262.1" target="RKP01284.1" />
+    <edge source="RKP02262.1" target="RKP03905.1" />
+    <edge source="RKP02262.1" target="RKP04163.1" />
+    <edge source="RKP01284.1" target="RKO98391.1" />
+    <edge source="RKP01284.1" target="RKO99341.1" />
+    <edge source="RKP01284.1" target="RKO99178.1" />
+    <edge source="RKP01284.1" target="RKO99387.1" />
+    <edge source="RKP01284.1" target="RKO99768.1" />
+    <edge source="RKP01284.1" target="RKP00121.1" />
+    <edge source="RKP01284.1" target="RKP00289.1" />
+    <edge source="RKP01284.1" target="RKP03905.1" />
+    <edge source="RKP01284.1" target="RKP04163.1" />
+    <edge source="RKP04163.1" target="RKO98391.1" />
+    <edge source="RKP04163.1" target="RKO99178.1" />
+    <edge source="RKP04163.1" target="RKO99768.1" />
+    <edge source="RKP04163.1" target="RKP00289.1" />
+    <edge source="RKP04163.1" target="RKP03905.1" />
+    <edge source="RKO99768.1" target="RKO99178.1" />
+    <edge source="RKP03905.1" target="RKO99178.1" />
+    <edge source="RKO99341.1" target="RKP00121.1" />
+    <edge source="RKO99341.1" target="RKO99178.1" />
+    <edge source="RKP00121.1" target="RKO99178.1" />
+    <edge source="RKP00289.1" target="RKO99178.1" />
+    <edge source="RKO98391.1" target="RKO99178.1" />
+  </graph>
+</graphml>

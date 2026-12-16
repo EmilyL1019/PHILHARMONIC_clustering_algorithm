@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="RHZ60295.1" />
+    <node id="RHZ60945.1" />
+    <node id="RHZ67012.1" />
+    <node id="RHZ88502.1" />
+    <node id="RHZ48848.1" />
+    <node id="RHZ69368.1" />
+    <node id="RHZ63530.1" />
+    <node id="RHZ47257.1" />
+    <node id="RHZ79590.1" />
+    <node id="RHZ71112.1" />
+    <edge source="RHZ60295.1" target="RHZ47257.1" />
+    <edge source="RHZ60295.1" target="RHZ48848.1" />
+    <edge source="RHZ60295.1" target="RHZ60945.1" />
+    <edge source="RHZ60295.1" target="RHZ63530.1" />
+    <edge source="RHZ60295.1" target="RHZ67012.1" />
+    <edge source="RHZ60295.1" target="RHZ69368.1" />
+    <edge source="RHZ60295.1" target="RHZ71112.1" />
+    <edge source="RHZ60945.1" target="RHZ47257.1" />
+    <edge source="RHZ60945.1" target="RHZ48848.1" />
+    <edge source="RHZ60945.1" target="RHZ63530.1" />
+    <edge source="RHZ60945.1" target="RHZ67012.1" />
+    <edge source="RHZ60945.1" target="RHZ69368.1" />
+    <edge source="RHZ60945.1" target="RHZ79590.1" />
+    <edge source="RHZ67012.1" target="RHZ63530.1" />
+    <edge source="RHZ67012.1" target="RHZ48848.1" />
+    <edge source="RHZ67012.1" target="RHZ71112.1" />
+    <edge source="RHZ88502.1" target="RHZ63530.1" />
+    <edge source="RHZ88502.1" target="RHZ79590.1" />
+    <edge source="RHZ88502.1" target="RHZ47257.1" />
+    <edge source="RHZ48848.1" target="RHZ63530.1" />
+    <edge source="RHZ48848.1" target="RHZ69368.1" />
+    <edge source="RHZ48848.1" target="RHZ79590.1" />
+    <edge source="RHZ48848.1" target="RHZ47257.1" />
+    <edge source="RHZ69368.1" target="RHZ63530.1" />
+    <edge source="RHZ69368.1" target="RHZ47257.1" />
+    <edge source="RHZ69368.1" target="RHZ79590.1" />
+    <edge source="RHZ63530.1" target="RHZ47257.1" />
+    <edge source="RHZ63530.1" target="RHZ71112.1" />
+    <edge source="RHZ63530.1" target="RHZ79590.1" />
+    <edge source="RHZ47257.1" target="RHZ79590.1" />
+  </graph>
+</graphml>

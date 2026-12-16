@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="RHZ54524.1" />
+    <node id="RHZ57320.1" />
+    <node id="RHZ60863.1" />
+    <node id="RHZ84874.1" />
+    <node id="RHZ59971.1" />
+    <node id="RHZ59162.1" />
+    <node id="RHZ87257.1" />
+    <edge source="RHZ54524.1" target="RHZ60863.1" />
+    <edge source="RHZ54524.1" target="RHZ84874.1" />
+    <edge source="RHZ54524.1" target="RHZ87257.1" />
+    <edge source="RHZ54524.1" target="RHZ59162.1" />
+    <edge source="RHZ54524.1" target="RHZ59971.1" />
+    <edge source="RHZ54524.1" target="RHZ57320.1" />
+    <edge source="RHZ57320.1" target="RHZ84874.1" />
+    <edge source="RHZ57320.1" target="RHZ87257.1" />
+    <edge source="RHZ57320.1" target="RHZ59162.1" />
+    <edge source="RHZ57320.1" target="RHZ59971.1" />
+    <edge source="RHZ60863.1" target="RHZ84874.1" />
+    <edge source="RHZ60863.1" target="RHZ87257.1" />
+    <edge source="RHZ60863.1" target="RHZ59162.1" />
+    <edge source="RHZ60863.1" target="RHZ59971.1" />
+    <edge source="RHZ84874.1" target="RHZ87257.1" />
+    <edge source="RHZ84874.1" target="RHZ59162.1" />
+    <edge source="RHZ84874.1" target="RHZ59971.1" />
+    <edge source="RHZ59971.1" target="RHZ87257.1" />
+    <edge source="RHZ59971.1" target="RHZ59162.1" />
+    <edge source="RHZ59162.1" target="RHZ87257.1" />
+  </graph>
+</graphml>
