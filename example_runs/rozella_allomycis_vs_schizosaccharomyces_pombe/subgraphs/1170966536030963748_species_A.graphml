@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="EPZ31178.1" />
+    <node id="EPZ33961.1" />
+    <node id="EPZ31149.1" />
+    <node id="EPZ31732.1" />
+    <node id="EPZ36087.1" />
+    <node id="EPZ32579.1" />
+    <node id="EPZ35253.1" />
+    <node id="EPZ35115.1" />
+    <node id="EPZ32517.1" />
+    <node id="EPZ36971.1" />
+    <node id="EPZ33446.1" />
+    <node id="EPZ36520.1" />
+    <node id="EPZ32332.1" />
+    <edge source="EPZ31178.1" target="EPZ32332.1" />
+    <edge source="EPZ31178.1" target="EPZ32517.1" />
+    <edge source="EPZ31178.1" target="EPZ36971.1" />
+    <edge source="EPZ33961.1" target="EPZ32579.1" />
+    <edge source="EPZ33961.1" target="EPZ36520.1" />
+    <edge source="EPZ33961.1" target="EPZ35115.1" />
+    <edge source="EPZ31732.1" target="EPZ36971.1" />
+    <edge source="EPZ31732.1" target="EPZ35115.1" />
+    <edge source="EPZ31732.1" target="EPZ32517.1" />
+    <edge source="EPZ31732.1" target="EPZ32579.1" />
+    <edge source="EPZ36087.1" target="EPZ32517.1" />
+    <edge source="EPZ36087.1" target="EPZ33446.1" />
+    <edge source="EPZ36087.1" target="EPZ32579.1" />
+    <edge source="EPZ32579.1" target="EPZ32332.1" />
+    <edge source="EPZ32579.1" target="EPZ32517.1" />
+    <edge source="EPZ32579.1" target="EPZ36520.1" />
+    <edge source="EPZ32579.1" target="EPZ36971.1" />
+    <edge source="EPZ35115.1" target="EPZ32517.1" />
+    <edge source="EPZ35115.1" target="EPZ36520.1" />
+    <edge source="EPZ35115.1" target="EPZ36971.1" />
+    <edge source="EPZ32517.1" target="EPZ33446.1" />
+    <edge source="EPZ32517.1" target="EPZ36520.1" />
+    <edge source="EPZ32517.1" target="EPZ36971.1" />
+    <edge source="EPZ36971.1" target="EPZ36520.1" />
+    <edge source="EPZ33446.1" target="EPZ32332.1" />
+  </graph>
+</graphml>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="NP_593427.1" />
+    <node id="NP_596425.1" />
+    <node id="NP_595344.1" />
+    <node id="NP_595654.1" />
+    <node id="NP_588381.1" />
+    <node id="NP_593613.1" />
+    <node id="NP_595110.1" />
+    <node id="NP_594255.1" />
+    <node id="NP_595064.1" />
+    <node id="NP_594995.1" />
+    <node id="NP_596308.1" />
+    <node id="NP_594969.2" />
+    <node id="NP_595521.1" />
+    <node id="NP_592790.1" />
+    <edge source="NP_596425.1" target="NP_592790.1" />
+    <edge source="NP_596425.1" target="NP_588381.1" />
+    <edge source="NP_596425.1" target="NP_595110.1" />
+    <edge source="NP_596425.1" target="NP_595064.1" />
+    <edge source="NP_588381.1" target="NP_592790.1" />
+    <edge source="NP_588381.1" target="NP_595064.1" />
+    <edge source="NP_588381.1" target="NP_595110.1" />
+    <edge source="NP_595110.1" target="NP_592790.1" />
+    <edge source="NP_595110.1" target="NP_594995.1" />
+    <edge source="NP_595110.1" target="NP_595064.1" />
+    <edge source="NP_594255.1" target="NP_595521.1" />
+    <edge source="NP_595064.1" target="NP_592790.1" />
+    <edge source="NP_595064.1" target="NP_594969.2" />
+    <edge source="NP_594969.2" target="NP_592790.1" />
+  </graph>
+</graphml>

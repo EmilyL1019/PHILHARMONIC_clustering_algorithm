@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="NP_010209.1" />
+    <node id="NP_011517.1" />
+    <node id="NP_011853.1" />
+    <node id="NP_014087.1" />
+    <node id="NP_010150.1" />
+    <node id="NP_015433.1" />
+    <node id="NP_010541.3" />
+    <node id="NP_014630.1" />
+    <node id="NP_010715.3" />
+    <node id="NP_009672.1" />
+    <node id="NP_010748.3" />
+    <node id="NP_009492.1" />
+    <node id="NP_009618.2" />
+    <edge source="NP_010209.1" target="NP_014087.1" />
+    <edge source="NP_010209.1" target="NP_010541.3" />
+    <edge source="NP_011517.1" target="NP_009492.1" />
+    <edge source="NP_011517.1" target="NP_009672.1" />
+    <edge source="NP_011517.1" target="NP_010150.1" />
+    <edge source="NP_011517.1" target="NP_010715.3" />
+    <edge source="NP_011517.1" target="NP_010748.3" />
+    <edge source="NP_011517.1" target="NP_010541.3" />
+    <edge source="NP_011517.1" target="NP_015433.1" />
+    <edge source="NP_011517.1" target="NP_014087.1" />
+    <edge source="NP_011517.1" target="NP_011853.1" />
+    <edge source="NP_011853.1" target="NP_009618.2" />
+    <edge source="NP_011853.1" target="NP_010541.3" />
+    <edge source="NP_014087.1" target="NP_009492.1" />
+    <edge source="NP_014087.1" target="NP_009672.1" />
+    <edge source="NP_014087.1" target="NP_010150.1" />
+    <edge source="NP_014087.1" target="NP_010715.3" />
+    <edge source="NP_010150.1" target="NP_009672.1" />
+    <edge source="NP_010150.1" target="NP_015433.1" />
+    <edge source="NP_010150.1" target="NP_010541.3" />
+    <edge source="NP_010150.1" target="NP_010715.3" />
+    <edge source="NP_015433.1" target="NP_010715.3" />
+    <edge source="NP_010541.3" target="NP_010748.3" />
+    <edge source="NP_010715.3" target="NP_009672.1" />
+  </graph>
+</graphml>

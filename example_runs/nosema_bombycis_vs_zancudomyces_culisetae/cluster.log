@@ -1,0 +1,932 @@
+2026-12-16 21:04:59 [INFO] Loading PPI networks...
+2026-12-16 21:05:02 [INFO] Loading protein sequences...
+2026-12-16 21:05:02 [INFO] Loading clusters...
+2026-12-16 21:05:02 [INFO] /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/Fungi/nosema_bombycis/GCA_000383075.1_clusters.json /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/Fungi/zancudomyces_culisetae/GCA_001969505.1_clusters.json
+2026-12-16 21:05:02 [INFO] Cluster A: 174
+2026-12-16 21:05:02 [INFO] Validating Species 1...
+2026-12-16 21:05:02 [INFO] proteins in network but not fasta file: 0
+2026-12-16 21:05:02 [INFO] []
+2026-12-16 21:05:02 [INFO] Network nodes not in clusters: 83
+2026-12-16 21:05:02 [INFO] Cluster nodes not in network: 0
+2026-12-16 21:05:02 [INFO] Invalid FASTA IDs: 0
+2026-12-16 21:05:02 [INFO] Duplicate network edges: 0
+2026-12-16 21:05:02 [INFO] Validating Species 2...
+2026-12-16 21:05:02 [INFO] proteins in network but not fasta file: 0
+2026-12-16 21:05:02 [INFO] []
+2026-12-16 21:05:02 [INFO] Network nodes not in clusters: 25
+2026-12-16 21:05:02 [INFO] Cluster nodes not in network: 0
+2026-12-16 21:05:02 [INFO] Invalid FASTA IDs: 0
+2026-12-16 21:05:02 [INFO] Duplicate network edges: 0
+2026-12-16 21:05:02 [INFO] Data validation complete.
+2026-12-16 21:05:02 [INFO] BLAST Database for Species B was found...
+2026-12-16 21:05:02 [INFO] Running BLASTP: Species A against Species B...
+2026-12-16 21:05:18 [INFO] BLASTP completed successfully.
+2026-12-16 21:05:18 [INFO] BLAST results saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/example_runs/nosema_bombycis_vs_zancudomyces_culisetae/blast_results.csv
+2026-12-16 21:05:18 [INFO] RBLAST input saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/example_runs/nosema_bombycis_vs_zancudomyces_culisetae/rblast.tsv
+2026-12-16 21:05:18 [INFO] Running IsoRank...
+2026-12-16 21:05:29 [INFO] IsoRank completed successfully.
+2026-12-16 21:05:29 [INFO] IsoRank results saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/example_runs/nosema_bombycis_vs_zancudomyces_culisetae/isorank_results.tsv
+2026-12-16 21:05:29 [INFO] Mapping clusters between species...
+2026-12-16 21:05:29 [INFO] Cluster_id: 1395158733204230737
+2026-12-16 21:05:29 [INFO] First cluster result: {'species_A_proteins': ['EOB11225.1', 'EOB11325.1', 'EOB13897.1', 'EOB14323.1', 'EOB11158.1', 'EOB11240.1', 'EOB11281.1', 'EOB11335.1', 'EOB11579.1', 'EOB11811.1', 'EOB12386.1', 'EOB12417.1', 'EOB12490.1', 'EOB12542.1', 'EOB12947.1', 'EOB13358.1', 'EOB13367.1', 'EOB13494.1', 'EOB13551.1', 'EOB13779.1', 'EOB13835.1', 'EOB14192.1', 'EOB14273.1', 'EOB14388.1', 'EOB14773.1', 'EOB15060.1', 'EOB15161.1', 'EOB15340.1'], 'species_B_proteins': ['OMH79537.1', 'OMH83669.1', 'OMH80833.1', 'OMH83447.1', 'OMH86005.1', 'OMH85404.1', 'OMH79418.1', 'OMH84820.1', 'OMH84400.1', 'OMH83579.1', 'OMH85932.1', 'OMH82591.1', 'OMH84682.1', 'OMH83697.1', 'OMH85505.1', 'OMH79144.1', 'OMH84550.1', 'OMH82533.1', 'OMH80730.1', 'OMH81512.1', 'OMH78457.1', 'OMH81435.1', 'OMH86180.1', 'OMH80244.1', 'OMH86082.1', 'OMH81889.1', 'OMH82555.1', 'OMH85035.1'], 'unmapped_species_A': []}
+2026-12-16 21:05:29 [INFO] Cluster_id: 2026990963668951843
+2026-12-16 21:05:29 [INFO] Cluster_id: 2178935120292341280
+2026-12-16 21:05:29 [INFO] Cluster_id: 795974824132898969
+2026-12-16 21:05:29 [INFO] Cluster_id: 2220509975449869830
+2026-12-16 21:05:29 [INFO] Cluster_id: 1690234486387539526
+2026-12-16 21:05:29 [INFO] Cluster_id: 1535238193630017180
+2026-12-16 21:05:29 [INFO] Cluster_id: 60943037322988360
+2026-12-16 21:05:29 [INFO] Cluster_id: 80106571984867481
+2026-12-16 21:05:29 [INFO] Cluster_id: 1216276032814580246
+2026-12-16 21:05:29 [INFO] Cluster_id: 417235410544878009
+2026-12-16 21:05:29 [INFO] Cluster_id: 2180399428769289023
+2026-12-16 21:05:29 [INFO] Cluster_id: 1706207643952773762
+2026-12-16 21:05:29 [INFO] Cluster_id: 539879580543699444
+2026-12-16 21:05:29 [INFO] Cluster_id: 686033826288745482
+2026-12-16 21:05:29 [INFO] Cluster_id: 575911237170700814
+2026-12-16 21:05:29 [INFO] Cluster_id: 1506332348529431545
+2026-12-16 21:05:29 [INFO] Cluster_id: 256992297367551544
+2026-12-16 21:05:29 [INFO] Cluster_id: 919410563003647562
+2026-12-16 21:05:29 [INFO] Cluster_id: 1059275967500581647
+2026-12-16 21:05:29 [INFO] Cluster_id: 130244960070493473
+2026-12-16 21:05:29 [INFO] Cluster_id: 1631076640373700968
+2026-12-16 21:05:29 [INFO] Cluster_id: 1245260267383641172
+2026-12-16 21:05:29 [INFO] Cluster_id: 531079118063375491
+2026-12-16 21:05:29 [INFO] Cluster_id: 281247850321598425
+2026-12-16 21:05:29 [INFO] Cluster_id: 865759520752294612
+2026-12-16 21:05:29 [INFO] Cluster_id: 2236665911081699243
+2026-12-16 21:05:29 [INFO] Cluster_id: 1140890941109658534
+2026-12-16 21:05:29 [INFO] Cluster_id: 92353024207469556
+2026-12-16 21:05:29 [INFO] Cluster_id: 1650176097980551590
+2026-12-16 21:05:29 [INFO] Cluster_id: 515781254383309327
+2026-12-16 21:05:29 [INFO] Cluster_id: 1504859083276998342
+2026-12-16 21:05:29 [INFO] Cluster_id: 222247432848558976
+2026-12-16 21:05:29 [INFO] Cluster_id: 458488364805833173
+2026-12-16 21:05:29 [INFO] Cluster_id: 1197531837590026939
+2026-12-16 21:05:29 [INFO] Cluster_id: 1282322603919408102
+2026-12-16 21:05:29 [INFO] Cluster_id: 2200206868121119743
+2026-12-16 21:05:29 [INFO] Cluster_id: 1714976899308380988
+2026-12-16 21:05:29 [INFO] Cluster_id: 1945495060242533611
+2026-12-16 21:05:29 [INFO] Cluster_id: 1097883421835585011
+2026-12-16 21:05:29 [INFO] Cluster_id: 1103708600741541576
+2026-12-16 21:05:29 [INFO] Cluster_id: 907829579317243383
+2026-12-16 21:05:29 [INFO] Cluster_id: 1011660608359852179
+2026-12-16 21:05:29 [INFO] Cluster_id: 1861735651099367514
+2026-12-16 21:05:29 [INFO] Cluster_id: 1540685892539532209
+2026-12-16 21:05:29 [INFO] Cluster_id: 196532253827515766
+2026-12-16 21:05:29 [INFO] Cluster_id: 152117865047037253
+2026-12-16 21:05:29 [INFO] Cluster_id: 1423653534320442996
+2026-12-16 21:05:29 [INFO] Cluster_id: 1237852393557589249
+2026-12-16 21:05:29 [INFO] Cluster_id: 2109144533127710779
+2026-12-16 21:05:29 [INFO] Cluster_id: 2068154283929318783
+2026-12-16 21:05:29 [INFO] Cluster_id: 688972080292320917
+2026-12-16 21:05:29 [INFO] Cluster_id: 237479141691670095
+2026-12-16 21:05:29 [INFO] Cluster_id: 1594478132695565596
+2026-12-16 21:05:29 [INFO] Cluster_id: 1264937894601896827
+2026-12-16 21:05:29 [INFO] Cluster_id: 639057227325749974
+2026-12-16 21:05:29 [INFO] Cluster_id: 953587560834053404
+2026-12-16 21:05:29 [INFO] Cluster_id: 1268463445088009886
+2026-12-16 21:05:29 [INFO] Cluster_id: 432450151947381211
+2026-12-16 21:05:29 [INFO] Cluster_id: 1143620374157396178
+2026-12-16 21:05:29 [INFO] Cluster_id: 132956258673328273
+2026-12-16 21:05:29 [INFO] Cluster_id: 162671208334618659
+2026-12-16 21:05:29 [INFO] Cluster_id: 250753931644054074
+2026-12-16 21:05:29 [INFO] Cluster_id: 1735073841305679371
+2026-12-16 21:05:29 [INFO] Cluster_id: 1035065579155293677
+2026-12-16 21:05:29 [INFO] Cluster_id: 739131143562281790
+2026-12-16 21:05:29 [INFO] Cluster_id: 579867684748558833
+2026-12-16 21:05:29 [INFO] Cluster_id: 1874386135896869438
+2026-12-16 21:05:29 [INFO] Cluster_id: 519164503906246966
+2026-12-16 21:05:29 [INFO] Cluster_id: 1641650599696800558
+2026-12-16 21:05:29 [INFO] Cluster_id: 1889279008059712413
+2026-12-16 21:05:29 [INFO] Cluster_id: 630133130013731512
+2026-12-16 21:05:29 [INFO] Cluster_id: 1908125878235544081
+2026-12-16 21:05:29 [INFO] Cluster_id: 1236441525805425351
+2026-12-16 21:05:29 [INFO] Cluster_id: 221914754860304364
+2026-12-16 21:05:29 [INFO] Cluster_id: 2260573739758193098
+2026-12-16 21:05:29 [INFO] Cluster_id: 1552896597912008239
+2026-12-16 21:05:29 [INFO] Cluster_id: 1926190039444674834
+2026-12-16 21:05:29 [INFO] Cluster_id: 730852576005963780
+2026-12-16 21:05:29 [INFO] Cluster_id: 1129860402677763834
+2026-12-16 21:05:29 [INFO] Cluster_id: 831546371709036083
+2026-12-16 21:05:29 [INFO] Cluster_id: 156897376367174033
+2026-12-16 21:05:29 [INFO] Cluster_id: 269707597939546374
+2026-12-16 21:05:29 [INFO] Cluster_id: 1301429707500240281
+2026-12-16 21:05:29 [INFO] Cluster_id: 64430505869685088
+2026-12-16 21:05:29 [INFO] Cluster_id: 1338363618496214764
+2026-12-16 21:05:29 [INFO] Cluster_id: 2089372741342650980
+2026-12-16 21:05:29 [INFO] Cluster_id: 1407970515284755155
+2026-12-16 21:05:29 [INFO] Cluster_id: 1924182198071455581
+2026-12-16 21:05:29 [INFO] Cluster_id: 1778801164444815116
+2026-12-16 21:05:29 [INFO] Cluster_id: 1430858377110309937
+2026-12-16 21:05:29 [INFO] Cluster_id: 176679542658006850
+2026-12-16 21:05:29 [INFO] Cluster_id: 353307097249368585
+2026-12-16 21:05:29 [INFO] Cluster_id: 1043269712587516488
+2026-12-16 21:05:29 [INFO] Cluster_id: 2099713105831783114
+2026-12-16 21:05:29 [INFO] Cluster_id: 1801371944020685912
+2026-12-16 21:05:29 [INFO] Cluster_id: 1508537261855341363
+2026-12-16 21:05:29 [INFO] Cluster_id: 1863255802571077134
+2026-12-16 21:05:29 [INFO] Cluster_id: 2155806538946133501
+2026-12-16 21:05:29 [INFO] Cluster_id: 2263640237131435983
+2026-12-16 21:05:29 [INFO] Cluster_id: 869765674499013357
+2026-12-16 21:05:29 [INFO] Cluster_id: 2295323652649612451
+2026-12-16 21:05:29 [INFO] Cluster_id: 16866114361395448
+2026-12-16 21:05:29 [INFO] Cluster_id: 1698301931396654938
+2026-12-16 21:05:29 [INFO] Cluster_id: 1804872651641784187
+2026-12-16 21:05:29 [INFO] Cluster_id: 649741842672558286
+2026-12-16 21:05:29 [INFO] Cluster_id: 1485662910521415572
+2026-12-16 21:05:29 [INFO] Cluster_id: 1700467652369908428
+2026-12-16 21:05:29 [INFO] Cluster_id: 1240708550107459758
+2026-12-16 21:05:29 [INFO] Cluster_id: 62072619812909788
+2026-12-16 21:05:29 [INFO] Cluster_id: 2183692611767225548
+2026-12-16 21:05:29 [INFO] Cluster_id: 491418007880649122
+2026-12-16 21:05:29 [INFO] Cluster_id: 1064537769159597951
+2026-12-16 21:05:29 [INFO] Cluster_id: 1752640955751026226
+2026-12-16 21:05:29 [INFO] Cluster_id: 2040097692219872139
+2026-12-16 21:05:29 [INFO] Cluster_id: 2109497968012172785
+2026-12-16 21:05:29 [INFO] Cluster_id: 835930023954968152
+2026-12-16 21:05:29 [INFO] Cluster_id: 2212978415002383123
+2026-12-16 21:05:29 [INFO] Cluster_id: 1686214374197888808
+2026-12-16 21:05:29 [INFO] Cluster_id: 203654000871676357
+2026-12-16 21:05:29 [INFO] Cluster_id: 290212479027069539
+2026-12-16 21:05:29 [INFO] Cluster_id: 1512005230437783525
+2026-12-16 21:05:29 [INFO] Cluster_id: 1281420697589092402
+2026-12-16 21:05:29 [INFO] Cluster_id: 665901481521425297
+2026-12-16 21:05:29 [INFO] Cluster_id: 201526988090411761
+2026-12-16 21:05:29 [INFO] Cluster_id: 2295581760716447960
+2026-12-16 21:05:29 [INFO] Cluster_id: 1642961904607183004
+2026-12-16 21:05:29 [INFO] Cluster_id: 366492067052646452
+2026-12-16 21:05:29 [INFO] Cluster_id: 1387309470785339775
+2026-12-16 21:05:29 [INFO] Cluster_id: 101010717582051670
+2026-12-16 21:05:29 [INFO] Cluster_id: 629632462366911436
+2026-12-16 21:05:29 [INFO] Cluster_id: 2060366543566438102
+2026-12-16 21:05:29 [INFO] Cluster_id: 1613033786649963350
+2026-12-16 21:05:29 [INFO] Cluster_id: 672531725291911075
+2026-12-16 21:05:29 [INFO] Cluster_id: 2089759095564601291
+2026-12-16 21:05:29 [INFO] Cluster_id: 1008118535251205177
+2026-12-16 21:05:29 [INFO] Cluster_id: 1917810503172949574
+2026-12-16 21:05:29 [INFO] Cluster_id: 583981202173769049
+2026-12-16 21:05:29 [INFO] Cluster_id: 686711553477248749
+2026-12-16 21:05:29 [INFO] Cluster_id: 2060551612117732198
+2026-12-16 21:05:29 [INFO] Cluster_id: 728509995890699699
+2026-12-16 21:05:29 [INFO] Cluster_id: 11774547700496756
+2026-12-16 21:05:29 [INFO] Cluster_id: 1095998512702395500
+2026-12-16 21:05:29 [INFO] Cluster_id: 1883234820317463547
+2026-12-16 21:05:29 [INFO] Cluster_id: 1686867351334101102
+2026-12-16 21:05:29 [INFO] Cluster_id: 949778655064488630
+2026-12-16 21:05:29 [INFO] Cluster_id: 1400807626894450580
+2026-12-16 21:05:29 [INFO] Cluster_id: 820316850334716224
+2026-12-16 21:05:29 [INFO] Cluster_id: 1955698771450272361
+2026-12-16 21:05:29 [INFO] Cluster_id: 568245905275187859
+2026-12-16 21:05:29 [INFO] Cluster_id: 1046015461346026514
+2026-12-16 21:05:29 [INFO] Cluster_id: 1114442466768851072
+2026-12-16 21:05:29 [INFO] Cluster_id: 1422496832752514881
+2026-12-16 21:05:29 [INFO] Cluster_id: 1247979976003795275
+2026-12-16 21:05:29 [INFO] Cluster_id: 1880920681519188948
+2026-12-16 21:05:29 [INFO] Cluster_id: 1443887956228019384
+2026-12-16 21:05:29 [INFO] Cluster_id: 480452680597231735
+2026-12-16 21:05:29 [INFO] Cluster_id: 2009438468855771884
+2026-12-16 21:05:29 [INFO] Cluster_id: 2284840093803962408
+2026-12-16 21:05:29 [INFO] Cluster_id: 1058789725655493852
+2026-12-16 21:05:29 [INFO] Cluster_id: 1377909088446016158
+2026-12-16 21:05:29 [INFO] Cluster_id: 1084728137527102968
+2026-12-16 21:05:29 [INFO] Cluster_id: 1540320348776023975
+2026-12-16 21:05:29 [INFO] Cluster_id: 2225888498216980183
+2026-12-16 21:05:29 [INFO] Cluster_id: 2222288757303806014
+2026-12-16 21:05:29 [INFO] Cluster_id: 167835740984121632
+2026-12-16 21:05:29 [INFO] Cluster_id: 1962867434902951441
+2026-12-16 21:05:29 [INFO] Cluster_id: 147879215678516143
+2026-12-16 21:05:29 [INFO] Cluster_id: 881574292101855921
+2026-12-16 21:05:29 [INFO] Cluster_id: 418022672524466877
+2026-12-16 21:05:29 [INFO] Cluster_id: 907401609585895991
+2026-12-16 21:05:29 [INFO] Cluster_id: 214418480007662230
+2026-12-16 21:05:29 [INFO] Cluster_id: 2114816495549360976
+2026-12-16 21:05:29 [INFO] Cluster_id: 262280790073854525
+2026-12-16 21:05:29 [INFO] Number of cluster results: 174
+2026-12-16 21:05:29 [INFO] Cluster mapping results saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/example_runs/nosema_bombycis_vs_zancudomyces_culisetae/mapped.csv
+2026-12-16 21:05:29 [INFO] Unmapped proteins saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/example_runs/nosema_bombycis_vs_zancudomyces_culisetae/unmapped.csv
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1395158733204230737
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 2026990963668951843
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 2178935120292341280
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 795974824132898969
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 2220509975449869830
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1690234486387539526
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1535238193630017180
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 60943037322988360
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 80106571984867481
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1216276032814580246
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 417235410544878009
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 2180399428769289023
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1706207643952773762
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 539879580543699444
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 686033826288745482
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 575911237170700814
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1506332348529431545
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 256992297367551544
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 919410563003647562
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1059275967500581647
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 130244960070493473
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1631076640373700968
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1245260267383641172
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 531079118063375491
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 281247850321598425
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 865759520752294612
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 2236665911081699243
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1140890941109658534
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 92353024207469556
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1650176097980551590
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 515781254383309327
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1504859083276998342
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 222247432848558976
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 458488364805833173
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1197531837590026939
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1282322603919408102
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 2200206868121119743
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1714976899308380988
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1945495060242533611
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1097883421835585011
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1103708600741541576
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 907829579317243383
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1011660608359852179
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1861735651099367514
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1540685892539532209
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 196532253827515766
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 152117865047037253
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1423653534320442996
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1237852393557589249
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 2109144533127710779
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 2068154283929318783
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 688972080292320917
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 237479141691670095
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1594478132695565596
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1264937894601896827
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 639057227325749974
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 953587560834053404
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1268463445088009886
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 432450151947381211
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1143620374157396178
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 132956258673328273
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 162671208334618659
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 250753931644054074
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1735073841305679371
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1035065579155293677
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 739131143562281790
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 579867684748558833
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1874386135896869438
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 519164503906246966
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1641650599696800558
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1889279008059712413
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 630133130013731512
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1908125878235544081
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1236441525805425351
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 221914754860304364
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 2260573739758193098
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1552896597912008239
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1926190039444674834
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 730852576005963780
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1129860402677763834
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 831546371709036083
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 156897376367174033
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 269707597939546374
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1301429707500240281
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 64430505869685088
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1338363618496214764
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 2089372741342650980
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1407970515284755155
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1924182198071455581
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1778801164444815116
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1430858377110309937
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 176679542658006850
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 353307097249368585
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1043269712587516488
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 2099713105831783114
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1801371944020685912
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1508537261855341363
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1863255802571077134
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 2155806538946133501
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 2263640237131435983
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 869765674499013357
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 2295323652649612451
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 16866114361395448
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1698301931396654938
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1804872651641784187
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 649741842672558286
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1485662910521415572
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1700467652369908428
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1240708550107459758
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 62072619812909788
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 2183692611767225548
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 491418007880649122
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1064537769159597951
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1752640955751026226
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 2040097692219872139
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 2109497968012172785
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 835930023954968152
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 2212978415002383123
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1686214374197888808
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 203654000871676357
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 290212479027069539
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1512005230437783525
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1281420697589092402
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 665901481521425297
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 201526988090411761
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 2295581760716447960
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1642961904607183004
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 366492067052646452
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1387309470785339775
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 101010717582051670
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 629632462366911436
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 2060366543566438102
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1613033786649963350
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 672531725291911075
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 2089759095564601291
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1008118535251205177
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1917810503172949574
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 583981202173769049
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 686711553477248749
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 2060551612117732198
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 728509995890699699
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 11774547700496756
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1095998512702395500
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1883234820317463547
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1686867351334101102
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 949778655064488630
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1400807626894450580
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 820316850334716224
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1955698771450272361
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 568245905275187859
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1046015461346026514
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1114442466768851072
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1422496832752514881
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1247979976003795275
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1880920681519188948
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1443887956228019384
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 480452680597231735
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 2009438468855771884
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 2284840093803962408
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1058789725655493852
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1377909088446016158
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1084728137527102968
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1540320348776023975
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 2225888498216980183
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 2222288757303806014
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 167835740984121632
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 1962867434902951441
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 147879215678516143
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 881574292101855921
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 418022672524466877
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 907401609585895991
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 214418480007662230
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 2114816495549360976
+2026-12-16 21:05:29 [INFO] Extracting subgraphs for cluster 262280790073854525
+2026-12-16 21:05:29 [INFO] Subgraph summary saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/example_runs/nosema_bombycis_vs_zancudomyces_culisetae/subgraph_summary.csv
+2026-12-16 21:05:29 [INFO] Subgraph extraction completed.
+2026-12-16 21:05:29 [INFO] Calculating connectivity metrics...
+2026-12-16 21:05:29 [INFO] Loaded 12 protein correspondences for cluster 1641650599696800558
+2026-12-16 21:05:29 [INFO] Species A cluster 1641650599696800558 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:29 [INFO] Calculating mash
+2026-12-16 21:05:29 [INFO] Loaded 2 protein correspondences for cluster 60943037322988360
+2026-12-16 21:05:29 [INFO] Species A cluster 60943037322988360 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:29 [INFO] Calculating mash
+2026-12-16 21:05:29 [INFO] Loaded 4 protein correspondences for cluster 2009438468855771884
+2026-12-16 21:05:29 [INFO] Species A cluster 2009438468855771884 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:29 [INFO] Calculating mash
+2026-12-16 21:05:29 [INFO] Loaded 8 protein correspondences for cluster 458488364805833173
+2026-12-16 21:05:29 [INFO] Species A cluster 458488364805833173 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:29 [INFO] Calculating mash
+2026-12-16 21:05:29 [INFO] Loaded 4 protein correspondences for cluster 2236665911081699243
+2026-12-16 21:05:29 [INFO] Species A cluster 2236665911081699243 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:29 [INFO] Calculating mash
+2026-12-16 21:05:30 [INFO] Loaded 2 protein correspondences for cluster 147879215678516143
+2026-12-16 21:05:30 [INFO] Species A cluster 147879215678516143 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:30 [INFO] Calculating mash
+2026-12-16 21:05:30 [INFO] Loaded 4 protein correspondences for cluster 2295581760716447960
+2026-12-16 21:05:30 [INFO] Species A cluster 2295581760716447960 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:30 [INFO] Calculating mash
+2026-12-16 21:05:30 [INFO] Loaded 0 protein correspondences for cluster 1863255802571077134
+2026-12-16 21:05:30 [INFO] Species A cluster 1863255802571077134 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:30 [INFO] Calculating mash
+2026-12-16 21:05:30 [WARNING] Cannot calculate MASH: one or both subgraphs are empty.
+2026-12-16 21:05:30 [INFO] Loaded 8 protein correspondences for cluster 1245260267383641172
+2026-12-16 21:05:30 [INFO] Species A cluster 1245260267383641172 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:30 [INFO] Calculating mash
+2026-12-16 21:05:30 [INFO] Loaded 17 protein correspondences for cluster 1097883421835585011
+2026-12-16 21:05:30 [INFO] Species A cluster 1097883421835585011 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:30 [INFO] Calculating mash
+2026-12-16 21:05:30 [INFO] Loaded 13 protein correspondences for cluster 250753931644054074
+2026-12-16 21:05:30 [INFO] Species A cluster 250753931644054074 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:30 [INFO] Calculating mash
+2026-12-16 21:05:30 [INFO] Loaded 3 protein correspondences for cluster 649741842672558286
+2026-12-16 21:05:30 [INFO] Species A cluster 649741842672558286 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:30 [INFO] Calculating mash
+2026-12-16 21:05:30 [INFO] Loaded 0 protein correspondences for cluster 418022672524466877
+2026-12-16 21:05:30 [INFO] Species A cluster 418022672524466877 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:30 [INFO] Calculating mash
+2026-12-16 21:05:30 [WARNING] Cannot calculate MASH: one or both subgraphs are empty.
+2026-12-16 21:05:30 [INFO] Loaded 2 protein correspondences for cluster 2089759095564601291
+2026-12-16 21:05:30 [INFO] Species A cluster 2089759095564601291 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:30 [INFO] Calculating mash
+2026-12-16 21:05:30 [INFO] Loaded 15 protein correspondences for cluster 1237852393557589249
+2026-12-16 21:05:30 [INFO] Species A cluster 1237852393557589249 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:30 [INFO] Calculating mash
+2026-12-16 21:05:30 [INFO] Loaded 6 protein correspondences for cluster 1804872651641784187
+2026-12-16 21:05:30 [INFO] Species A cluster 1804872651641784187 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:30 [INFO] Calculating mash
+2026-12-16 21:05:30 [INFO] Loaded 1 protein correspondences for cluster 1752640955751026226
+2026-12-16 21:05:30 [INFO] Species A cluster 1752640955751026226 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:30 [INFO] Calculating mash
+2026-12-16 21:05:30 [INFO] Loaded 0 protein correspondences for cluster 16866114361395448
+2026-12-16 21:05:30 [INFO] Species A cluster 16866114361395448 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:31 [INFO] Calculating mash
+2026-12-16 21:05:31 [WARNING] Cannot calculate MASH: one or both subgraphs are empty.
+2026-12-16 21:05:31 [INFO] Loaded 3 protein correspondences for cluster 1377909088446016158
+2026-12-16 21:05:31 [INFO] Species A cluster 1377909088446016158 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:31 [INFO] Calculating mash
+2026-12-16 21:05:31 [INFO] Loaded 8 protein correspondences for cluster 2068154283929318783
+2026-12-16 21:05:31 [INFO] Species A cluster 2068154283929318783 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:31 [INFO] Calculating mash
+2026-12-16 21:05:31 [INFO] Loaded 5 protein correspondences for cluster 519164503906246966
+2026-12-16 21:05:31 [INFO] Species A cluster 519164503906246966 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:31 [INFO] Calculating mash
+2026-12-16 21:05:31 [INFO] Loaded 6 protein correspondences for cluster 2260573739758193098
+2026-12-16 21:05:31 [INFO] Species A cluster 2260573739758193098 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:31 [INFO] Calculating mash
+2026-12-16 21:05:31 [INFO] Loaded 4 protein correspondences for cluster 1650176097980551590
+2026-12-16 21:05:31 [INFO] Species A cluster 1650176097980551590 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:31 [INFO] Calculating mash
+2026-12-16 21:05:31 [INFO] Loaded 3 protein correspondences for cluster 1058789725655493852
+2026-12-16 21:05:31 [INFO] Species A cluster 1058789725655493852 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:33 [INFO] Calculating mash
+2026-12-16 21:05:33 [INFO] Loaded 1 protein correspondences for cluster 2200206868121119743
+2026-12-16 21:05:33 [INFO] Species A cluster 2200206868121119743 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:34 [INFO] Calculating mash
+2026-12-16 21:05:35 [INFO] Loaded 7 protein correspondences for cluster 62072619812909788
+2026-12-16 21:05:35 [INFO] Species A cluster 62072619812909788 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:35 [INFO] Calculating mash
+2026-12-16 21:05:36 [INFO] Loaded 2 protein correspondences for cluster 835930023954968152
+2026-12-16 21:05:36 [INFO] Species A cluster 835930023954968152 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:36 [INFO] Calculating mash
+2026-12-16 21:05:36 [INFO] Loaded 0 protein correspondences for cluster 820316850334716224
+2026-12-16 21:05:36 [INFO] Species A cluster 820316850334716224 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:36 [INFO] Calculating mash
+2026-12-16 21:05:36 [WARNING] Cannot calculate MASH: one or both subgraphs are empty.
+2026-12-16 21:05:36 [INFO] Loaded 4 protein correspondences for cluster 92353024207469556
+2026-12-16 21:05:36 [INFO] Species A cluster 92353024207469556 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:36 [INFO] Calculating mash
+2026-12-16 21:05:36 [INFO] Loaded 3 protein correspondences for cluster 2060551612117732198
+2026-12-16 21:05:36 [INFO] Species A cluster 2060551612117732198 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:36 [INFO] Calculating mash
+2026-12-16 21:05:36 [INFO] Loaded 23 protein correspondences for cluster 539879580543699444
+2026-12-16 21:05:36 [INFO] Species A cluster 539879580543699444 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:37 [INFO] Calculating mash
+2026-12-16 21:05:37 [INFO] Loaded 6 protein correspondences for cluster 1700467652369908428
+2026-12-16 21:05:37 [INFO] Species A cluster 1700467652369908428 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:37 [INFO] Calculating mash
+2026-12-16 21:05:38 [INFO] Loaded 9 protein correspondences for cluster 1801371944020685912
+2026-12-16 21:05:38 [INFO] Species A cluster 1801371944020685912 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:38 [INFO] Calculating mash
+2026-12-16 21:05:39 [INFO] Loaded 3 protein correspondences for cluster 2212978415002383123
+2026-12-16 21:05:39 [INFO] Species A cluster 2212978415002383123 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:39 [INFO] Calculating mash
+2026-12-16 21:05:39 [INFO] Loaded 15 protein correspondences for cluster 907829579317243383
+2026-12-16 21:05:39 [INFO] Species A cluster 907829579317243383 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:40 [INFO] Calculating mash
+2026-12-16 21:05:40 [INFO] Loaded 4 protein correspondences for cluster 665901481521425297
+2026-12-16 21:05:40 [INFO] Species A cluster 665901481521425297 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:40 [INFO] Calculating mash
+2026-12-16 21:05:40 [INFO] Loaded 2 protein correspondences for cluster 2155806538946133501
+2026-12-16 21:05:40 [INFO] Species A cluster 2155806538946133501 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:40 [INFO] Calculating mash
+2026-12-16 21:05:40 [INFO] Loaded 16 protein correspondences for cluster 1011660608359852179
+2026-12-16 21:05:40 [INFO] Species A cluster 1011660608359852179 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:40 [INFO] Calculating mash
+2026-12-16 21:05:40 [INFO] Loaded 2 protein correspondences for cluster 2040097692219872139
+2026-12-16 21:05:40 [INFO] Species A cluster 2040097692219872139 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:40 [INFO] Calculating mash
+2026-12-16 21:05:40 [INFO] Loaded 2 protein correspondences for cluster 688972080292320917
+2026-12-16 21:05:40 [INFO] Species A cluster 688972080292320917 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:40 [INFO] Calculating mash
+2026-12-16 21:05:40 [INFO] Loaded 1 protein correspondences for cluster 1908125878235544081
+2026-12-16 21:05:40 [INFO] Species A cluster 1908125878235544081 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:40 [INFO] Calculating mash
+2026-12-16 21:05:41 [INFO] Loaded 5 protein correspondences for cluster 80106571984867481
+2026-12-16 21:05:41 [INFO] Species A cluster 80106571984867481 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:41 [INFO] Calculating mash
+2026-12-16 21:05:41 [INFO] Loaded 3 protein correspondences for cluster 1084728137527102968
+2026-12-16 21:05:41 [INFO] Species A cluster 1084728137527102968 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:41 [INFO] Calculating mash
+2026-12-16 21:05:41 [INFO] Loaded 2 protein correspondences for cluster 629632462366911436
+2026-12-16 21:05:41 [INFO] Species A cluster 629632462366911436 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:41 [INFO] Calculating mash
+2026-12-16 21:05:41 [INFO] Loaded 0 protein correspondences for cluster 907401609585895991
+2026-12-16 21:05:41 [INFO] Species A cluster 907401609585895991 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:41 [INFO] Calculating mash
+2026-12-16 21:05:41 [WARNING] Cannot calculate MASH: one or both subgraphs are empty.
+2026-12-16 21:05:41 [INFO] Loaded 12 protein correspondences for cluster 1216276032814580246
+2026-12-16 21:05:41 [INFO] Species A cluster 1216276032814580246 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:41 [INFO] Calculating mash
+2026-12-16 21:05:41 [INFO] Loaded 1 protein correspondences for cluster 1407970515284755155
+2026-12-16 21:05:41 [INFO] Species A cluster 1407970515284755155 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:41 [INFO] Calculating mash
+2026-12-16 21:05:41 [INFO] Loaded 20 protein correspondences for cluster 1631076640373700968
+2026-12-16 21:05:41 [INFO] Species A cluster 1631076640373700968 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:41 [INFO] Calculating mash
+2026-12-16 21:05:41 [INFO] Loaded 2 protein correspondences for cluster 290212479027069539
+2026-12-16 21:05:41 [INFO] Species A cluster 290212479027069539 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:41 [INFO] Calculating mash
+2026-12-16 21:05:41 [INFO] Loaded 2 protein correspondences for cluster 1686867351334101102
+2026-12-16 21:05:41 [INFO] Species A cluster 1686867351334101102 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:41 [INFO] Calculating mash
+2026-12-16 21:05:41 [INFO] Loaded 6 protein correspondences for cluster 795974824132898969
+2026-12-16 21:05:41 [INFO] Species A cluster 795974824132898969 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:41 [INFO] Calculating mash
+2026-12-16 21:05:41 [INFO] Loaded 2 protein correspondences for cluster 491418007880649122
+2026-12-16 21:05:41 [INFO] Species A cluster 491418007880649122 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:41 [INFO] Calculating mash
+2026-12-16 21:05:42 [INFO] Loaded 26 protein correspondences for cluster 2026990963668951843
+2026-12-16 21:05:42 [INFO] Species A cluster 2026990963668951843 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:42 [INFO] Calculating mash
+2026-12-16 21:05:42 [INFO] Loaded 5 protein correspondences for cluster 2060366543566438102
+2026-12-16 21:05:42 [INFO] Species A cluster 2060366543566438102 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:42 [INFO] Calculating mash
+2026-12-16 21:05:42 [INFO] Loaded 12 protein correspondences for cluster 1690234486387539526
+2026-12-16 21:05:42 [INFO] Species A cluster 1690234486387539526 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:42 [INFO] Calculating mash
+2026-12-16 21:05:42 [INFO] Loaded 7 protein correspondences for cluster 64430505869685088
+2026-12-16 21:05:42 [INFO] Species A cluster 64430505869685088 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:42 [INFO] Calculating mash
+2026-12-16 21:05:42 [INFO] Loaded 4 protein correspondences for cluster 196532253827515766
+2026-12-16 21:05:42 [INFO] Species A cluster 196532253827515766 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:42 [INFO] Calculating mash
+2026-12-16 21:05:42 [INFO] Loaded 0 protein correspondences for cluster 262280790073854525
+2026-12-16 21:05:42 [INFO] Species A cluster 262280790073854525 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:43 [INFO] Calculating mash
+2026-12-16 21:05:43 [WARNING] Cannot calculate MASH: one or both subgraphs are empty.
+2026-12-16 21:05:43 [INFO] Loaded 6 protein correspondences for cluster 256992297367551544
+2026-12-16 21:05:43 [INFO] Species A cluster 256992297367551544 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:44 [INFO] Calculating mash
+2026-12-16 21:05:45 [INFO] Loaded 0 protein correspondences for cluster 1540320348776023975
+2026-12-16 21:05:45 [INFO] Species A cluster 1540320348776023975 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:47 [INFO] Calculating mash
+2026-12-16 21:05:47 [WARNING] Cannot calculate MASH: one or both subgraphs are empty.
+2026-12-16 21:05:47 [INFO] Loaded 4 protein correspondences for cluster 2183692611767225548
+2026-12-16 21:05:47 [INFO] Species A cluster 2183692611767225548 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:47 [INFO] Calculating mash
+2026-12-16 21:05:47 [INFO] Loaded 4 protein correspondences for cluster 222247432848558976
+2026-12-16 21:05:47 [INFO] Species A cluster 222247432848558976 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:47 [INFO] Calculating mash
+2026-12-16 21:05:47 [INFO] Loaded 0 protein correspondences for cluster 1962867434902951441
+2026-12-16 21:05:47 [INFO] Species A cluster 1962867434902951441 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:47 [INFO] Calculating mash
+2026-12-16 21:05:47 [WARNING] Cannot calculate MASH: one or both subgraphs are empty.
+2026-12-16 21:05:47 [INFO] Loaded 3 protein correspondences for cluster 1924182198071455581
+2026-12-16 21:05:47 [INFO] Species A cluster 1924182198071455581 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:47 [INFO] Calculating mash
+2026-12-16 21:05:47 [INFO] Loaded 2 protein correspondences for cluster 2295323652649612451
+2026-12-16 21:05:47 [INFO] Species A cluster 2295323652649612451 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:47 [INFO] Calculating mash
+2026-12-16 21:05:47 [INFO] Loaded 23 protein correspondences for cluster 417235410544878009
+2026-12-16 21:05:47 [INFO] Species A cluster 417235410544878009 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:48 [INFO] Calculating mash
+2026-12-16 21:05:48 [INFO] Loaded 2 protein correspondences for cluster 1338363618496214764
+2026-12-16 21:05:48 [INFO] Species A cluster 1338363618496214764 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:48 [INFO] Calculating mash
+2026-12-16 21:05:48 [INFO] Loaded 0 protein correspondences for cluster 2099713105831783114
+2026-12-16 21:05:48 [INFO] Species A cluster 2099713105831783114 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:49 [INFO] Calculating mash
+2026-12-16 21:05:49 [WARNING] Cannot calculate MASH: one or both subgraphs are empty.
+2026-12-16 21:05:49 [INFO] Loaded 2 protein correspondences for cluster 2222288757303806014
+2026-12-16 21:05:49 [INFO] Species A cluster 2222288757303806014 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:49 [INFO] Calculating mash
+2026-12-16 21:05:49 [INFO] Loaded 4 protein correspondences for cluster 739131143562281790
+2026-12-16 21:05:49 [INFO] Species A cluster 739131143562281790 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:50 [INFO] Calculating mash
+2026-12-16 21:05:50 [INFO] Loaded 7 protein correspondences for cluster 269707597939546374
+2026-12-16 21:05:50 [INFO] Species A cluster 269707597939546374 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:51 [INFO] Calculating mash
+2026-12-16 21:05:51 [INFO] Loaded 4 protein correspondences for cluster 1129860402677763834
+2026-12-16 21:05:51 [INFO] Species A cluster 1129860402677763834 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:51 [INFO] Calculating mash
+2026-12-16 21:05:51 [INFO] Loaded 4 protein correspondences for cluster 1114442466768851072
+2026-12-16 21:05:51 [INFO] Species A cluster 1114442466768851072 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:51 [INFO] Calculating mash
+2026-12-16 21:05:51 [INFO] Loaded 5 protein correspondences for cluster 1387309470785339775
+2026-12-16 21:05:51 [INFO] Species A cluster 1387309470785339775 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:51 [INFO] Calculating mash
+2026-12-16 21:05:51 [INFO] Loaded 0 protein correspondences for cluster 1422496832752514881
+2026-12-16 21:05:51 [INFO] Species A cluster 1422496832752514881 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:52 [INFO] Calculating mash
+2026-12-16 21:05:52 [WARNING] Cannot calculate MASH: one or both subgraphs are empty.
+2026-12-16 21:05:52 [INFO] Loaded 2 protein correspondences for cluster 1926190039444674834
+2026-12-16 21:05:52 [INFO] Species A cluster 1926190039444674834 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:52 [INFO] Calculating mash
+2026-12-16 21:05:52 [INFO] Loaded 17 protein correspondences for cluster 919410563003647562
+2026-12-16 21:05:52 [INFO] Species A cluster 919410563003647562 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:52 [INFO] Calculating mash
+2026-12-16 21:05:52 [INFO] Loaded 5 protein correspondences for cluster 11774547700496756
+2026-12-16 21:05:52 [INFO] Species A cluster 11774547700496756 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:52 [INFO] Calculating mash
+2026-12-16 21:05:52 [INFO] Loaded 14 protein correspondences for cluster 639057227325749974
+2026-12-16 21:05:52 [INFO] Species A cluster 639057227325749974 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:52 [INFO] Calculating mash
+2026-12-16 21:05:52 [INFO] Loaded 2 protein correspondences for cluster 881574292101855921
+2026-12-16 21:05:52 [INFO] Species A cluster 881574292101855921 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:52 [INFO] Calculating mash
+2026-12-16 21:05:52 [INFO] Loaded 11 protein correspondences for cluster 953587560834053404
+2026-12-16 21:05:52 [INFO] Species A cluster 953587560834053404 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:52 [INFO] Calculating mash
+2026-12-16 21:05:52 [INFO] Loaded 16 protein correspondences for cluster 2180399428769289023
+2026-12-16 21:05:52 [INFO] Species A cluster 2180399428769289023 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:52 [INFO] Calculating mash
+2026-12-16 21:05:52 [INFO] Loaded 0 protein correspondences for cluster 583981202173769049
+2026-12-16 21:05:52 [INFO] Species A cluster 583981202173769049 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:52 [INFO] Calculating mash
+2026-12-16 21:05:52 [WARNING] Cannot calculate MASH: one or both subgraphs are empty.
+2026-12-16 21:05:52 [INFO] Loaded 3 protein correspondences for cluster 366492067052646452
+2026-12-16 21:05:52 [INFO] Species A cluster 366492067052646452 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:52 [INFO] Calculating mash
+2026-12-16 21:05:52 [INFO] Loaded 5 protein correspondences for cluster 1613033786649963350
+2026-12-16 21:05:52 [INFO] Species A cluster 1613033786649963350 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:52 [INFO] Calculating mash
+2026-12-16 21:05:52 [INFO] Loaded 8 protein correspondences for cluster 630133130013731512
+2026-12-16 21:05:52 [INFO] Species A cluster 630133130013731512 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:52 [INFO] Calculating mash
+2026-12-16 21:05:52 [INFO] Loaded 3 protein correspondences for cluster 1281420697589092402
+2026-12-16 21:05:52 [INFO] Species A cluster 1281420697589092402 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:53 [INFO] Calculating mash
+2026-12-16 21:05:53 [INFO] Loaded 12 protein correspondences for cluster 1504859083276998342
+2026-12-16 21:05:53 [INFO] Species A cluster 1504859083276998342 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:53 [INFO] Calculating mash
+2026-12-16 21:05:53 [INFO] Loaded 1 protein correspondences for cluster 1880920681519188948
+2026-12-16 21:05:53 [INFO] Species A cluster 1880920681519188948 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:53 [INFO] Calculating mash
+2026-12-16 21:05:53 [INFO] Loaded 8 protein correspondences for cluster 1508537261855341363
+2026-12-16 21:05:53 [INFO] Species A cluster 1508537261855341363 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:53 [INFO] Calculating mash
+2026-12-16 21:05:53 [INFO] Loaded 11 protein correspondences for cluster 1552896597912008239
+2026-12-16 21:05:53 [INFO] Species A cluster 1552896597912008239 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:53 [INFO] Calculating mash
+2026-12-16 21:05:53 [INFO] Loaded 6 protein correspondences for cluster 1512005230437783525
+2026-12-16 21:05:53 [INFO] Species A cluster 1512005230437783525 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:53 [INFO] Calculating mash
+2026-12-16 21:05:53 [INFO] Loaded 0 protein correspondences for cluster 1594478132695565596
+2026-12-16 21:05:53 [INFO] Species A cluster 1594478132695565596 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:55 [INFO] Calculating mash
+2026-12-16 21:05:55 [WARNING] Cannot calculate MASH: one or both subgraphs are empty.
+2026-12-16 21:05:55 [INFO] Loaded 0 protein correspondences for cluster 1917810503172949574
+2026-12-16 21:05:55 [INFO] Species A cluster 1917810503172949574 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:55 [INFO] Calculating mash
+2026-12-16 21:05:55 [WARNING] Cannot calculate MASH: one or both subgraphs are empty.
+2026-12-16 21:05:55 [INFO] Loaded 19 protein correspondences for cluster 575911237170700814
+2026-12-16 21:05:55 [INFO] Species A cluster 575911237170700814 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:57 [INFO] Calculating mash
+2026-12-16 21:05:57 [INFO] Loaded 4 protein correspondences for cluster 1642961904607183004
+2026-12-16 21:05:57 [INFO] Species A cluster 1642961904607183004 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:58 [INFO] Calculating mash
+2026-12-16 21:05:58 [INFO] Loaded 1 protein correspondences for cluster 1735073841305679371
+2026-12-16 21:05:58 [INFO] Species A cluster 1735073841305679371 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:58 [INFO] Calculating mash
+2026-12-16 21:05:58 [INFO] Loaded 1 protein correspondences for cluster 101010717582051670
+2026-12-16 21:05:58 [INFO] Species A cluster 101010717582051670 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:58 [INFO] Calculating mash
+2026-12-16 21:05:58 [INFO] Loaded 5 protein correspondences for cluster 1064537769159597951
+2026-12-16 21:05:58 [INFO] Species A cluster 1064537769159597951 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:58 [INFO] Calculating mash
+2026-12-16 21:05:59 [INFO] Loaded 5 protein correspondences for cluster 1423653534320442996
+2026-12-16 21:05:59 [INFO] Species A cluster 1423653534320442996 maps to Species B cluster None (0 proteins)
+2026-12-16 21:05:59 [INFO] Calculating mash
+2026-12-16 21:05:59 [INFO] Loaded 3 protein correspondences for cluster 1268463445088009886
+2026-12-16 21:05:59 [INFO] Species A cluster 1268463445088009886 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:00 [INFO] Calculating mash
+2026-12-16 21:06:00 [INFO] Loaded 3 protein correspondences for cluster 1540685892539532209
+2026-12-16 21:06:00 [INFO] Species A cluster 1540685892539532209 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:01 [INFO] Calculating mash
+2026-12-16 21:06:01 [INFO] Loaded 7 protein correspondences for cluster 1714976899308380988
+2026-12-16 21:06:01 [INFO] Species A cluster 1714976899308380988 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:02 [INFO] Calculating mash
+2026-12-16 21:06:02 [INFO] Loaded 5 protein correspondences for cluster 1883234820317463547
+2026-12-16 21:06:02 [INFO] Species A cluster 1883234820317463547 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:02 [INFO] Calculating mash
+2026-12-16 21:06:02 [INFO] Loaded 1 protein correspondences for cluster 2225888498216980183
+2026-12-16 21:06:02 [INFO] Species A cluster 2225888498216980183 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:02 [INFO] Calculating mash
+2026-12-16 21:06:02 [INFO] Loaded 5 protein correspondences for cluster 1197531837590026939
+2026-12-16 21:06:02 [INFO] Species A cluster 1197531837590026939 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:02 [INFO] Calculating mash
+2026-12-16 21:06:02 [INFO] Loaded 28 protein correspondences for cluster 1395158733204230737
+2026-12-16 21:06:02 [INFO] Species A cluster 1395158733204230737 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:02 [INFO] Calculating mash
+2026-12-16 21:06:02 [INFO] Loaded 8 protein correspondences for cluster 1240708550107459758
+2026-12-16 21:06:02 [INFO] Species A cluster 1240708550107459758 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:02 [INFO] Calculating mash
+2026-12-16 21:06:02 [INFO] Loaded 3 protein correspondences for cluster 1874386135896869438
+2026-12-16 21:06:02 [INFO] Species A cluster 1874386135896869438 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:02 [INFO] Calculating mash
+2026-12-16 21:06:03 [INFO] Loaded 13 protein correspondences for cluster 579867684748558833
+2026-12-16 21:06:03 [INFO] Species A cluster 579867684748558833 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:03 [INFO] Calculating mash
+2026-12-16 21:06:03 [INFO] Loaded 6 protein correspondences for cluster 203654000871676357
+2026-12-16 21:06:03 [INFO] Species A cluster 203654000871676357 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:03 [INFO] Calculating mash
+2026-12-16 21:06:03 [INFO] Loaded 4 protein correspondences for cluster 1046015461346026514
+2026-12-16 21:06:03 [INFO] Species A cluster 1046015461346026514 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:03 [INFO] Calculating mash
+2026-12-16 21:06:03 [INFO] Loaded 3 protein correspondences for cluster 1698301931396654938
+2026-12-16 21:06:03 [INFO] Species A cluster 1698301931396654938 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:03 [INFO] Calculating mash
+2026-12-16 21:06:03 [INFO] Loaded 20 protein correspondences for cluster 1059275967500581647
+2026-12-16 21:06:03 [INFO] Species A cluster 1059275967500581647 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:03 [INFO] Calculating mash
+2026-12-16 21:06:03 [INFO] Loaded 12 protein correspondences for cluster 1035065579155293677
+2026-12-16 21:06:03 [INFO] Species A cluster 1035065579155293677 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:03 [INFO] Calculating mash
+2026-12-16 21:06:03 [INFO] Loaded 18 protein correspondences for cluster 531079118063375491
+2026-12-16 21:06:03 [INFO] Species A cluster 531079118063375491 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:03 [INFO] Calculating mash
+2026-12-16 21:06:03 [INFO] Loaded 4 protein correspondences for cluster 1443887956228019384
+2026-12-16 21:06:03 [INFO] Species A cluster 1443887956228019384 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:03 [INFO] Calculating mash
+2026-12-16 21:06:03 [INFO] Loaded 2 protein correspondences for cluster 2284840093803962408
+2026-12-16 21:06:03 [INFO] Species A cluster 2284840093803962408 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:03 [INFO] Calculating mash
+2026-12-16 21:06:03 [INFO] Loaded 2 protein correspondences for cluster 949778655064488630
+2026-12-16 21:06:03 [INFO] Species A cluster 949778655064488630 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:03 [INFO] Calculating mash
+2026-12-16 21:06:03 [INFO] Loaded 5 protein correspondences for cluster 865759520752294612
+2026-12-16 21:06:03 [INFO] Species A cluster 865759520752294612 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:03 [INFO] Calculating mash
+2026-12-16 21:06:04 [INFO] Loaded 1 protein correspondences for cluster 672531725291911075
+2026-12-16 21:06:04 [INFO] Species A cluster 672531725291911075 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:04 [INFO] Calculating mash
+2026-12-16 21:06:04 [INFO] Loaded 5 protein correspondences for cluster 2178935120292341280
+2026-12-16 21:06:04 [INFO] Species A cluster 2178935120292341280 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:04 [INFO] Calculating mash
+2026-12-16 21:06:04 [INFO] Loaded 0 protein correspondences for cluster 167835740984121632
+2026-12-16 21:06:04 [INFO] Species A cluster 167835740984121632 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:04 [INFO] Calculating mash
+2026-12-16 21:06:04 [WARNING] Cannot calculate MASH: one or both subgraphs are empty.
+2026-12-16 21:06:04 [INFO] Loaded 1 protein correspondences for cluster 686711553477248749
+2026-12-16 21:06:04 [INFO] Species A cluster 686711553477248749 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:04 [INFO] Calculating mash
+2026-12-16 21:06:04 [INFO] Loaded 3 protein correspondences for cluster 1400807626894450580
+2026-12-16 21:06:04 [INFO] Species A cluster 1400807626894450580 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:04 [INFO] Calculating mash
+2026-12-16 21:06:05 [INFO] Loaded 0 protein correspondences for cluster 214418480007662230
+2026-12-16 21:06:05 [INFO] Species A cluster 214418480007662230 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:06 [INFO] Calculating mash
+2026-12-16 21:06:06 [WARNING] Cannot calculate MASH: one or both subgraphs are empty.
+2026-12-16 21:06:06 [INFO] Loaded 25 protein correspondences for cluster 2220509975449869830
+2026-12-16 21:06:06 [INFO] Species A cluster 2220509975449869830 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:07 [INFO] Calculating mash
+2026-12-16 21:06:08 [INFO] Loaded 0 protein correspondences for cluster 1247979976003795275
+2026-12-16 21:06:08 [INFO] Species A cluster 1247979976003795275 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:08 [INFO] Calculating mash
+2026-12-16 21:06:08 [WARNING] Cannot calculate MASH: one or both subgraphs are empty.
+2026-12-16 21:06:08 [INFO] Loaded 1 protein correspondences for cluster 432450151947381211
+2026-12-16 21:06:08 [INFO] Species A cluster 432450151947381211 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:08 [INFO] Calculating mash
+2026-12-16 21:06:08 [INFO] Loaded 4 protein correspondences for cluster 1945495060242533611
+2026-12-16 21:06:08 [INFO] Species A cluster 1945495060242533611 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:08 [INFO] Calculating mash
+2026-12-16 21:06:09 [INFO] Loaded 1 protein correspondences for cluster 237479141691670095
+2026-12-16 21:06:09 [INFO] Species A cluster 237479141691670095 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:09 [INFO] Calculating mash
+2026-12-16 21:06:09 [INFO] Loaded 2 protein correspondences for cluster 1778801164444815116
+2026-12-16 21:06:09 [INFO] Species A cluster 1778801164444815116 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:09 [INFO] Calculating mash
+2026-12-16 21:06:09 [INFO] Loaded 16 protein correspondences for cluster 1861735651099367514
+2026-12-16 21:06:09 [INFO] Species A cluster 1861735651099367514 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:09 [INFO] Calculating mash
+2026-12-16 21:06:09 [INFO] Loaded 0 protein correspondences for cluster 221914754860304364
+2026-12-16 21:06:09 [INFO] Species A cluster 221914754860304364 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:09 [INFO] Calculating mash
+2026-12-16 21:06:09 [WARNING] Cannot calculate MASH: one or both subgraphs are empty.
+2026-12-16 21:06:09 [INFO] Loaded 6 protein correspondences for cluster 1706207643952773762
+2026-12-16 21:06:09 [INFO] Species A cluster 1706207643952773762 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:09 [INFO] Calculating mash
+2026-12-16 21:06:09 [INFO] Loaded 1 protein correspondences for cluster 1686214374197888808
+2026-12-16 21:06:09 [INFO] Species A cluster 1686214374197888808 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:09 [INFO] Calculating mash
+2026-12-16 21:06:09 [INFO] Loaded 0 protein correspondences for cluster 480452680597231735
+2026-12-16 21:06:09 [INFO] Species A cluster 480452680597231735 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:09 [INFO] Calculating mash
+2026-12-16 21:06:09 [WARNING] Cannot calculate MASH: one or both subgraphs are empty.
+2026-12-16 21:06:09 [INFO] Loaded 12 protein correspondences for cluster 281247850321598425
+2026-12-16 21:06:09 [INFO] Species A cluster 281247850321598425 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:09 [INFO] Calculating mash
+2026-12-16 21:06:09 [INFO] Loaded 8 protein correspondences for cluster 130244960070493473
+2026-12-16 21:06:09 [INFO] Species A cluster 130244960070493473 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:09 [INFO] Calculating mash
+2026-12-16 21:06:09 [INFO] Loaded 3 protein correspondences for cluster 1282322603919408102
+2026-12-16 21:06:09 [INFO] Species A cluster 1282322603919408102 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:09 [INFO] Calculating mash
+2026-12-16 21:06:09 [INFO] Loaded 3 protein correspondences for cluster 1535238193630017180
+2026-12-16 21:06:09 [INFO] Species A cluster 1535238193630017180 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:09 [INFO] Calculating mash
+2026-12-16 21:06:09 [INFO] Loaded 4 protein correspondences for cluster 1140890941109658534
+2026-12-16 21:06:09 [INFO] Species A cluster 1140890941109658534 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:09 [INFO] Calculating mash
+2026-12-16 21:06:10 [INFO] Loaded 10 protein correspondences for cluster 1301429707500240281
+2026-12-16 21:06:10 [INFO] Species A cluster 1301429707500240281 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:10 [INFO] Calculating mash
+2026-12-16 21:06:10 [INFO] Loaded 2 protein correspondences for cluster 1236441525805425351
+2026-12-16 21:06:10 [INFO] Species A cluster 1236441525805425351 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:10 [INFO] Calculating mash
+2026-12-16 21:06:10 [INFO] Loaded 1 protein correspondences for cluster 2114816495549360976
+2026-12-16 21:06:10 [INFO] Species A cluster 2114816495549360976 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:10 [INFO] Calculating mash
+2026-12-16 21:06:10 [INFO] Loaded 0 protein correspondences for cluster 156897376367174033
+2026-12-16 21:06:10 [INFO] Species A cluster 156897376367174033 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:10 [INFO] Calculating mash
+2026-12-16 21:06:10 [WARNING] Cannot calculate MASH: one or both subgraphs are empty.
+2026-12-16 21:06:10 [INFO] Loaded 11 protein correspondences for cluster 1889279008059712413
+2026-12-16 21:06:10 [INFO] Species A cluster 1889279008059712413 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:10 [INFO] Calculating mash
+2026-12-16 21:06:10 [INFO] Loaded 4 protein correspondences for cluster 568245905275187859
+2026-12-16 21:06:10 [INFO] Species A cluster 568245905275187859 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:10 [INFO] Calculating mash
+2026-12-16 21:06:10 [INFO] Loaded 5 protein correspondences for cluster 1095998512702395500
+2026-12-16 21:06:10 [INFO] Species A cluster 1095998512702395500 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:10 [INFO] Calculating mash
+2026-12-16 21:06:10 [INFO] Loaded 1 protein correspondences for cluster 1008118535251205177
+2026-12-16 21:06:10 [INFO] Species A cluster 1008118535251205177 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:10 [INFO] Calculating mash
+2026-12-16 21:06:10 [INFO] Loaded 7 protein correspondences for cluster 1143620374157396178
+2026-12-16 21:06:10 [INFO] Species A cluster 1143620374157396178 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:10 [INFO] Calculating mash
+2026-12-16 21:06:10 [INFO] Loaded 1 protein correspondences for cluster 2263640237131435983
+2026-12-16 21:06:10 [INFO] Species A cluster 2263640237131435983 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:10 [INFO] Calculating mash
+2026-12-16 21:06:10 [INFO] Loaded 3 protein correspondences for cluster 1043269712587516488
+2026-12-16 21:06:10 [INFO] Species A cluster 1043269712587516488 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:10 [INFO] Calculating mash
+2026-12-16 21:06:10 [INFO] Loaded 12 protein correspondences for cluster 1264937894601896827
+2026-12-16 21:06:10 [INFO] Species A cluster 1264937894601896827 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:11 [INFO] Calculating mash
+2026-12-16 21:06:11 [INFO] Loaded 0 protein correspondences for cluster 728509995890699699
+2026-12-16 21:06:11 [INFO] Species A cluster 728509995890699699 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:11 [INFO] Calculating mash
+2026-12-16 21:06:11 [WARNING] Cannot calculate MASH: one or both subgraphs are empty.
+2026-12-16 21:06:11 [INFO] Loaded 0 protein correspondences for cluster 1955698771450272361
+2026-12-16 21:06:11 [INFO] Species A cluster 1955698771450272361 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:11 [INFO] Calculating mash
+2026-12-16 21:06:11 [WARNING] Cannot calculate MASH: one or both subgraphs are empty.
+2026-12-16 21:06:11 [INFO] Loaded 5 protein correspondences for cluster 869765674499013357
+2026-12-16 21:06:11 [INFO] Species A cluster 869765674499013357 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:11 [INFO] Calculating mash
+2026-12-16 21:06:11 [INFO] Loaded 6 protein correspondences for cluster 831546371709036083
+2026-12-16 21:06:11 [INFO] Species A cluster 831546371709036083 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:11 [INFO] Calculating mash
+2026-12-16 21:06:11 [INFO] Loaded 5 protein correspondences for cluster 1485662910521415572
+2026-12-16 21:06:11 [INFO] Species A cluster 1485662910521415572 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:11 [INFO] Calculating mash
+2026-12-16 21:06:11 [INFO] Loaded 5 protein correspondences for cluster 1430858377110309937
+2026-12-16 21:06:11 [INFO] Species A cluster 1430858377110309937 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:11 [INFO] Calculating mash
+2026-12-16 21:06:11 [INFO] Loaded 1 protein correspondences for cluster 201526988090411761
+2026-12-16 21:06:11 [INFO] Species A cluster 201526988090411761 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:11 [INFO] Calculating mash
+2026-12-16 21:06:11 [INFO] Loaded 2 protein correspondences for cluster 2109144533127710779
+2026-12-16 21:06:11 [INFO] Species A cluster 2109144533127710779 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:11 [INFO] Calculating mash
+2026-12-16 21:06:11 [INFO] Loaded 3 protein correspondences for cluster 515781254383309327
+2026-12-16 21:06:11 [INFO] Species A cluster 515781254383309327 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:11 [INFO] Calculating mash
+2026-12-16 21:06:11 [INFO] Loaded 3 protein correspondences for cluster 2089372741342650980
+2026-12-16 21:06:11 [INFO] Species A cluster 2089372741342650980 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:11 [INFO] Calculating mash
+2026-12-16 21:06:11 [INFO] Loaded 7 protein correspondences for cluster 1103708600741541576
+2026-12-16 21:06:11 [INFO] Species A cluster 1103708600741541576 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:11 [INFO] Calculating mash
+2026-12-16 21:06:11 [INFO] Loaded 6 protein correspondences for cluster 1506332348529431545
+2026-12-16 21:06:11 [INFO] Species A cluster 1506332348529431545 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:12 [INFO] Calculating mash
+2026-12-16 21:06:12 [INFO] Loaded 1 protein correspondences for cluster 686033826288745482
+2026-12-16 21:06:12 [INFO] Species A cluster 686033826288745482 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:12 [INFO] Calculating mash
+2026-12-16 21:06:12 [INFO] Loaded 4 protein correspondences for cluster 162671208334618659
+2026-12-16 21:06:12 [INFO] Species A cluster 162671208334618659 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:12 [INFO] Calculating mash
+2026-12-16 21:06:12 [INFO] Loaded 8 protein correspondences for cluster 730852576005963780
+2026-12-16 21:06:12 [INFO] Species A cluster 730852576005963780 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:12 [INFO] Calculating mash
+2026-12-16 21:06:12 [INFO] Loaded 7 protein correspondences for cluster 2109497968012172785
+2026-12-16 21:06:12 [INFO] Species A cluster 2109497968012172785 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:12 [INFO] Calculating mash
+2026-12-16 21:06:12 [INFO] Loaded 10 protein correspondences for cluster 353307097249368585
+2026-12-16 21:06:12 [INFO] Species A cluster 353307097249368585 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:12 [INFO] Calculating mash
+2026-12-16 21:06:12 [INFO] Loaded 0 protein correspondences for cluster 152117865047037253
+2026-12-16 21:06:12 [INFO] Species A cluster 152117865047037253 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:12 [INFO] Calculating mash
+2026-12-16 21:06:12 [WARNING] Cannot calculate MASH: one or both subgraphs are empty.
+2026-12-16 21:06:12 [INFO] Loaded 5 protein correspondences for cluster 176679542658006850
+2026-12-16 21:06:12 [INFO] Species A cluster 176679542658006850 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:12 [INFO] Calculating mash
+2026-12-16 21:06:12 [INFO] Loaded 13 protein correspondences for cluster 132956258673328273
+2026-12-16 21:06:12 [INFO] Species A cluster 132956258673328273 maps to Species B cluster None (0 proteins)
+2026-12-16 21:06:12 [INFO] Calculating mash
+2026-12-16 21:06:12 [INFO] Connectivity metrics saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/example_runs/nosema_bombycis_vs_zancudomyces_culisetae/connectivity_metrics.csv
+2026-12-16 21:06:12 [INFO] Connectivity metrics calculation complete.
+2026-12-16 21:06:12 [INFO] Connectivity summary saved to /Users/emilylight/Desktop/CSResearch/PHILHARMONIC_Stuff/PHILHARMONIC_clustering_algorithm/example_runs/nosema_bombycis_vs_zancudomyces_culisetae/summary
+2026-12-16 21:06:12 [INFO] Connectivity metrics summary complete.

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="OMH85492.1" />
+    <node id="OMH84522.1" />
+    <node id="OMH82409.1" />
+    <node id="OMH78819.1" />
+    <node id="OMH82868.1" />
+    <node id="OMH84623.1" />
+    <node id="OMH82138.1" />
+    <node id="OMH79981.1" />
+    <node id="OMH81314.1" />
+    <node id="OMH84664.1" />
+    <node id="OMH83663.1" />
+    <node id="OMH82874.1" />
+    <node id="OMH85829.1" />
+    <node id="OMH79203.1" />
+    <node id="OMH83897.1" />
+    <node id="OMH81726.1" />
+    <edge source="OMH85492.1" target="OMH82409.1" />
+    <edge source="OMH84522.1" target="OMH84664.1" />
+    <edge source="OMH82409.1" target="OMH79203.1" />
+    <edge source="OMH82409.1" target="OMH79981.1" />
+    <edge source="OMH82409.1" target="OMH82874.1" />
+    <edge source="OMH82868.1" target="OMH84664.1" />
+    <edge source="OMH84623.1" target="OMH82138.1" />
+    <edge source="OMH84623.1" target="OMH82874.1" />
+    <edge source="OMH82138.1" target="OMH83897.1" />
+    <edge source="OMH82138.1" target="OMH85829.1" />
+    <edge source="OMH79981.1" target="OMH79203.1" />
+    <edge source="OMH85829.1" target="OMH83897.1" />
+  </graph>
+</graphml>

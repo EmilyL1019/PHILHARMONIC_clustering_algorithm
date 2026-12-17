@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="NP_588207.1" />
+    <node id="NP_595809.1" />
+    <node id="NP_594229.1" />
+    <node id="NP_594270.1" />
+    <node id="NP_595163.1" />
+    <node id="NP_596256.5" />
+    <node id="NP_594285.1" />
+    <node id="NP_594170.1" />
+    <node id="NP_596096.1" />
+    <node id="NP_593129.1" />
+    <node id="NP_593629.1" />
+    <node id="NP_596393.2" />
+    <node id="NP_001342776.1" />
+    <node id="NP_001342852.1" />
+    <node id="NP_596114.1" />
+    <edge source="NP_588207.1" target="NP_593129.1" />
+    <edge source="NP_588207.1" target="NP_594229.1" />
+    <edge source="NP_588207.1" target="NP_594285.1" />
+    <edge source="NP_595809.1" target="NP_594270.1" />
+    <edge source="NP_594229.1" target="NP_001342776.1" />
+    <edge source="NP_594229.1" target="NP_593129.1" />
+    <edge source="NP_594229.1" target="NP_594170.1" />
+    <edge source="NP_594229.1" target="NP_596256.5" />
+    <edge source="NP_594229.1" target="NP_594285.1" />
+    <edge source="NP_594229.1" target="NP_595163.1" />
+    <edge source="NP_595163.1" target="NP_593129.1" />
+    <edge source="NP_595163.1" target="NP_594285.1" />
+    <edge source="NP_596256.5" target="NP_001342776.1" />
+    <edge source="NP_596256.5" target="NP_593129.1" />
+    <edge source="NP_596256.5" target="NP_594170.1" />
+    <edge source="NP_596256.5" target="NP_594285.1" />
+    <edge source="NP_594285.1" target="NP_001342776.1" />
+    <edge source="NP_594285.1" target="NP_593129.1" />
+    <edge source="NP_594285.1" target="NP_594170.1" />
+    <edge source="NP_594170.1" target="NP_001342852.1" />
+    <edge source="NP_594170.1" target="NP_593129.1" />
+    <edge source="NP_593629.1" target="NP_596114.1" />
+  </graph>
+</graphml>

@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="KAG5460333.1" />
+    <node id="KAG5459100.1" />
+    <node id="KAG5463506.1" />
+    <node id="KAG5463140.1" />
+    <node id="KAG5461038.1" />
+    <node id="KAG5458702.1" />
+    <node id="KAG5458230.1" />
+    <node id="KAG5461839.1" />
+    <node id="KAG5459186.1" />
+    <node id="KAG5455649.1" />
+    <node id="KAG5460985.1" />
+    <edge source="KAG5460333.1" target="KAG5455649.1" />
+    <edge source="KAG5460333.1" target="KAG5463506.1" />
+    <edge source="KAG5460333.1" target="KAG5463140.1" />
+    <edge source="KAG5460333.1" target="KAG5461839.1" />
+    <edge source="KAG5460333.1" target="KAG5460985.1" />
+    <edge source="KAG5460333.1" target="KAG5461038.1" />
+    <edge source="KAG5459100.1" target="KAG5458230.1" />
+    <edge source="KAG5459100.1" target="KAG5459186.1" />
+    <edge source="KAG5463506.1" target="KAG5455649.1" />
+    <edge source="KAG5463506.1" target="KAG5461038.1" />
+    <edge source="KAG5463506.1" target="KAG5460985.1" />
+    <edge source="KAG5463506.1" target="KAG5461839.1" />
+    <edge source="KAG5463506.1" target="KAG5463140.1" />
+    <edge source="KAG5463140.1" target="KAG5455649.1" />
+    <edge source="KAG5463140.1" target="KAG5461038.1" />
+    <edge source="KAG5463140.1" target="KAG5460985.1" />
+    <edge source="KAG5463140.1" target="KAG5461839.1" />
+    <edge source="KAG5461038.1" target="KAG5455649.1" />
+    <edge source="KAG5461038.1" target="KAG5461839.1" />
+    <edge source="KAG5461038.1" target="KAG5460985.1" />
+    <edge source="KAG5458702.1" target="KAG5459186.1" />
+    <edge source="KAG5461839.1" target="KAG5455649.1" />
+    <edge source="KAG5461839.1" target="KAG5460985.1" />
+    <edge source="KAG5455649.1" target="KAG5460985.1" />
+  </graph>
+</graphml>

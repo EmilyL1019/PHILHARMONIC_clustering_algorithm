@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="NP_014643.1" />
+    <node id="NP_013521.3" />
+    <node id="NP_011672.1" />
+    <node id="NP_012778.1" />
+    <node id="NP_014054.3" />
+    <node id="NP_013949.1" />
+    <node id="NP_014917.3" />
+    <node id="NP_009807.3" />
+    <node id="NP_010081.2" />
+    <node id="NP_010707.3" />
+    <node id="NP_011956.1" />
+    <node id="NP_010406.3" />
+    <node id="NP_011927.1" />
+    <node id="NP_009668.3" />
+    <node id="NP_012389.1" />
+    <node id="NP_011403.1" />
+    <node id="NP_012596.3" />
+    <node id="NP_014293.1" />
+    <node id="NP_011414.1" />
+    <node id="NP_013273.1" />
+    <edge source="NP_014643.1" target="NP_010406.3" />
+    <edge source="NP_014643.1" target="NP_010707.3" />
+    <edge source="NP_014643.1" target="NP_011403.1" />
+    <edge source="NP_014643.1" target="NP_012778.1" />
+    <edge source="NP_014643.1" target="NP_013521.3" />
+    <edge source="NP_013521.3" target="NP_010081.2" />
+    <edge source="NP_013521.3" target="NP_010406.3" />
+    <edge source="NP_013521.3" target="NP_010707.3" />
+    <edge source="NP_013521.3" target="NP_011403.1" />
+    <edge source="NP_013521.3" target="NP_011414.1" />
+    <edge source="NP_013521.3" target="NP_011672.1" />
+    <edge source="NP_013521.3" target="NP_011927.1" />
+    <edge source="NP_013521.3" target="NP_012778.1" />
+    <edge source="NP_011672.1" target="NP_010406.3" />
+    <edge source="NP_011672.1" target="NP_011403.1" />
+    <edge source="NP_011672.1" target="NP_012778.1" />
+    <edge source="NP_012778.1" target="NP_010406.3" />
+    <edge source="NP_012778.1" target="NP_010707.3" />
+    <edge source="NP_012778.1" target="NP_011403.1" />
+    <edge source="NP_009807.3" target="NP_013273.1" />
+    <edge source="NP_009807.3" target="NP_011403.1" />
+    <edge source="NP_010707.3" target="NP_010406.3" />
+    <edge source="NP_010707.3" target="NP_011403.1" />
+    <edge source="NP_011956.1" target="NP_012596.3" />
+    <edge source="NP_010406.3" target="NP_014293.1" />
+    <edge source="NP_010406.3" target="NP_013273.1" />
+    <edge source="NP_010406.3" target="NP_011403.1" />
+    <edge source="NP_012596.3" target="NP_011414.1" />
+  </graph>
+</graphml>

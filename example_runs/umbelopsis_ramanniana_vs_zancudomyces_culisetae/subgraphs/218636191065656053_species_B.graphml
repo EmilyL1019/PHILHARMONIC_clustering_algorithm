@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="OMH82031.1" />
+    <node id="OMH82610.1" />
+    <node id="OMH85914.1" />
+    <node id="OMH85480.1" />
+    <node id="OMH86158.1" />
+    <node id="OMH85931.1" />
+    <node id="OMH84123.1" />
+    <edge source="OMH82031.1" target="OMH82610.1" />
+    <edge source="OMH82031.1" target="OMH85914.1" />
+    <edge source="OMH82031.1" target="OMH86158.1" />
+    <edge source="OMH86158.1" target="OMH85931.1" />
+  </graph>
+</graphml>

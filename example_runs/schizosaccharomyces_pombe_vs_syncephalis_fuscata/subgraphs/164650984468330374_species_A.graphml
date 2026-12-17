@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="NP_588234.1" />
+    <node id="NP_596312.1" />
+    <node id="NP_588261.1" />
+    <node id="NP_588555.1" />
+    <node id="NP_593146.1" />
+    <node id="NP_595822.1" />
+    <node id="NP_594899.1" />
+    <node id="NP_596341.1" />
+    <node id="NP_593789.1" />
+    <node id="NP_596438.3" />
+    <node id="NP_595588.1" />
+    <edge source="NP_588234.1" target="NP_588555.1" />
+    <edge source="NP_588234.1" target="NP_595588.1" />
+    <edge source="NP_588234.1" target="NP_596312.1" />
+    <edge source="NP_596312.1" target="NP_588261.1" />
+    <edge source="NP_596312.1" target="NP_588555.1" />
+    <edge source="NP_596312.1" target="NP_593789.1" />
+    <edge source="NP_596312.1" target="NP_594899.1" />
+    <edge source="NP_596312.1" target="NP_595588.1" />
+    <edge source="NP_588261.1" target="NP_593789.1" />
+    <edge source="NP_588261.1" target="NP_595588.1" />
+    <edge source="NP_588261.1" target="NP_596341.1" />
+    <edge source="NP_588555.1" target="NP_593146.1" />
+    <edge source="NP_588555.1" target="NP_594899.1" />
+    <edge source="NP_588555.1" target="NP_595588.1" />
+    <edge source="NP_588555.1" target="NP_595822.1" />
+    <edge source="NP_588555.1" target="NP_596341.1" />
+    <edge source="NP_593146.1" target="NP_596341.1" />
+    <edge source="NP_595822.1" target="NP_596341.1" />
+    <edge source="NP_594899.1" target="NP_593789.1" />
+    <edge source="NP_594899.1" target="NP_595588.1" />
+    <edge source="NP_594899.1" target="NP_596341.1" />
+    <edge source="NP_596341.1" target="NP_593789.1" />
+    <edge source="NP_596341.1" target="NP_595588.1" />
+    <edge source="NP_593789.1" target="NP_595588.1" />
+    <edge source="NP_596438.3" target="NP_595588.1" />
+  </graph>
+</graphml>

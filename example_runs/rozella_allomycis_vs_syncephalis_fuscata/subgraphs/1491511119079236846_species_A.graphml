@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <graph edgedefault="undirected">
+    <node id="EPZ31829.1" />
+    <node id="EPZ32663.1" />
+    <node id="EPZ32024.1" />
+    <node id="EPZ32650.1" />
+    <node id="EPZ36911.1" />
+    <node id="EPZ34361.1" />
+    <node id="EPZ31142.1" />
+    <node id="EPZ34257.1" />
+    <node id="EPZ31789.1" />
+    <node id="EPZ36664.1" />
+    <edge source="EPZ31829.1" target="EPZ36664.1" />
+    <edge source="EPZ32663.1" target="EPZ31789.1" />
+    <edge source="EPZ32663.1" target="EPZ34361.1" />
+    <edge source="EPZ32663.1" target="EPZ32650.1" />
+    <edge source="EPZ32024.1" target="EPZ31789.1" />
+    <edge source="EPZ32024.1" target="EPZ31142.1" />
+    <edge source="EPZ32024.1" target="EPZ36664.1" />
+    <edge source="EPZ32650.1" target="EPZ31789.1" />
+    <edge source="EPZ32650.1" target="EPZ34361.1" />
+    <edge source="EPZ32650.1" target="EPZ34257.1" />
+    <edge source="EPZ36911.1" target="EPZ36664.1" />
+  </graph>
+</graphml>
